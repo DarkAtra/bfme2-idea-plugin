@@ -2,6 +2,13 @@
 
 # Bfme2-idea-plugin Changelog
 
+## `1.0.3`
+
+### Fixed
+
+- Selecting a result of the inspections for references, declarations, module tags, macros or `#include` statements in the inspection results
+  no longer fails, every inspection has a description
+
 ## `1.0.2`
 
 ### Added
