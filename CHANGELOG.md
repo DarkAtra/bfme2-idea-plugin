@@ -2,6 +2,12 @@
 
 # Bfme2-idea-plugin Changelog
 
+## `1.0.4`
+
+### Changed
+
+- update plugin org.jetbrains.kotlin.jvm to v2.5.0
+
 ## `1.0.3`
 
 ### Fixed
