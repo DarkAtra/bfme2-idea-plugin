@@ -15,7 +15,7 @@ data class AIBase(
     @SageIniName("Side") val side: FakeToken? = null,
     @SageIniName("Map") val map: MapFile? = null,
     @SageIniName("GameMapToUseOn") val gameMapToUseOn: List<MapFile> = emptyList(),
-    @SageIniName("PlayerPositions") val playerPositions: Int = 0,
+    @SageIniName("PlayerPositions") val playerPositions: List<Int> = emptyList(),
     @SageIniName("AllowsArbirtaryRotation") val allowsArbirtaryRotation: Boolean = false,
 ) : SageIniObject {
 
@@ -27,7 +27,7 @@ data class AIBase(
             property("Side", FakeToken.type) { it.side }
             property("Map", MapFile.type) { it.map }
             property("GameMapToUseOn", ListValue(MapFile.type)) { it.gameMapToUseOn }
-            property("PlayerPositions", IntValue) { it.playerPositions }
+            property("PlayerPositions", ListValue(IntValue)) { it.playerPositions }
             property("AllowsArbirtaryRotation", BooleanValue) { it.allowsArbirtaryRotation }
         },
     )

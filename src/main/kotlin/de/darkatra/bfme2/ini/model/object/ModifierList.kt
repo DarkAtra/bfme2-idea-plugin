@@ -27,7 +27,7 @@ data class ModifierList(
     @SageIniName("FX3") val fX3: SageReference<FXList>? = null,
     @SageIniName("MultiLevelFX") val multiLevelFX: Boolean = false,
     @SageIniName("ClearModelCondition") val clearModelCondition: List<ModelCondition> = emptyList(),
-    @SageIniName("ModelCondition") val modelCondition: ModelCondition? = null,
+    @SageIniName("ModelCondition") val modelCondition: List<ModelCondition> = emptyList(),
     @SageIniName("Upgrade") val upgrade: UpgradeWithDelay? = null,
     @SageIniName("EndFX") val endFX: SageReference<FXList>? = null,
     @SageIniName("Modifier") val modifier: List<ModifierEntry> = emptyList(),
@@ -48,7 +48,7 @@ data class ModifierList(
             property("FX3", ReferenceValue<FXList> { listOf(FXList) }) { it.fX3 }
             property("MultiLevelFX", BooleanValue) { it.multiLevelFX }
             property("ClearModelCondition", ListValue(ModelCondition.type)) { it.clearModelCondition }
-            property("ModelCondition", ModelCondition.type) { it.modelCondition }
+            property("ModelCondition", ListValue(ModelCondition.type)) { it.modelCondition }
             property("Upgrade", UpgradeWithDelay.type) { it.upgrade }
             property("EndFX", ReferenceValue<FXList> { listOf(FXList) }) { it.endFX }
             property("Modifier", ListValue(ModifierEntry.type)) { it.modifier }

@@ -2,6 +2,12 @@
 
 # Bfme2-idea-plugin Changelog
 
+## Unreleased
+
+### Fixed
+
+- `PlayerPositions` of an `AIBase` and `ModelCondition` of a `ModifierList` accept several values, like the engine
+
 ## `1.0.4`
 
 ### Changed
