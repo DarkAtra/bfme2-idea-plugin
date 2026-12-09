@@ -151,6 +151,15 @@
         />
         <localInspection
             language="SageEngineIni"
+            shortName="SageEngineIniOverriddenArmor"
+            displayName="Overridden armor value"
+            groupName="Sage Engine INI"
+            enabledByDefault="true"
+            level="WARNING"
+            implementationClass="de.darkatra.bfme2.ini.validation.SageEngineIniOverriddenArmorInspection"
+        />
+        <localInspection
+            language="SageEngineIni"
             shortName="SageEngineIniSpuriousBlockLabel"
             displayName="Ignored &apos;=&apos; in block header"
             groupName="Sage Engine INI"

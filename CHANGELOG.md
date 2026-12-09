@@ -10,7 +10,9 @@
 - Ranges whose low value is greater than their high value are reported, e.g. `BurstDelay = 20 15`, as are minimum properties that are
   greater than their maximum, e.g. `MinWeaponSpeed = 121` and `MaxWeaponSpeed = 100`
 - Quick fixes that turn ignored values into a comment and swap the values of inverted ranges
-- Condition and animation states of a draw module with the same conditions as an earlier state are reported
+- Condition and animation states of a draw module with the same conditions as an earlier state are reported, as are weapon and armor
+  sets of an object with the same `Conditions` as an earlier set
+- Damage types of an `Armor` that a later line overrides are reported, with a quick fix that removes them
 - Draw scripts that start a transition or compare the previous state with a name that the draw module doesn't declare are reported
 - String labels, e.g. `DisplayName = OBJECT:ElvenMallornTree`, that none of the `.str` and `.csf` string tables of the project and the
   additional directories contain are reported

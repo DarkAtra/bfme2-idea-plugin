@@ -1,3 +1,15 @@
+ini/armor.ini: 'LOGICAL_FIRE' is set again in line 3361, so this value has no effect
+ini/armor.ini: 'LOGICAL_FIRE' is set again in line 3379, so this value has no effect
+ini/armor.ini: 'LOGICAL_FIRE' is set again in line 3396, so this value has no effect
+ini/armor.ini: 'LOGICAL_FIRE' is set again in line 3413, so this value has no effect
+ini/armor.ini: 'LOGICAL_FIRE' is set again in line 5527, so this value has no effect
+ini/armor.ini: 'LOGICAL_FIRE' is set again in line 5544, so this value has no effect
+ini/armor.ini: 'LOGICAL_FIRE' is set again in line 5561, so this value has no effect
+ini/armor.ini: 'LOGICAL_FIRE' is set again in line 5578, so this value has no effect
+ini/armor.ini: 'LOGICAL_FIRE' is set again in line 5595, so this value has no effect
+ini/armor.ini: 'LOGICAL_FIRE' is set again in line 781, so this value has no effect
+ini/armor.ini: 'STRUCTURAL' is set again in line 3067, so this value has no effect
+ini/armor.ini: 'STRUCTURAL' is set again in line 5161, so this value has no effect
 ini/attributemodifier.ini: 'BolgUnpierceable' is declared more than once, also in line 14831
 ini/attributemodifier.ini: 'BolgUnpierceable' is declared more than once, also in line 14889
 ini/attributemodifier.ini: 'DurinPillarDebuff' is declared more than once, also in line 18593
@@ -1537,6 +1549,7 @@ ini/object/goodfaction/hordes/dale/laketownbowmen.ini: 'DaleLaketownBowmenHorde_
 ini/object/goodfaction/hordes/dale/laketownbowmen.ini: 'DaleLaketownBowmenHorde_Summoned' is declared more than once, also in line 308, line 398
 ini/object/goodfaction/hordes/dale/laketownbowmen.ini: 'DaleLaketownBowmenHorde_Summoned' is declared more than once, also in line 353, line 398
 ini/object/goodfaction/hordes/dale/laketownhorde.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
+ini/object/goodfaction/hordes/dale/menofthelakehorde.ini: The conditions of this WeaponSet are the same as those of the WeaponSet in line 28
 ini/object/goodfaction/hordes/dolamroth/amrothianguardsmen.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
 ini/object/goodfaction/hordes/dolamroth/dolamrothpikes.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
 ini/object/goodfaction/hordes/dolamroth/dolamrothswordsmen.ini: Cannot resolve ChildObject or Object or ObjectReskin 'LinhirBanner_Summoned'
@@ -1614,6 +1627,8 @@ ini/object/goodfaction/structures/arnor/arnortents.ini: The engine only reads th
 ini/object/goodfaction/structures/campaign/rohanroyalbanner.ini: Cannot resolve Locomotor 'FakeImmobileLocomotor'
 ini/object/goodfaction/structures/campaign/rohanroyalbanner.ini: Cannot resolve MappedImage 'BPRohan_GamlingBanner'
 ini/object/goodfaction/structures/campaign/rohanroyalbanner.ini: No state with StateName 'BeingConstructed' and no TransitionState 'BeingConstructed' in this Draw
+ini/object/goodfaction/structures/dale/draftytavern.ini: The conditions of this WeaponSet are the same as those of the WeaponSet in line 203
+ini/object/goodfaction/structures/dale/tradersguild.ini: The conditions of this WeaponSet are the same as those of the WeaponSet in line 253
 ini/object/goodfaction/structures/dolamroth/belfalasbeach.ini: Cannot resolve ObjectCreationList 'OCL_BelfalasBeachFlowerGrass1'
 ini/object/goodfaction/structures/dolamroth/fortress.ini: Expected SpecialPower, but 'Upgrade_MenFortressIvoryTower' is Upgrade
 ini/object/goodfaction/structures/dolamroth/gondorbulwark.ini: Cannot resolve MappedImage 'UIGondorBattleTower'
@@ -1820,6 +1835,7 @@ ini/object/goodfaction/units/arnor/fornostwarden.ini: The conditions of this Ani
 ini/object/goodfaction/units/arnor/fornostwarden.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 852
 ini/object/goodfaction/units/arnor/fornostwarden.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 871
 ini/object/goodfaction/units/arnor/fornostwarden.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 92
+ini/object/goodfaction/units/arnor/fornostwarden.ini: The conditions of this WeaponSet are the same as those of the WeaponSet in line 1255
 ini/object/goodfaction/units/arnor/malbeth.ini: No TransitionState 'TRANS_SheatheSword' in this Draw
 ini/object/goodfaction/units/campaign/aragorn.ini: No TransitionState 'TTRANS_SelectedToBoredSword' in this Draw
 ini/object/goodfaction/units/campaign/aragorn.ini: No state with StateName 'STATE_CaptainMounted' and no TransitionState 'STATE_CaptainMounted' in this Draw
@@ -2041,6 +2057,7 @@ ini/object/goodfaction/units/dale/dalemenguard.ini: The conditions of this Anima
 ini/object/goodfaction/units/dale/dalemenguard.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 862
 ini/object/goodfaction/units/dale/dalemenguard.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 882
 ini/object/goodfaction/units/dale/dalemenguard.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 901
+ini/object/goodfaction/units/dale/dalemenguard.ini: The conditions of this WeaponSet are the same as those of the WeaponSet in line 1281
 ini/object/goodfaction/units/dale/dalemenriders.ini: No TransitionState 'TRANS_Selected_To_Idle' in this Draw
 ini/object/goodfaction/units/dale/daleroyalguard.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
 ini/object/goodfaction/units/dale/dalespearmen.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
@@ -2457,6 +2474,7 @@ ini/object/goodfaction/units/elven/gwaihir.ini: No state with StateName 'Grab' a
 ini/object/goodfaction/units/elven/haldir.ini: No state with StateName 'STATE_CaptainMounted' and no TransitionState 'STATE_CaptainMounted' in this Draw
 ini/object/goodfaction/units/elven/haldir.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 1544
 ini/object/goodfaction/units/elven/legolas.ini: No TransitionState 'TRANS_SwitchFromAttentionSword' in this Draw
+ini/object/goodfaction/units/elven/orophin.ini: The conditions of this WeaponSet are the same as those of the WeaponSet in line 1242
 ini/object/goodfaction/units/elven/pathstalkers.ini: No state with StateName 'STATE_Running' and no TransitionState 'STATE_Running' in this Draw
 ini/object/goodfaction/units/elven/radagast.ini: Cannot resolve CommandButton 'Command_RadagastDismount'
 ini/object/goodfaction/units/elven/radagastsummoned.ini: Cannot resolve CommandButton 'Command_RadagastDismount'
@@ -2478,6 +2496,7 @@ ini/object/goodfaction/units/gondor/denethor.ini: No state with StateName 'Dwarf
 ini/object/goodfaction/units/gondor/denethor.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 38
 ini/object/goodfaction/units/gondor/denethor.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 58
 ini/object/goodfaction/units/gondor/denethor.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 77
+ini/object/goodfaction/units/gondor/denethor.ini: The conditions of this WeaponSet are the same as those of the WeaponSet in line 483
 ini/object/goodfaction/units/highpass/highpassambusher.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 38
 ini/object/goodfaction/units/highpass/highpassambusher.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 54
 ini/object/goodfaction/units/highpass/highpassglaivemen.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
@@ -2570,6 +2589,7 @@ ini/object/goodfaction/units/ithilien/ithilienskirmisher.ini: No TransitionState
 ini/object/goodfaction/units/ithilien/ithilienskirmisher.ini: No TransitionState 'TRANS_Sword_To_Bow' in this Draw
 ini/object/goodfaction/units/ithilien/ithilienskirmisher.ini: No state with StateName 'STATE_Selected' and no TransitionState 'STATE_Selected' in this Draw
 ini/object/goodfaction/units/ithilien/ithilienskirmisher.ini: No state with StateName 'STATE_Selected_Bow' and no TransitionState 'STATE_Selected_Bow' in this Draw
+ini/object/goodfaction/units/ithilien/ithilienskirmisher.ini: The conditions of this WeaponSet are the same as those of the WeaponSet in line 415
 ini/object/goodfaction/units/ithilien/ithilientrebuchet.ini: Cannot resolve AttackPriority 'AttackPriority_SIEGEWEAPON'
 ini/object/goodfaction/units/ithilien/mablung.ini: No TransitionState 'TRANS_BowToSword' in this Draw
 ini/object/goodfaction/units/ithilien/mablung.ini: No TransitionState 'TRANS_Bow_To_Sword' in this Draw

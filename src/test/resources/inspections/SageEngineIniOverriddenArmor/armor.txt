@@ -1,0 +1,2 @@
+armor.ini:3:13: WARNING 'STRUCTURAL' 'STRUCTURAL' is set again in line 5, so this value has no effect
+armor.ini:8:13: WARNING 'SLASH' The DEFAULT in line 9 sets every damage type, so this value has no effect
