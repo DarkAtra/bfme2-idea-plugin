@@ -15,6 +15,8 @@
 - Damage types of an `Armor` that a later line overrides are reported, with a quick fix that removes them
 - Weapons, armors, FX lists, object creation lists, locomotors, command buttons, command sets and modifier lists that nothing references are
   reported as unused
+- Models and sound files that neither the project nor the additional directories contain are reported, including the files of their `.big`
+  archives, e.g. of the game folders
 - Draw scripts that start a transition or compare the previous state with a name that the draw module doesn't declare are reported
 - String labels, e.g. `DisplayName = OBJECT:ElvenMallornTree`, that none of the `.str` and `.csf` string tables of the project and the
   additional directories contain are reported
