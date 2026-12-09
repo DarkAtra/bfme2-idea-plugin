@@ -48,6 +48,6 @@ class SageEngineIniDeclarationIndexVersionTest {
     }
 
     private companion object {
-        val INDEXED_RULES = 37 to "1cc250fed1cde9f304356f8c2faccc695a07c2da9bb5160aded8e7f801403b9a"
+        val INDEXED_RULES = 38 to "fa56d1b42e5a09317a7999e05ac368a2bfa004ce0c6320555a7115f078ff7a5f"
     }
 }

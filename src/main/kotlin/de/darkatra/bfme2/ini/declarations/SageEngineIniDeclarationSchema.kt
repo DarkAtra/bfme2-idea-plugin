@@ -136,16 +136,27 @@ object SageEngineIniDeclarationSchema {
         val references = MutableList<WordReference?>(words.size) { null }
         val keyedComponents = mutableSetOf<SageIniComponent<*, *>>()
         val positionalWords = mutableListOf<Int>()
-        words.forEachIndexed { index, word ->
+        var index = 0
+        while (index < words.size) {
+            val word = words[index]
             val separator = word.indexOf(':')
             if (separator < 0) {
-                positionalWords += index
-                return@forEachIndexed
+                positionalWords += index++
+                continue
             }
             // words like `FollowBone:Yes` that don't name a component are options
-            val component = type.components.firstOrNull { it.name.equals(word.substring(0, separator), ignoreCase = true) } ?: return@forEachIndexed
-            keyedComponents += component
-            references[index] = wordReference(component.type, word.substring(separator + 1))?.copy(nameOffset = separator + 1)
+            val component = type.components.firstOrNull { it.name.equals(word.substring(0, separator), ignoreCase = true) }
+            if (component != null) {
+                keyedComponents += component
+                // the value can also follow the key as a word of its own, e.g. `Name: FX_TrollRightFootStep`
+                if (separator == word.length - 1 && index + 1 < words.size) {
+                    references[index + 1] = wordReference(component.type, words[index + 1])
+                    index++
+                } else {
+                    references[index] = wordReference(component.type, word.substring(separator + 1))?.copy(nameOffset = separator + 1)
+                }
+            }
+            index++
         }
 
         val components = type.components.filterNot { it in keyedComponents }

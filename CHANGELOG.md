@@ -26,6 +26,8 @@
 - The delays, counts, lifetimes and sizes of the `System` in an `FXParticleSystem` are read as ranges, and the `Size` substitutions of a
   `FontSubstitution` are accepted
 - `CommandSet` slots outside of 1 to 33, which the engine doesn't know, are reported as unknown properties
+- The `FXList`s of `FXEvent`s, of `MajorFX` and `MinorFX` in a `DamageFX` and of a `FireFXList` are references, also when the name
+  follows its key as a separate word, e.g. `Name: FX_TrollRightFootStep`, and quoted references are found
 
 ## `1.0.4`
 

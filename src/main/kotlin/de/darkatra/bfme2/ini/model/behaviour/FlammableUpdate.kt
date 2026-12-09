@@ -13,6 +13,7 @@ import de.darkatra.bfme2.ini.model.common.SageIniValueType.ReferenceValue
 import de.darkatra.bfme2.ini.model.common.SageIniValueType.StringValue
 import de.darkatra.bfme2.ini.model.`object`.AudioEvent
 import de.darkatra.bfme2.ini.model.value.DamageType
+import de.darkatra.bfme2.ini.model.value.FXListAtFireBone
 import de.darkatra.bfme2.ini.model.value.SageReference
 
 data class FlammableUpdate(
@@ -25,7 +26,7 @@ data class FlammableUpdate(
     @SageIniName("BurnedDelay") val burnedDelay: Int = 0,
     @SageIniName("BurningSoundName") val burningSoundName: SageReference<AudioEvent>? = null,
     @SageIniName("BurnContained") val burnContained: Boolean = false,
-    @SageIniName("FireFXList") val fireFXList: List<Map<String, String>> = emptyList(),
+    @SageIniName("FireFXList") val fireFXList: List<FXListAtFireBone> = emptyList(),
     @SageIniName("SwapModelWhenAflame") val swapModelWhenAflame: Boolean = false,
     @SageIniName("SwapModelWhenQuenched") val swapModelWhenQuenched: Boolean = false,
     @SageIniName("RunToWater") val runToWater: Boolean = false,
@@ -51,7 +52,7 @@ data class FlammableUpdate(
             property("BurnedDelay", IntValue) { it.burnedDelay }
             property("BurningSoundName", ReferenceValue<AudioEvent> { listOf(AudioEvent) }) { it.burningSoundName }
             property("BurnContained", BooleanValue) { it.burnContained }
-            property("FireFXList", ListValue(MapValue(StringValue, StringValue))) { it.fireFXList }
+            property("FireFXList", ListValue(FXListAtFireBone.type)) { it.fireFXList }
             property("SwapModelWhenAflame", BooleanValue) { it.swapModelWhenAflame }
             property("SwapModelWhenQuenched", BooleanValue) { it.swapModelWhenQuenched }
             property("RunToWater", BooleanValue) { it.runToWater }

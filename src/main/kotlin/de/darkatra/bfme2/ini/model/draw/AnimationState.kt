@@ -10,6 +10,7 @@ import de.darkatra.bfme2.ini.model.common.SageIniValueType.ListValue
 import de.darkatra.bfme2.ini.model.common.SageIniValueType.ReferenceValue
 import de.darkatra.bfme2.ini.model.common.SageNestedAttribute
 import de.darkatra.bfme2.ini.model.`object`.FXList
+import de.darkatra.bfme2.ini.model.value.FXEvent
 import de.darkatra.bfme2.ini.model.value.Opaque
 import de.darkatra.bfme2.ini.model.value.ParticleSysBone
 import de.darkatra.bfme2.ini.model.value.SageReference
@@ -25,7 +26,7 @@ open class AnimationState(
     @SageIniName("ShareAnimation") open val shareAnimation: Boolean = false,
     @SageIniName("AllowRepeatInRandomPick") open val allowRepeatInRandomPick: Boolean = false,
     @SageIniName("ParticleSysBone") open val particleSysBone: List<ParticleSysBone> = emptyList(),
-    @SageIniName("FXEvent") open val fXEvent: List<Untyped> = emptyList(),
+    @SageIniName("FXEvent") open val fXEvent: List<FXEvent> = emptyList(),
     @SageIniName("LuaEvent") open val luaEvent: List<Untyped> = emptyList(),
     @SageIniName("BeginScript") open val beginScript: Opaque? = null,
     @SageIniName("Animation") open val animation: List<Animation> = emptyList(),
@@ -43,7 +44,7 @@ open class AnimationState(
             property("ShareAnimation", BooleanValue) { it.shareAnimation }
             property("AllowRepeatInRandomPick", BooleanValue) { it.allowRepeatInRandomPick }
             property("ParticleSysBone", ListValue(ParticleSysBone.type)) { it.particleSysBone }
-            property("FXEvent", ListValue(Untyped.type)) { it.fXEvent }
+            property("FXEvent", ListValue(FXEvent.type)) { it.fXEvent }
             property("LuaEvent", ListValue(Untyped.type)) { it.luaEvent }
             property("BeginScript", Opaque.type) { it.beginScript }
             property("Animation", ListValue(BlockValue<Animation> { listOf(Animation) })) { it.animation }

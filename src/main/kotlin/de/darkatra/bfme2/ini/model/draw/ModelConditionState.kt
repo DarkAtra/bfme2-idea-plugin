@@ -12,6 +12,7 @@ import de.darkatra.bfme2.ini.model.common.SageIniValueType.StringValue
 import de.darkatra.bfme2.ini.model.common.SageIniValueType.UnsignedIntValue
 import de.darkatra.bfme2.ini.model.common.SageNestedAttribute
 import de.darkatra.bfme2.ini.model.`object`.MappedImage
+import de.darkatra.bfme2.ini.model.value.FXEvent
 import de.darkatra.bfme2.ini.model.value.Opaque
 import de.darkatra.bfme2.ini.model.value.ParticleSysBone
 import de.darkatra.bfme2.ini.model.value.SageReference
@@ -28,7 +29,7 @@ open class ModelConditionState(
     @SageIniName("ParticleSysBone") open val particleSysBone: List<ParticleSysBone> = emptyList(),
     @SageIniName("WeaponLaunchBone") open val weaponLaunchBone: List<Untyped> = emptyList(),
     @SageIniName("WeaponFireFXBone") open val weaponFireFXBone: List<Untyped> = emptyList(),
-    @SageIniName("FXEvent") open val fXEvent: List<Untyped> = emptyList(),
+    @SageIniName("FXEvent") open val fXEvent: List<FXEvent> = emptyList(),
     @SageIniName("Texture") open val texture: List<TextureFile> = emptyList(),
     @SageIniName("RetainSubObjects") open val retainSubObjects: Boolean = false,
     @SageIniName("ModelAnimationPrefix") open val modelAnimationPrefix: String = "",
@@ -69,7 +70,7 @@ open class ModelConditionState(
             property("ParticleSysBone", ListValue(ParticleSysBone.type)) { it.particleSysBone }
             property("WeaponLaunchBone", ListValue(Untyped.type)) { it.weaponLaunchBone }
             property("WeaponFireFXBone", ListValue(Untyped.type)) { it.weaponFireFXBone }
-            property("FXEvent", ListValue(Untyped.type)) { it.fXEvent }
+            property("FXEvent", ListValue(FXEvent.type)) { it.fXEvent }
             property("Texture", ListValue(TextureFile.type)) { it.texture }
             property("RetainSubObjects", BooleanValue) { it.retainSubObjects }
             property("ModelAnimationPrefix", StringValue) { it.modelAnimationPrefix }

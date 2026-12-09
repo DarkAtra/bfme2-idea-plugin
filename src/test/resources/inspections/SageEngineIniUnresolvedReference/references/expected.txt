@@ -1,3 +1,6 @@
+data/draw.ini:4:54: WARNING 'FX_MissingFootStep' Cannot resolve FXList 'FX_MissingFootStep'
+data/draw.ini:8:25: WARNING 'FX_MissingSmoke' Cannot resolve FXList 'FX_MissingSmoke'
+data/draw.ini:12:21: WARNING 'FX_MissingHit' Cannot resolve FXList 'FX_MissingHit'
 data/object.ini:10:26: WARNING 'ElvenMallornTreeArrowz' Cannot resolve Weapon 'ElvenMallornTreeArrowz'
 data/object.ini:14:17: WARNING 'ElvenMallornTreeCommandSet' Expected Armor, but 'ElvenMallornTreeCommandSet' is CommandSet
 data/object.ini:18:42: WARNING 'ElvenMallornTre' Cannot resolve ChildObject or Object or ObjectReskin 'ElvenMallornTre'

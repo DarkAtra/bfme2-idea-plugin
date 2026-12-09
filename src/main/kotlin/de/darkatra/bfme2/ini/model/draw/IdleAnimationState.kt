@@ -4,6 +4,7 @@ import de.darkatra.bfme2.ini.model.common.SageBlockHeader
 import de.darkatra.bfme2.ini.model.common.SageIniBlockDescriptor
 import de.darkatra.bfme2.ini.model.common.SageIniName
 import de.darkatra.bfme2.ini.model.`object`.FXList
+import de.darkatra.bfme2.ini.model.value.FXEvent
 import de.darkatra.bfme2.ini.model.value.Opaque
 import de.darkatra.bfme2.ini.model.value.ParticleSysBone
 import de.darkatra.bfme2.ini.model.value.SageReference
@@ -19,7 +20,7 @@ data class IdleAnimationState(
     @SageIniName("ShareAnimation") override val shareAnimation: Boolean = false,
     @SageIniName("AllowRepeatInRandomPick") override val allowRepeatInRandomPick: Boolean = false,
     @SageIniName("ParticleSysBone") override val particleSysBone: List<ParticleSysBone> = emptyList(),
-    @SageIniName("FXEvent") override val fXEvent: List<Untyped> = emptyList(),
+    @SageIniName("FXEvent") override val fXEvent: List<FXEvent> = emptyList(),
     @SageIniName("LuaEvent") override val luaEvent: List<Untyped> = emptyList(),
     @SageIniName("BeginScript") override val beginScript: Opaque? = null,
     @SageIniName("Animation") override val animation: List<Animation> = emptyList(),

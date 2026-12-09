@@ -111,7 +111,8 @@ class SageEngineIniDeclarationIndex : FileBasedIndexExtension<String, Declaratio
         }
 
         values.split(WHITESPACE)
-            .map { it.trim() }
+            // quoted names, e.g. `ChainedButton = "Command_TeleportStoredList"`
+            .map { it.trim().removeSurrounding("\"") }
             .filter { it.isNotEmpty() }
             // keyed words such as `RiderOCL:OCL_RohirrimSpawnDeadRider` reference the declaration after the `:`
             .flatMap { listOf(it, it.substringAfter(':')).distinct() }
@@ -143,7 +144,7 @@ class SageEngineIniDeclarationIndex : FileBasedIndexExtension<String, Declaratio
 
     override fun getValueExternalizer(): DataExternalizer<DeclarationOccurrence> = OccurrenceExternalizer
 
-    override fun getVersion(): Int = 37
+    override fun getVersion(): Int = 38
 
     override fun getInputFilter(): FileBasedIndex.InputFilter = object : DefaultFileTypeSpecificInputFilter(SageEngineIniFileType) {
 

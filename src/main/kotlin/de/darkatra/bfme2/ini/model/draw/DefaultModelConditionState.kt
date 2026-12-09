@@ -4,6 +4,7 @@ import de.darkatra.bfme2.ini.model.common.SageBlockHeader
 import de.darkatra.bfme2.ini.model.common.SageIniBlockDescriptor
 import de.darkatra.bfme2.ini.model.common.SageIniName
 import de.darkatra.bfme2.ini.model.`object`.MappedImage
+import de.darkatra.bfme2.ini.model.value.FXEvent
 import de.darkatra.bfme2.ini.model.value.Opaque
 import de.darkatra.bfme2.ini.model.value.ParticleSysBone
 import de.darkatra.bfme2.ini.model.value.SageReference
@@ -20,7 +21,7 @@ data class DefaultModelConditionState(
     @SageIniName("ParticleSysBone") override val particleSysBone: List<ParticleSysBone> = emptyList(),
     @SageIniName("WeaponLaunchBone") override val weaponLaunchBone: List<Untyped> = emptyList(),
     @SageIniName("WeaponFireFXBone") override val weaponFireFXBone: List<Untyped> = emptyList(),
-    @SageIniName("FXEvent") override val fXEvent: List<Untyped> = emptyList(),
+    @SageIniName("FXEvent") override val fXEvent: List<FXEvent> = emptyList(),
     @SageIniName("Texture") override val texture: List<TextureFile> = emptyList(),
     @SageIniName("RetainSubObjects") override val retainSubObjects: Boolean = false,
     @SageIniName("ModelAnimationPrefix") override val modelAnimationPrefix: String = "",
