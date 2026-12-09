@@ -44,6 +44,8 @@ ini/commandbutton.ini: 'Command_SpecialAbilityShelobTerror' is declared more tha
 ini/commandbutton.ini: 'Command_SpecialAbilityShelobTerror' is declared more than once, also in line 8540
 ini/commandbutton.ini: Cannot resolve ChildObject or Object or ObjectReskin 'AngmarCastleWallHub'
 ini/commandbutton.ini: Cannot resolve ChildObject or Object or ObjectReskin 'ArnorFortress_Tutorial'
+ini/commandbutton.ini: Cannot resolve ChildObject or Object or ObjectReskin 'ArnorHeroStatue'
+ini/commandbutton.ini: Cannot resolve ChildObject or Object or ObjectReskin 'ArnorHseHeal'
 ini/commandbutton.ini: Cannot resolve ChildObject or Object or ObjectReskin 'ElvenLindonKnightHorde'
 ini/commandbutton.ini: Cannot resolve ChildObject or Object or ObjectReskin 'GuldurSpiderlingHorde'
 ini/commandbutton.ini: Cannot resolve ChildObject or Object or ObjectReskin 'RivendellWallHubSmall'
@@ -249,17 +251,32 @@ ini/createaherosystemwraith.inc: Cannot resolve Upgrade '@Upgrade_CHSP02'
 ini/createaherosystemwraith.inc: Cannot resolve Upgrade '@Upgrade_CHW07'
 ini/credits.ini: 'End' without an open block
 ini/default/object.ini: Unknown DamageType 'SELF'
+ini/default/skirmishaidata.ini: Cannot resolve ChildObject or Object or ObjectReskin 'RohanFirBirch'
 ini/default/skirmishaidata.ini: Unknown CombatChainUnitType 'SLAYER'
 ini/default/skirmishaidata.ini: Unknown CombatChainUnitType 'SPAM'
+ini/experiencelevels.ini: 'AngmarDenLevel1' is declared more than once, also in line 14993
+ini/experiencelevels.ini: 'AngmarDenLevel1' is declared more than once, also in line 15025
+ini/experiencelevels.ini: 'AngmarDenLevel2' is declared more than once, also in line 15002
+ini/experiencelevels.ini: 'AngmarDenLevel2' is declared more than once, also in line 15034
+ini/experiencelevels.ini: 'AngmarDenLevel3' is declared more than once, also in line 15012
+ini/experiencelevels.ini: 'AngmarDenLevel3' is declared more than once, also in line 15053
 ini/experiencelevels.ini: 'AragornLevelMP5' is declared more than once, also in line 2235
+ini/experiencelevels.ini: 'AragornLevelMP5' is declared more than once, also in line 2308
+ini/experiencelevels.ini: 'AragornLevelMP5' is declared more than once, also in line 3080
 ini/experiencelevels.ini: 'AragornLevelMP5' is declared more than once, also in line 3848
+ini/experiencelevels.ini: 'Balrog' is declared more than once, also in line 11691
+ini/experiencelevels.ini: 'Balrog' is declared more than once, also in line 11838
 ini/experiencelevels.ini: 'Balrog' is declared more than once, also in line 18354
 ini/experiencelevels.ini: 'Balrog' is declared more than once, also in line 18729
 ini/experiencelevels.ini: 'DwarvenFortressLevel1' is declared more than once, also in line 17860
 ini/experiencelevels.ini: 'DwarvenFortressLevel1' is declared more than once, also in line 6273
+ini/experiencelevels.ini: 'GoblinArcherLevel1' is declared more than once, also in line 16598
 ini/experiencelevels.ini: 'GoblinArcherLevel1' is declared more than once, also in line 16868
+ini/experiencelevels.ini: 'GoblinArcherLevel1' is declared more than once, also in line 777
 ini/experiencelevels.ini: 'GoblinArcherLevel1' is declared more than once, also in line 779
+ini/experiencelevels.ini: 'TomBombadilLevel10' is declared more than once, also in line 1579
 ini/experiencelevels.ini: 'TomBombadilLevel10' is declared more than once, also in line 1581
+ini/experiencelevels.ini: 'TomBombadilLevel10' is declared more than once, also in line 1596
 ini/experiencelevels.ini: 'TomBombadilLevel10' is declared more than once, also in line 1598
 ini/experiencelevels.ini: 'WitchKingLevel1' is declared more than once, also in line 15118
 ini/experiencelevels.ini: 'WitchKingLevel1' is declared more than once, also in line 23606
@@ -370,6 +387,8 @@ ini/fxlist.ini: Cannot resolve FXParticleSystem or ParticleSystem 'WitchKingOpen
 ini/fxlist.ini: Cannot resolve FXParticleSystem or ParticleSystem 'WitheringWinterShafts'
 ini/fxlist.ini: Expected FXParticleSystem or ParticleSystem, but 'AngborHorn' is AudioEvent
 ini/fxlist.ini: The engine only reads the first value of 'Name' and ignores the rest of the line
+ini/fxparticlesystem.ini: 'ArrowSparkDust02' is declared more than once, also in line 83812
+ini/fxparticlesystem.ini: 'ArrowSparkDust02' is declared more than once, also in line 86769
 ini/fxparticlesystem.ini: 'CineClouds_2' is declared more than once, also in cinematicobjects.ini:1683
 ini/fxparticlesystem.ini: 'CineClouds_2' is declared more than once, also in cinematicobjects.ini:1686
 ini/fxparticlesystem.ini: 'ElegostKingsfoilFX03' is declared more than once, also in line 119375
@@ -477,6 +496,7 @@ ini/locomotor.ini: The engine only reads the first value of 'FastTurnRadius' and
 ini/mappedimages/aptimages/aptimages.ini: 'UCFormation_Line' is declared more than once, also in unitcommands.ini:335
 ini/mappedimages/aptimages/buildingradialbuttons.ini: 'BPCastleWall' is declared more than once, also in line 1243
 ini/mappedimages/aptimages/buildingradialbuttons.ini: 'BPCastleWall' is declared more than once, also in line 3611
+ini/mappedimages/aptimages/buildingradialbuttons.ini: 'BPCastleWall' is declared more than once, also in line 3619
 ini/mappedimages/aptimages/buildingradialbuttons.ini: 'BPRHelmsDeep' is declared more than once, also in line 1011
 ini/mappedimages/aptimages/buildingradialbuttons.ini: 'BPRHelmsDeep' is declared more than once, also in line 1499
 ini/mappedimages/aptimages/cahportraits.ini: 'CPDwarfSage' is declared more than once, also in heroui.ini:335
@@ -548,6 +568,8 @@ ini/music.ini: 'aotr_haldirjoins' is declared more than once, also in line 528
 ini/music.ini: The engine only reads the first value of 'Volume' and ignores the rest of the line
 ini/object/cinematic/cinematicobjects.ini: 'CineClouds_2' is declared more than once, also in fxparticlesystem.ini:16248
 ini/object/cinematic/cinematicobjects.ini: 'SELECTABLE' is listed more than once
+ini/object/cinematic/cinematicobjects.ini: Cannot resolve CommandSet 'BatteringRamCommandSet'
+ini/object/cinematic/cinematicobjects.ini: Cannot resolve CommandSet 'PorterCommandSet'
 ini/object/cinematic/cinematicobjects.ini: Cannot resolve MappedImage 'UPMordor_Porter'
 ini/object/cinematic/cinematicobjects.ini: No TransitionState 'TRANS_AboutToHitGround_To_Idle' in this Draw
 ini/object/cinematic/cinematicobjects.ini: No TransitionState 'TRANS_DrawSword' in this Draw
@@ -595,6 +617,8 @@ ini/object/cinematic/cinematicobjects.ini: The conditions of this AnimationState
 ini/object/cinematic/cinematicobjects.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 24683
 ini/object/cinematic/cinematicobjects.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 32826
 ini/object/cinematic/cinematicobjects.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 32933
+ini/object/cinematic/lastallianceunits.ini: Cannot resolve ChildObject or Object or ObjectReskin 'LAElvenWarriorLineFormation'
+ini/object/cinematic/lastallianceunits.ini: Cannot resolve CommandSet 'RohanElvenWarriorDoubleHordeCommandSet'
 ini/object/cinematic/lastallianceunits.ini: Cannot resolve MappedImage 'HPNumenorean'
 ini/object/cinematic/lastallianceunits.ini: Cannot resolve MappedImage 'UPGondor_Banner'
 ini/object/cinematic/lastallianceunits.ini: Cannot resolve MappedImage 'UPNumenorean_Archer'
@@ -681,6 +705,7 @@ ini/object/createahero/createaheroweaponupgrades.inc: Unknown WeaponSetCondition
 ini/object/demotest/demotest.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 3942
 ini/object/evilfaction/hordes/angmar/angmarhordes.ini: 'HaradBeruthielWarriorsHorde_Summoned' is declared more than once, also in blacknumenoreanwarriorshorde.ini:424
 ini/object/evilfaction/hordes/angmar/angmarhordes.ini: Cannot resolve ChildObject or Object or ObjectReskin 'AngmarRhudaurSpearmenPorcupine'
+ini/object/evilfaction/hordes/angmar/angmarhordes.ini: Cannot resolve CommandSet 'AngmarDarkDunedainHordeCommandSet_Summoned'
 ini/object/evilfaction/hordes/angmar/gundabadspearmanhorde.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
 ini/object/evilfaction/hordes/campaign/ruffianhorde.ini: Cannot resolve AttackPriority 'AttackPriority_SIEGEWEAPON'
 ini/object/evilfaction/hordes/dolguldur/orcpikemanhorde.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
@@ -1583,6 +1608,7 @@ ini/object/goodfaction/structures/arnor/arnorcampsandcastles.ini: Expected FXPar
 ini/object/goodfaction/structures/arnor/arnorcampsandcastles.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 339
 ini/object/goodfaction/structures/arnor/arnorcampsandcastles.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 364
 ini/object/goodfaction/structures/arnor/arnorforge.ini: Cannot resolve Upgrade 'Upgrade_RohanHeavyArmorForRohirrim'
+ini/object/goodfaction/structures/arnor/arnorfortress.ini: Expected SpecialPower, but 'Upgrade_MenFortressIvoryTower' is Upgrade
 ini/object/goodfaction/structures/arnor/arnorstonemaker.ini: Cannot resolve MappedImage 'BPGStoneWorker'
 ini/object/goodfaction/structures/arnor/arnortents.ini: The engine only reads the first value of 'UpgradeToRemove' and ignores the rest of the line
 ini/object/goodfaction/structures/campaign/rohanroyalbanner.ini: Cannot resolve Locomotor 'FakeImmobileLocomotor'
@@ -2175,6 +2201,7 @@ ini/object/goodfaction/units/dwarven/captainofdale.ini: Cannot resolve MappedIma
 ini/object/goodfaction/units/dwarven/captainofdale.ini: No state with StateName 'Sword' and no TransitionState 'Sword' in this Draw
 ini/object/goodfaction/units/dwarven/captainofdale.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 863
 ini/object/goodfaction/units/dwarven/captainofdale.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 867
+ini/object/goodfaction/units/dwarven/catapult.ini: Expected CommandButton, but 'SpecialAbilityDwarvenIronHillsCatapultExpansionOilBarrels' is SpecialPower
 ini/object/goodfaction/units/dwarven/catapult.ini: No TransitionState 'TRANS_FROM_JUST_BUILT' in this Draw
 ini/object/goodfaction/units/dwarven/catapult.ini: No TransitionState 'Trans_Stand_To_Move' in this Draw
 ini/object/goodfaction/units/dwarven/catapult.ini: No state with StateName 'JUST_BUILT' and no TransitionState 'JUST_BUILT' in this Draw
@@ -3242,6 +3269,7 @@ ini/object/neutral/aotrstonetroll.ini: The conditions of this AnimationState are
 ini/object/neutral/aotrstonetroll.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 976
 ini/object/neutral/barrowwight.ini: No state with StateName 'STATE_Selected' and no TransitionState 'STATE_Selected' in this Draw
 ini/object/neutral/captureflag.ini: Cannot resolve MappedImage 'BPGCamp_Plot'
+ini/object/neutral/customstuff.ini: Cannot resolve ModifierList 'CustomHeroModifier_'
 ini/object/neutral/customstuff.ini: Cannot resolve Weapon 'CustomDwarfDefender'
 ini/object/neutral/customstuff.ini: No state with StateName 'STATE_Running' and no TransitionState 'STATE_Running' in this Draw
 ini/object/neutral/customstuff.ini: No state with StateName 'Sword' and no TransitionState 'Sword' in this Draw
@@ -3315,6 +3343,7 @@ ini/object/system/system.ini: Cannot resolve FXParticleSystem or ParticleSystem 
 ini/object/system/system.ini: Cannot resolve FXParticleSystem or ParticleSystem 'RainHit2'
 ini/object/system/system.ini: Cannot resolve ModifierList 'SwirlingMistsDebuff'
 ini/object/system/system.ini: Cannot resolve Upgrade 'Upgrade_ArmorofOld'
+ini/object/system/system.ini: Cannot resolve Weapon 'CalltheHordeBonus'
 ini/object/system/system.ini: Expected CommandButton, but 'SpellBookBloodRapture' is SpecialPower
 ini/object/system/system.ini: Expected CommandButton, but 'SpellBookGondorBulwark' is SpecialPower
 ini/object/system/system.ini: Expected FXParticleSystem or ParticleSystem, but 'FX_BarrowCorruption' is FXList
@@ -3495,6 +3524,7 @@ ini/voice.ini: 'FrumgarVoiceSelectBattle' is declared more than once, also in li
 ini/voice.ini: 'GlorfindelNewVoiceMoveGarrison' is declared more than once, also in line 140368
 ini/voice.ini: 'GlorfindelNewVoiceMoveGarrison' is declared more than once, also in line 140376
 ini/voice.ini: 'LegolasKnifeModeMS' is declared more than once, also in soundeffects.ini:20719
+ini/voice.ini: 'LegolasKnifeModeMS' is declared more than once, also in soundeffects.ini:22109
 ini/voice.ini: 'LegolasKnifeModeMS' is declared more than once, also in soundeffects.ini:22125
 ini/voice.ini: 'MGAmonH_Aragorn030' is declared more than once, also in line 102213
 ini/voice.ini: 'MGAmonH_Aragorn030' is declared more than once, also in line 102223
