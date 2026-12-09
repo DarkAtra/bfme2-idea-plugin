@@ -126,6 +126,34 @@ class SageEngineIniRemoveAssignmentQuickFix(
 }
 
 /**
+ * Turns the highlighted range of a problem and the rest of its line into a comment, e.g. words the engine ignores after a value.
+ */
+class SageEngineIniCommentOutQuickFix : LocalQuickFix {
+
+    override fun getFamilyName(): String = "Turn into a comment"
+
+    override fun applyFix(project: Project, descriptor: ProblemDescriptor) {
+        val element = descriptor.psiElement ?: return
+        val start = element.textRange.startOffset + (descriptor.textRangeInElement?.startOffset ?: 0)
+        element.editDocument(project) { it.insertString(start, "; ") }
+    }
+}
+
+/**
+ * Swaps the low and high value of a range, e.g. `BurstDelay = 20 15`.
+ */
+class SageEngineIniSwapRangeQuickFix(private val replacement: String) : LocalQuickFix {
+
+    override fun getFamilyName(): String = "Swap low and high value"
+
+    override fun applyFix(project: Project, descriptor: ProblemDescriptor) {
+        val element = descriptor.psiElement ?: return
+        val range = (descriptor.textRangeInElement ?: return).shiftRight(element.textRange.startOffset)
+        element.editDocument(project) { it.replaceString(range.startOffset, range.endOffset, replacement) }
+    }
+}
+
+/**
  * Removes an `=` that doesn't belong there, e.g. in the block header `ThreatBreakdown = Tag` or in `RemoveModule = ModuleTag_Death`.
  */
 class SageEngineIniRemoveEqualsQuickFix : LocalQuickFix {

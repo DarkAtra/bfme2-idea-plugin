@@ -33,10 +33,13 @@ class SageEngineIniInvertedRangeInspection : LocalInspectionTool() {
                 val low = words.getOrNull(0)?.number() ?: return
                 val high = words.getOrNull(1)?.number() ?: return
                 if (low > high) {
+                    val range = TextRange(words[0].range.startOffset, words[1].range.endOffset)
+                    val separator = element.text.substring(words[0].range.endOffset, words[1].range.startOffset)
                     holder.registerProblem(
                         element,
-                        TextRange(words[0].range.startOffset, words[1].range.endOffset),
-                        "The low value ${words[0].text} is greater than the high value ${words[1].text}"
+                        range,
+                        "The low value ${words[0].text} is greater than the high value ${words[1].text}",
+                        SageEngineIniSwapRangeQuickFix(words[1].text + separator + words[0].text)
                     )
                 }
             }

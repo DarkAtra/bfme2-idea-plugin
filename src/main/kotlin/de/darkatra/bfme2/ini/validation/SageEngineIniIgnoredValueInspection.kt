@@ -37,7 +37,8 @@ class SageEngineIniIgnoredValueInspection : LocalInspectionTool() {
                 holder.registerProblem(
                     element,
                     TextRange(words[1].range.startOffset, words.last().range.endOffset),
-                    "The engine only reads the first value of '${element.propertyName}' and ignores the rest of the line"
+                    "The engine only reads the first value of '${element.propertyName}' and ignores the rest of the line",
+                    SageEngineIniCommentOutQuickFix()
                 )
             }
         }
