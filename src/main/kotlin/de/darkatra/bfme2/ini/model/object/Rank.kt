@@ -5,7 +5,7 @@ import de.darkatra.bfme2.ini.model.common.SageIniBlockDescriptor
 import de.darkatra.bfme2.ini.model.common.SageIniName
 import de.darkatra.bfme2.ini.model.common.SageIniObject
 import de.darkatra.bfme2.ini.model.common.SageIniValueType.IntValue
-import de.darkatra.bfme2.ini.model.common.SageIniValueType.StringValue
+import de.darkatra.bfme2.ini.model.common.SageIniValueType.StringLabelValue
 import de.darkatra.bfme2.ini.model.common.SageIniValueType.UnsignedIntValue
 import de.darkatra.bfme2.ini.model.value.Opaque
 
@@ -26,7 +26,7 @@ data class Rank(
             property("SkillPointsNeededDefault", IntValue) { it.skillPointsNeededDefault }
             property("SkillPointsNeededCampaign", IntValue) { it.skillPointsNeededCampaign }
             property("SciencePurchasePointsGranted", UnsignedIntValue) { it.sciencePurchasePointsGranted }
-            property("RankName", StringValue) { it.rankName }
+            property("RankName", StringLabelValue) { it.rankName }
             property("SciencesGranted", Opaque.type) { it.sciencesGranted }
             property("SkillPointsNeeded", IntValue) { it.skillPointsNeeded }
         },

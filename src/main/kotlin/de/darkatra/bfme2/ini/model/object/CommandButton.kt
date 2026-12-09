@@ -10,7 +10,7 @@ import de.darkatra.bfme2.ini.model.common.SageIniValueType.FloatValue
 import de.darkatra.bfme2.ini.model.common.SageIniValueType.IntValue
 import de.darkatra.bfme2.ini.model.common.SageIniValueType.ListValue
 import de.darkatra.bfme2.ini.model.common.SageIniValueType.ReferenceValue
-import de.darkatra.bfme2.ini.model.common.SageIniValueType.StringValue
+import de.darkatra.bfme2.ini.model.common.SageIniValueType.StringLabelValue
 import de.darkatra.bfme2.ini.model.ui.RadiusCursorTemplate
 import de.darkatra.bfme2.ini.model.value.ButtonBorderTypes
 import de.darkatra.bfme2.ini.model.value.CommandTypes
@@ -104,11 +104,11 @@ data class CommandButton(
             property("UnitSpecificSound", ListValue(ReferenceValue<SageAudio> { listOf(AudioEvent, Multisound) })) { it.unitSpecificSound }
             property("SetAutoAbilityUnitSound", ReferenceValue<AudioEvent> { listOf(AudioEvent) }) { it.setAutoAbilityUnitSound }
             property("SpecialPower", ReferenceValue<SpecialPower> { listOf(SpecialPower) }) { it.specialPower }
-            property("DescriptLabel", ListValue(StringValue)) { it.descriptLabel }
-            property("TextLabel", ListValue(StringValue)) { it.textLabel }
-            property("LacksPrerequisiteLabel", StringValue) { it.lacksPrerequisiteLabel }
-            property("ConflictingLabel", StringValue) { it.conflictingLabel }
-            property("PurchasedLabel", StringValue) { it.purchasedLabel }
+            property("DescriptLabel", ListValue(StringLabelValue)) { it.descriptLabel }
+            property("TextLabel", ListValue(StringLabelValue)) { it.textLabel }
+            property("LacksPrerequisiteLabel", StringLabelValue) { it.lacksPrerequisiteLabel }
+            property("ConflictingLabel", StringLabelValue) { it.conflictingLabel }
+            property("PurchasedLabel", StringLabelValue) { it.purchasedLabel }
             property("CreateAHeroUIPrerequisiteButtonName", ReferenceValue<CommandButton> { listOf(CommandButton) }) { it.createAHeroUIPrerequisiteButtonName }
             property("NeededUpgrade", ListValue(ReferenceValue<Upgrade> { listOf(Upgrade) })) { it.neededUpgrade }
             property("WeaponSlot", SlotTypes.type) { it.weaponSlot }

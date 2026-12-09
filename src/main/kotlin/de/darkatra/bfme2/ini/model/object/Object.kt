@@ -13,6 +13,7 @@ import de.darkatra.bfme2.ini.model.common.SageIniValueType.FloatValue
 import de.darkatra.bfme2.ini.model.common.SageIniValueType.IntValue
 import de.darkatra.bfme2.ini.model.common.SageIniValueType.ListValue
 import de.darkatra.bfme2.ini.model.common.SageIniValueType.ReferenceValue
+import de.darkatra.bfme2.ini.model.common.SageIniValueType.StringLabelValue
 import de.darkatra.bfme2.ini.model.common.SageIniValueType.StringValue
 import de.darkatra.bfme2.ini.model.common.SageIniValueType.UnsignedIntValue
 import de.darkatra.bfme2.ini.model.value.ContactPoint
@@ -48,9 +49,9 @@ open class Object(
             property("HeroSortOrder", IntValue) { it.section1.heroSortOrder }
             property("CommandSet", ReferenceValue<CommandSet> { listOf(CommandSet) }) { it.section1.commandSet }
             property("CommandPoints", IntValue) { it.section1.commandPoints }
-            property("DisplayName", StringValue) { it.section1.displayName }
-            property("RecruitText", StringValue) { it.section1.recruitText }
-            property("ReviveText", StringValue) { it.section1.reviveText }
+            property("DisplayName", StringLabelValue) { it.section1.displayName }
+            property("RecruitText", StringLabelValue) { it.section1.recruitText }
+            property("ReviveText", StringLabelValue) { it.section1.reviveText }
             property("Hotkey", Untyped.type) { it.section1.hotkey }
             property("VisionRange", FloatValue) { it.section1.visionRange }
             property("RefundValue", IntValue) { it.section1.refundValue }
@@ -61,7 +62,7 @@ open class Object(
             property("ThingClass", StringValue) { it.section1.thingClass }
             property("Side", FakeToken.type) { it.section1.side }
             property("FactionSide", FakeToken.type) { it.section1.factionSide }
-            property("Description", StringValue) { it.section1.description }
+            property("Description", StringLabelValue) { it.section1.description }
             property("SelectPortrait", ReferenceValue<MappedImage> { listOf(MappedImage) }) { it.section1.selectPortrait }
             property("ButtonImage", ReferenceValue<MappedImage> { listOf(MappedImage) }) { it.section1.buttonImage }
             property("RadarPriority", RadarPriority.type) { it.section1.radarPriority }
@@ -212,8 +213,8 @@ open class Object(
             property("Pickbox", Opaque.type) { it.section2.pickbox }
             property("DisplayColor", Rgba.type) { it.section2.displayColor }
             property("GeometryOther", ListValue(StringValue)) { it.section2.geometryOther }
-            property("DescriptionStrategic", Untyped.type) { it.section2.descriptionStrategic }
-            property("DisplayNameStrategic", Untyped.type) { it.section2.displayNameStrategic }
+            property("DescriptionStrategic", StringLabelValue) { it.section2.descriptionStrategic }
+            property("DisplayNameStrategic", StringLabelValue) { it.section2.displayNameStrategic }
             property("DisplayNameInvisibleForEnemy", Untyped.type) { it.section2.displayNameInvisibleForEnemy }
             property("AutoResolveUnitType", Opaque.type) { it.section2.autoResolveUnitType }
             property("AutoResolveBody", ReferenceValue<AutoResolveBody> { listOf(AutoResolveBody) }) { it.section2.autoResolveBody }

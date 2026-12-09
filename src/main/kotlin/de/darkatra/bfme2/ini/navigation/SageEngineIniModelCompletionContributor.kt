@@ -130,6 +130,7 @@ class SageEngineIniModelCompletionContributor : CompletionContributor() {
             is SageIniValueType.UnsignedIntValue -> "UInt"
             is SageIniValueType.FloatValue -> "Float"
             is SageIniValueType.StringValue -> "String"
+            is SageIniValueType.StringLabelValue -> "String label"
             is SageIniValueType.RawValue<*> -> type.name
             is SageIniValueType.AssetValue<*> -> "File (${type.extensions.joinToString()})"
             is SageIniValueType.EnumValue<*> -> type.name

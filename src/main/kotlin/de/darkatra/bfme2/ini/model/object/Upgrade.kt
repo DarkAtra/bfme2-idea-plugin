@@ -9,6 +9,7 @@ import de.darkatra.bfme2.ini.model.common.SageIniValueType.BooleanValue
 import de.darkatra.bfme2.ini.model.common.SageIniValueType.IntValue
 import de.darkatra.bfme2.ini.model.common.SageIniValueType.ListValue
 import de.darkatra.bfme2.ini.model.common.SageIniValueType.ReferenceValue
+import de.darkatra.bfme2.ini.model.common.SageIniValueType.StringLabelValue
 import de.darkatra.bfme2.ini.model.common.SageIniValueType.StringValue
 import de.darkatra.bfme2.ini.model.common.SageIniValueType.UnsignedIntValue
 import de.darkatra.bfme2.ini.model.value.FakeToken
@@ -56,7 +57,7 @@ data class Upgrade(
             property("GroupOrder", UnsignedIntValue) { it.groupOrder }
             property("UpgradeFX", ReferenceValue<FXList> { listOf(FXList) }) { it.upgradeFX }
             property("UnitSpecificSound", ReferenceValue<AudioEvent> { listOf(AudioEvent) }) { it.unitSpecificSound }
-            property("DisplayName", StringValue) { it.displayName }
+            property("DisplayName", StringLabelValue) { it.displayName }
             property("BuildTime", IntValue) { it.buildTime }
             property("BuildCost", IntValue) { it.buildCost }
             property("ButtonImage", ReferenceValue<MappedImage> { listOf(MappedImage) }) { it.buttonImage }

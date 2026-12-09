@@ -19,6 +19,11 @@ sealed interface SageIniValueType<out V> {
     data object StringValue : SageIniValueType<String>
 
     /**
+     * A label of the game's string tables (`.str` and `.csf` files), e.g. `OBJECT:ElvenMallornTree`.
+     */
+    data object StringLabelValue : SageIniValueType<String>
+
+    /**
      * A value whose structure is not known precisely yet (upstream `Untyped`, `Opaque` or `FakeEnum`).
      */
     class RawValue<V>(val name: String) : SageIniValueType<V>

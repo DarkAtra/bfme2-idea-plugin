@@ -4,7 +4,7 @@ import de.darkatra.bfme2.ini.model.common.SageBlockHeader
 import de.darkatra.bfme2.ini.model.common.SageIniBlockDescriptor
 import de.darkatra.bfme2.ini.model.common.SageIniName
 import de.darkatra.bfme2.ini.model.common.SageIniObject
-import de.darkatra.bfme2.ini.model.common.SageIniValueType.StringValue
+import de.darkatra.bfme2.ini.model.common.SageIniValueType.StringLabelValue
 import de.darkatra.bfme2.ini.model.value.Untyped
 
 data class CommandMap(
@@ -27,8 +27,8 @@ data class CommandMap(
             property("Modifiers", Untyped.type) { it.modifiers }
             property("UseableIn", Untyped.type) { it.useableIn }
             property("Category", Untyped.type) { it.category }
-            property("Description", StringValue) { it.description }
-            property("DisplayName", StringValue) { it.displayName }
+            property("Description", StringLabelValue) { it.description }
+            property("DisplayName", StringLabelValue) { it.displayName }
         },
     )
 }

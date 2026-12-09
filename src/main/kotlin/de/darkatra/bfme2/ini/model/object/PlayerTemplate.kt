@@ -9,6 +9,7 @@ import de.darkatra.bfme2.ini.model.common.SageIniValueType.FloatValue
 import de.darkatra.bfme2.ini.model.common.SageIniValueType.IntValue
 import de.darkatra.bfme2.ini.model.common.SageIniValueType.ListValue
 import de.darkatra.bfme2.ini.model.common.SageIniValueType.ReferenceValue
+import de.darkatra.bfme2.ini.model.common.SageIniValueType.StringLabelValue
 import de.darkatra.bfme2.ini.model.common.SageIniValueType.StringValue
 import de.darkatra.bfme2.ini.model.value.Coords
 import de.darkatra.bfme2.ini.model.value.FakeToken
@@ -108,7 +109,7 @@ data class PlayerTemplate(
             property("StartMoney", IntValue) { it.startMoney }
             property("PreferredColor", Rgb.type) { it.preferredColor }
             property("IntrinsicSciences", ListValue(ReferenceValue<Science> { listOf(Science) })) { it.intrinsicSciences }
-            property("DisplayName", StringValue) { it.displayName }
+            property("DisplayName", StringLabelValue) { it.displayName }
             property("ScoreScreenImage", ReferenceValue<MappedImage> { listOf(MappedImage) }) { it.scoreScreenImage }
             property("LoadScreenMusic", ReferenceValue<Multisound> { listOf(Multisound) }) { it.loadScreenMusic }
             property("IsObserver", BooleanValue) { it.isObserver }
