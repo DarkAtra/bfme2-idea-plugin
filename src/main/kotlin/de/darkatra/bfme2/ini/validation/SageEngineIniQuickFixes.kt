@@ -140,6 +140,27 @@ class SageEngineIniCommentOutQuickFix : LocalQuickFix {
 }
 
 /**
+ * Removes the highlighted word of a problem together with the whitespace before it, e.g. a flag that is listed twice.
+ */
+class SageEngineIniRemoveWordQuickFix : LocalQuickFix {
+
+    override fun getFamilyName(): String = "Remove repeated flag"
+
+    override fun applyFix(project: Project, descriptor: ProblemDescriptor) {
+        val element = descriptor.psiElement ?: return
+        val range = (descriptor.textRangeInElement ?: return).shiftRight(element.textRange.startOffset)
+        element.editDocument(project) { document ->
+            val text = document.charsSequence
+            var start = range.startOffset
+            while (start > 0 && (text[start - 1] == ' ' || text[start - 1] == '\t')) {
+                start--
+            }
+            document.deleteString(start, range.endOffset)
+        }
+    }
+}
+
+/**
  * Swaps the low and high value of a range, e.g. `BurstDelay = 20 15`.
  */
 class SageEngineIniSwapRangeQuickFix(private val replacement: String) : LocalQuickFix {

@@ -13,6 +13,7 @@
 - Draw scripts that start a transition or compare the previous state with a name that the draw module doesn't declare are reported
 - String labels, e.g. `DisplayName = OBJECT:ElvenMallornTree`, that none of the `.str` and `.csf` string tables of the project and the
   additional directories contain are reported
+- Flags that are listed more than once in the same value or both added and removed are reported, with a quick fix for repeated flags
 
 ### Fixed
 

@@ -547,6 +547,7 @@ ini/music.ini: 'aotr_haldirjoins' is declared more than once, also in line 524
 ini/music.ini: 'aotr_haldirjoins' is declared more than once, also in line 528
 ini/music.ini: The engine only reads the first value of 'Volume' and ignores the rest of the line
 ini/object/cinematic/cinematicobjects.ini: 'CineClouds_2' is declared more than once, also in fxparticlesystem.ini:16248
+ini/object/cinematic/cinematicobjects.ini: 'SELECTABLE' is listed more than once
 ini/object/cinematic/cinematicobjects.ini: Cannot resolve MappedImage 'UPMordor_Porter'
 ini/object/cinematic/cinematicobjects.ini: No TransitionState 'TRANS_AboutToHitGround_To_Idle' in this Draw
 ini/object/cinematic/cinematicobjects.ini: No TransitionState 'TRANS_DrawSword' in this Draw
@@ -611,10 +612,12 @@ ini/object/civilian/Glorfindel23_Maps Elements.ini: Cannot resolve MappedImage '
 ini/object/civilian/Glorfindel23_Maps Elements.ini: Cannot resolve MappedImage 'BRKatakomben'
 ini/object/civilian/Glorfindel23_Maps Elements.ini: Cannot resolve ModifierList 'DefaultWallArmorBonus'
 ini/object/civilian/UniversalBuildingFoundation.ini: Cannot resolve MappedImage 'ZZSelectPortrait'
+ini/object/civilian/angfornostbuildings.ini: 'IGNORED_IN_GUI' is listed more than once
 ini/object/civilian/angfornostbuildings.ini: Cannot resolve MappedImage 'BPGKeep'
 ini/object/civilian/bluemountains.ini: Cannot resolve MappedImage 'BPCEreborTower'
 ini/object/civilian/breebuildings.ini: Expected FXParticleSystem or ParticleSystem, but 'FX_GondorCastleGateDestroy' is FXList
 ini/object/civilian/breebuildings.ini: No state with StateName 'STATE_None' and no TransitionState 'STATE_None' in this Draw
+ini/object/civilian/civilianbuildings.ini: 'NEVER_CULL_FOR_MP' is listed more than once
 ini/object/civilian/civilianbuildings.ini: Cannot resolve FXParticleSystem or ParticleSystem 'StructureTransitionSmallExplosion'
 ini/object/civilian/civilianbuildings.ini: Cannot resolve FXParticleSystem or ParticleSystem 'StructureTransitionSmallShockwave'
 ini/object/civilian/civilianbuildings.ini: Cannot resolve FXParticleSystem or ParticleSystem 'StructureTransitionSmallSmoke'
@@ -626,10 +629,16 @@ ini/object/civilian/civilianbuildingsmod.ini: Cannot resolve ModifierList 'Defau
 ini/object/civilian/civilianunit.ini: No TransitionState 'TRANS_IdleToSelected' in this Draw
 ini/object/civilian/civilianunit.ini: No TransitionState 'TRANS_SelectedToIdle' in this Draw
 ini/object/civilian/ereborbuildingsmod.ini: Cannot resolve ModifierList 'DefaultWallArmorBonus'
+ini/object/civilian/fornostbuildings.ini: 'IGNORED_IN_GUI' is listed more than once
+ini/object/civilian/fornostbuildings.ini: 'SELECTABLE' is listed more than once
 ini/object/civilian/harlindonbuildings.ini: Cannot resolve MappedImage 'BPGOsgiliath'
 ini/object/civilian/ithilienbuildings.ini: Cannot resolve FXParticleSystem or ParticleSystem 'Firen14eBuildingSmall'
+ini/object/civilian/ministirithbuildings.ini: 'IGNORE_FOR_VICTORY' is listed more than once
 ini/object/civilian/ministirithbuildings.ini: Cannot resolve ModifierList 'DefaultWallArmorBonus'
+ini/object/civilian/moriamodules.ini: 'IGNORE_FOR_VICTORY' is listed more than once
+ini/object/civilian/osgiliathbuildings.ini: 'CAN_CAST_REFLECTIONS' is listed more than once
 ini/object/civilian/osgiliathbuildings.ini: Cannot resolve MappedImage 'BPGOsgiliath'
+ini/object/civilian/rivendellbuildings.ini: 'GARRISONABLE_UNTIL_DESTROYED' is listed more than once
 ini/object/civilian/rivendellbuildings.ini: Cannot resolve Weapon 'GoodStructureBow'
 ini/object/createahero/createahero.ini: Missing 'End' for block 'Object'
 ini/object/createahero/createahero.ini: Unknown block 'AutoResolveArmor' in 'W3DScriptedModelDraw'
@@ -685,6 +694,8 @@ ini/object/evilfaction/hordes/harad/blacknumenoreanpolemarchhorde.ini: Cannot re
 ini/object/evilfaction/hordes/harad/blacknumenoreanspearmenhorde.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
 ini/object/evilfaction/hordes/harad/blacknumenoreanwarriorshorde.ini: 'HaradBeruthielWarriorsHorde_Summoned' is declared more than once, also in angmarhordes.ini:411
 ini/object/evilfaction/hordes/harad/guardsoftheserpenthorde.ini: Cannot resolve AttackPriority 'AttackPriority_CALVARY'
+ini/object/evilfaction/hordes/harad/haradnomadhorde.ini: 'INFANTRY' is listed more than once
+ini/object/evilfaction/hordes/harad/haradnomadhorde.ini: 'SELECTABLE' is listed more than once
 ini/object/evilfaction/hordes/harad/haradnomadhorde.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
 ini/object/evilfaction/hordes/harad/harondorarcherhorde.ini: Cannot resolve MappedImage 'UIMordorHaradrimArchers'
 ini/object/evilfaction/hordes/harad/harondorarcherhorde.ini: Cannot resolve MappedImage 'UPMordorHaradrimArchers'
@@ -1478,6 +1489,8 @@ ini/object/evilfaction/units/wild/wildmountainorcbrute.ini: Cannot resolve Attac
 ini/object/evilfaction/units/wild/wildspiderling.ini: No TransitionState 'Trans_ClimbingToRappelling' in this Draw
 ini/object/evilfaction/units/wild/wildspiderling.ini: No TransitionState 'Trans_RappellingToClimbing' in this Draw
 ini/object/evilfaction/units/wild/wildspiderling.ini: No state with StateName 'STATE_Running' and no TransitionState 'STATE_Running' in this Draw
+ini/object/goodfaction/generic/hobbitcivilians.ini: 'HOBBIT' is listed more than once
+ini/object/goodfaction/generic/hobbits.ini: 'HOBBIT' is listed more than once
 ini/object/goodfaction/goodfactionsubobjects.ini: Cannot resolve CommandButton 'Command_ConstructRohanOathbreakerHorde'
 ini/object/goodfaction/goodfactionsubobjects.ini: Cannot resolve FXParticleSystem or ParticleSystem 'OathbreakerArrowTrail'
 ini/object/goodfaction/hordes/arnor/annuminaskingsguard.ini: Expected CommandButton, but 'SpecialAbilityAnnuminasVigilant' is SpecialPower
@@ -1691,7 +1704,9 @@ ini/object/goodfaction/structures/elven/elvenniphredilmallorntree.ini: Unknown K
 ini/object/goodfaction/structures/elven/elvenniphredilmallorntree.ini: Unknown KindOf 'SAME_PLAYER'
 ini/object/goodfaction/structures/highpass/eaglesbuilding.ini: 'ElvenBattleTowerFoundation' is declared more than once, also in elvenbattletower.ini:1076
 ini/object/goodfaction/structures/ithilien/foundationplot.ini: Cannot resolve MappedImage 'ZZSelectPortrait'
+ini/object/goodfaction/structures/ithilien/ruinedtower.ini: 'GARRISONABLE_UNTIL_DESTROYED' is listed more than once
 ini/object/goodfaction/structures/men/battletower.ini: Cannot resolve MappedImage 'UIGondorBattleTower'
+ini/object/goodfaction/structures/men/campsandcastles.ini: 'CHUNK_VENDOR' is listed more than once
 ini/object/goodfaction/structures/men/campsandcastles.ini: Cannot resolve CommandSet 'BattleTowerCommandSet'
 ini/object/goodfaction/structures/men/campsandcastles.ini: Cannot resolve MappedImage 'BPGCamp'
 ini/object/goodfaction/structures/men/campsandcastles.ini: Cannot resolve MappedImage 'BPGCampWall'
@@ -2421,6 +2436,7 @@ ini/object/goodfaction/units/elven/radagastsummoned.ini: Cannot resolve CommandB
 ini/object/goodfaction/units/elven/radagastsummoned.ini: Cannot resolve ObjectCreationList 'OCL_SpawnRadagastCampaign'
 ini/object/goodfaction/units/elven/silvertreesentinelswordsman.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 40
 ini/object/goodfaction/units/elven/silvertreesentinelswordsman.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 56
+ini/object/goodfaction/units/ents/entsinfantry.ini: 'MONSTER' is listed more than once
 ini/object/goodfaction/units/ents/entsinfantry.ini: Cannot resolve FXParticleSystem or ParticleSystem 'EntSplash'
 ini/object/goodfaction/units/ents/entsinfantry.ini: Cannot resolve Weapon 'RohanEntRockFromThinAir'
 ini/object/goodfaction/units/ents/entsinfantry.ini: No TransitionState 'TRANS_Sprout' in this Draw
@@ -2948,6 +2964,7 @@ ini/object/goodfaction/units/rivendell/bolger.ini: The conditions of this Animat
 ini/object/goodfaction/units/rivendell/cirdan.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 406
 ini/object/goodfaction/units/rivendell/cirdan.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 47
 ini/object/goodfaction/units/rivendell/cirdan.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 63
+ini/object/goodfaction/units/rivendell/dancinghobbit.ini: 'HOBBIT' is listed more than once
 ini/object/goodfaction/units/rivendell/dunedainanims.inc: 'End' without an open block
 ini/object/goodfaction/units/rivendell/elladan.ini: No TransitionState 'TRANS_BowToSword' in this Draw
 ini/object/goodfaction/units/rivendell/elladan.ini: No TransitionState 'TRANS_BowToSword_Running' in this Draw
@@ -3143,6 +3160,7 @@ ini/object/goodfaction/units/towerdefense/tdlorienarcher.ini: No state with Stat
 ini/object/goodfaction/units/towerdefense/tdlorienarcher.ini: No state with StateName 'STATE_Emotion_Sword' and no TransitionState 'STATE_Emotion_Sword' in this Draw
 ini/object/goodfaction/units/towerdefense/tdlorienarcher.ini: No state with StateName 'Selected_Sword' and no TransitionState 'Selected_Sword' in this Draw
 ini/object/modcinematic/cinematicobjects.ini: 'CineClouds_2' is declared more than once, also in fxparticlesystem.ini:20784
+ini/object/modcinematic/cinematicobjects.ini: 'SELECTABLE' is listed more than once
 ini/object/modcinematic/cinematicobjects.ini: Cannot resolve CommandSet 'BatteringRamCommandSet'
 ini/object/modcinematic/cinematicobjects.ini: Cannot resolve CommandSet 'PorterCommandSet'
 ini/object/modcinematic/cinematicobjects.ini: Cannot resolve MappedImage 'UPMordor_Porter'
@@ -3202,6 +3220,7 @@ ini/object/nature/aotrrocks.ini: 'AotRDolGuldurCliffb01' is declared more than o
 ini/object/nature/aotrrocks.ini: 'AotRDolGuldurCliffb01a' is declared more than once, also in AotRDolGuldur.ini:1307
 ini/object/nature/aotrrocks.ini: 'AotRDolGuldurCliffb02' is declared more than once, also in AotRDolGuldur.ini:1347
 ini/object/nature/aotrrocks.ini: 'AotRDolGuldurCliffb03' is declared more than once, also in AotRDolGuldur.ini:1367
+ini/object/nature/natureprop.ini: 'OPTIMIZED_PROP' is listed more than once
 ini/object/nature/naturerocks.ini: No TransitionState 'Trans_ToHeld' in this Draw
 ini/object/nature/naturerocks.ini: No state with StateName 'Idle' and no TransitionState 'Idle' in this Draw
 ini/object/nature/naturetrees.ini: 'ElvenWoodTreeOpt' is declared more than once, also in TREE.ini:441
@@ -3263,6 +3282,8 @@ ini/object/neutral/restoreman.ini: Cannot resolve AttackPriority 'AttackPriority
 ini/object/neutral/rowdytubdwarflair.ini: Cannot resolve Armor 'DwarfStructureArmor'
 ini/object/neutral/rowdytubdwarflair.ini: Cannot resolve CommandSet 'GondorWellCommandSet'
 ini/object/neutral/rowdytubdwarflair.ini: Cannot resolve MappedImage 'BPDwarf_Well'
+ini/object/neutral/ruinedtower.ini: 'CHUNK_VENDOR' is listed more than once
+ini/object/neutral/ruinedtower.ini: 'GARRISONABLE_UNTIL_DESTROYED' is listed more than once
 ini/object/obsolete/dwarvenmagicdoor.ini: Cannot resolve Weapon 'GoodStructureBow'
 ini/object/obsolete/evilmenharadrim.ini: Cannot resolve MappedImage 'UIMordorHaradrimArchers'
 ini/object/obsolete/evilmenharadrim.ini: No TransitionState 'TRANS_Selected_NoHitch' in this Draw
