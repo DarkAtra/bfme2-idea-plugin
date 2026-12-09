@@ -13,6 +13,7 @@ import de.darkatra.bfme2.ini.model.common.SageIniValueType.UnsignedIntValue
 import de.darkatra.bfme2.ini.model.common.SageNestedAttribute
 import de.darkatra.bfme2.ini.model.`object`.MappedImage
 import de.darkatra.bfme2.ini.model.value.FXEvent
+import de.darkatra.bfme2.ini.model.value.ModelFile
 import de.darkatra.bfme2.ini.model.value.Opaque
 import de.darkatra.bfme2.ini.model.value.ParticleSysBone
 import de.darkatra.bfme2.ini.model.value.SageReference
@@ -21,7 +22,7 @@ import de.darkatra.bfme2.ini.model.value.Untyped
 
 open class ModelConditionState(
     open val header: SageBlockHeader = SageBlockHeader(),
-    @SageIniName("Model") open val model: List<String> = emptyList(),
+    @SageIniName("Model") open val model: List<ModelFile> = emptyList(),
     @SageIniName("Skeleton") open val skeleton: Untyped? = null,
     @SageIniName("Flags") open val flags: Untyped? = null,
     @SageIniName("TransitionKey") open val transitionKey: Untyped? = null,
@@ -62,7 +63,7 @@ open class ModelConditionState(
         name = "ModelConditionState",
         keyedByLabel = true,
         properties = {
-            property("Model", ListValue(StringValue)) { it.model }
+            property("Model", ListValue(ModelFile.type)) { it.model }
             property("Skeleton", Untyped.type) { it.skeleton }
             property("Flags", Untyped.type) { it.flags }
             property("TransitionKey", Untyped.type) { it.transitionKey }

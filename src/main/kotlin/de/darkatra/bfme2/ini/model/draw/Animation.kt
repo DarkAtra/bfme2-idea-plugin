@@ -10,12 +10,13 @@ import de.darkatra.bfme2.ini.model.common.SageIniValueType.ListValue
 import de.darkatra.bfme2.ini.model.common.SageIniValueType.ReferenceValue
 import de.darkatra.bfme2.ini.model.common.SageNestedAttribute
 import de.darkatra.bfme2.ini.model.`object`.MappedImage
+import de.darkatra.bfme2.ini.model.value.ModelFile
 import de.darkatra.bfme2.ini.model.value.SageReference
 import de.darkatra.bfme2.ini.model.value.Untyped
 
 data class Animation(
     val header: SageBlockHeader = SageBlockHeader(),
-    @SageIniName("AnimationName") val animationName: Untyped? = null,
+    @SageIniName("AnimationName") val animationName: ModelFile? = null,
     @SageIniName("AnimationMode") val animationMode: Untyped? = null,
     @SageIniName("AnimationBlendTime") val animationBlendTime: Int = 0,
     @SageIniName("AnimationPriority") val animationPriority: Int = 0,
@@ -38,7 +39,7 @@ data class Animation(
         name = "Animation",
         keyedByLabel = true,
         properties = {
-            property("AnimationName", Untyped.type) { it.animationName }
+            property("AnimationName", ModelFile.type) { it.animationName }
             property("AnimationMode", Untyped.type) { it.animationMode }
             property("AnimationBlendTime", IntValue) { it.animationBlendTime }
             property("AnimationPriority", IntValue) { it.animationPriority }

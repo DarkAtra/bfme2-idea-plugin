@@ -12,6 +12,7 @@ import de.darkatra.bfme2.ini.model.value.AudioPriority
 import de.darkatra.bfme2.ini.model.value.AudioTypeFlags
 import de.darkatra.bfme2.ini.model.value.AudioVolumeSlider
 import de.darkatra.bfme2.ini.model.value.Opaque
+import de.darkatra.bfme2.ini.model.value.SoundFile
 import de.darkatra.bfme2.ini.model.value.Untyped
 import de.darkatra.bfme2.ini.model.value.VolumeSliderMultiplier
 
@@ -27,9 +28,9 @@ data class AudioEvent(
     @SageIniName("Type") val type: List<AudioTypeFlags> = emptyList(),
     @SageIniName("SubmixSlider") val submixSlider: AudioVolumeSlider? = null,
     @SageIniName("Control") val control: List<AudioControlFlags> = emptyList(),
-    @SageIniName("Sounds") val sounds: List<Opaque> = emptyList(),
-    @SageIniName("Attack") val attack: List<Opaque> = emptyList(),
-    @SageIniName("Decay") val decay: List<Opaque> = emptyList(),
+    @SageIniName("Sounds") val sounds: List<SoundFile> = emptyList(),
+    @SageIniName("Attack") val attack: List<SoundFile> = emptyList(),
+    @SageIniName("Decay") val decay: List<SoundFile> = emptyList(),
     @SageIniName("PitchShift") val pitchShift: Untyped? = null,
     @SageIniName("PerFilePitchShift") val perFilePitchShift: Untyped? = null,
     @SageIniName("VolumeShift") val volumeShift: Untyped? = null,
@@ -61,9 +62,9 @@ data class AudioEvent(
             property("Type", ListValue(AudioTypeFlags.type)) { it.type }
             property("SubmixSlider", AudioVolumeSlider.type) { it.submixSlider }
             property("Control", ListValue(AudioControlFlags.type)) { it.control }
-            property("Sounds", ListValue(Opaque.type)) { it.sounds }
-            property("Attack", ListValue(Opaque.type)) { it.attack }
-            property("Decay", ListValue(Opaque.type)) { it.decay }
+            property("Sounds", ListValue(SoundFile.type)) { it.sounds }
+            property("Attack", ListValue(SoundFile.type)) { it.attack }
+            property("Decay", ListValue(SoundFile.type)) { it.decay }
             property("PitchShift", Untyped.type) { it.pitchShift }
             property("PerFilePitchShift", Untyped.type) { it.perFilePitchShift }
             property("VolumeShift", Untyped.type) { it.volumeShift }

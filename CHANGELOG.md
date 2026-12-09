@@ -30,6 +30,7 @@
 - `CommandSet` slots outside of 1 to 33, which the engine doesn't know, are reported as unknown properties
 - The `FXList`s of `FXEvent`s, of `MajorFX` and `MinorFX` in a `DamageFX` and of a `FireFXList` are references, also when the name
   follows its key as a separate word, e.g. `Name: FX_TrollRightFootStep`, and quoted references are found
+- `Model` of draw states, `AnimationName` of animations and `Sounds`, `Attack` and `Decay` of audio events are read as model and sound files
 
 ## `1.0.4`
 

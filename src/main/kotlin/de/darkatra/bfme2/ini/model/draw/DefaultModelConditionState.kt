@@ -5,6 +5,7 @@ import de.darkatra.bfme2.ini.model.common.SageIniBlockDescriptor
 import de.darkatra.bfme2.ini.model.common.SageIniName
 import de.darkatra.bfme2.ini.model.`object`.MappedImage
 import de.darkatra.bfme2.ini.model.value.FXEvent
+import de.darkatra.bfme2.ini.model.value.ModelFile
 import de.darkatra.bfme2.ini.model.value.Opaque
 import de.darkatra.bfme2.ini.model.value.ParticleSysBone
 import de.darkatra.bfme2.ini.model.value.SageReference
@@ -13,7 +14,7 @@ import de.darkatra.bfme2.ini.model.value.Untyped
 
 data class DefaultModelConditionState(
     override val header: SageBlockHeader = SageBlockHeader(),
-    @SageIniName("Model") override val model: List<String> = emptyList(),
+    @SageIniName("Model") override val model: List<ModelFile> = emptyList(),
     @SageIniName("Skeleton") override val skeleton: Untyped? = null,
     @SageIniName("Flags") override val flags: Untyped? = null,
     @SageIniName("TransitionKey") override val transitionKey: Untyped? = null,
