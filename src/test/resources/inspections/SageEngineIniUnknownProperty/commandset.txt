@@ -1,0 +1,2 @@
+commandset.ini:4:5: WARNING '34' Unknown property '34' in 'CommandSet'
+commandset.ini:5:5: WARNING '0' Unknown property '0' in 'CommandSet'

@@ -22,6 +22,7 @@
 - `PlayerPositions` of an `AIBase` and `ModelCondition` of a `ModifierList` accept several values, like the engine
 - The delays, counts, lifetimes and sizes of the `System` in an `FXParticleSystem` are read as ranges, and the `Size` substitutions of a
   `FontSubstitution` are accepted
+- `CommandSet` slots outside of 1 to 33, which the engine doesn't know, are reported as unknown properties
 
 ## `1.0.4`
 

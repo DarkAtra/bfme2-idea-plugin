@@ -18,7 +18,7 @@ data class CommandSet(
     companion object : SageIniBlockDescriptor<CommandSet>(
         name = "CommandSet",
         tableKey = "commandsets",
-        numberedSlots = SageIniNumberedSlots(ReferenceValue<CommandButton> { listOf(CommandButton) }) { it.slots },
+        numberedSlots = SageIniNumberedSlots(ReferenceValue<CommandButton> { listOf(CommandButton) }, range = 1..33) { it.slots },
         properties = {
             property("InitialVisible", IntValue) { it.initialVisible }
         },
