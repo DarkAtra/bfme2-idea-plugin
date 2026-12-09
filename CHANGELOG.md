@@ -15,6 +15,7 @@
   additional directories contain are reported
 - Flags that are listed more than once in the same value or both added and removed are reported, with a quick fix for repeated flags
 - Command buttons that lack what their command needs are reported, e.g. a `Command = SPECIAL_POWER` without a `SpecialPower`
+- A `ChildObject` or `ObjectReskin` whose parent is only declared further down in the same file is reported
 
 ### Fixed
 

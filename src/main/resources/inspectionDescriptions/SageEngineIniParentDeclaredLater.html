@@ -1,0 +1,8 @@
+<html>
+<body>
+Reports a <code>ChildObject</code> or <code>ObjectReskin</code> whose parent is only declared further down in the same file, e.g.
+<code>ChildObject CaveTroll_Huge CaveTroll</code> above <code>Object CaveTroll</code>. The engine looks the parent up while it reads the
+child, so it doesn't know it yet. Parents declared in other files are not checked, because their order depends on the order in which the
+engine loads the files.
+</body>
+</html>

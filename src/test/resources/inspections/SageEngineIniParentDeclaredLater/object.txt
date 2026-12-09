@@ -1,0 +1,2 @@
+object.ini:1:28: WARNING 'CaveTroll' 'CaveTroll' is declared further down, the engine doesn't know it yet when it reads 'CaveTroll_Huge'
+object.ini:10:31: WARNING 'CaveTroll_Later' 'CaveTroll_Later' is declared further down, the engine doesn't know it yet when it reads 'CaveTroll_Reskin'
