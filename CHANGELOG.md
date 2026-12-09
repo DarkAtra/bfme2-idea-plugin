@@ -9,6 +9,7 @@
 - Values the engine ignores are reported, e.g. `IsGrantable = Yes SCIENCE_EyeofSauron` or a comment without `;` after a single value
 - Ranges whose low value is greater than their high value are reported, e.g. `BurstDelay = 20 15`
 - Quick fixes that turn ignored values into a comment and swap the values of inverted ranges
+- Condition and animation states of a draw module with the same conditions as an earlier state are reported
 
 ### Fixed
 

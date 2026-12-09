@@ -548,6 +548,20 @@ ini/music.ini: 'aotr_haldirjoins' is declared more than once, also in line 528
 ini/music.ini: The engine only reads the first value of 'Volume' and ignores the rest of the line
 ini/object/cinematic/cinematicobjects.ini: 'CineClouds_2' is declared more than once, also in fxparticlesystem.ini:16248
 ini/object/cinematic/cinematicobjects.ini: Cannot resolve MappedImage 'UPMordor_Porter'
+ini/object/cinematic/cinematicobjects.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 14351
+ini/object/cinematic/cinematicobjects.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 14891
+ini/object/cinematic/cinematicobjects.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 16229
+ini/object/cinematic/cinematicobjects.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 18173
+ini/object/cinematic/cinematicobjects.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 23644
+ini/object/cinematic/cinematicobjects.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 23733
+ini/object/cinematic/cinematicobjects.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 23824
+ini/object/cinematic/cinematicobjects.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 23950
+ini/object/cinematic/cinematicobjects.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 24358
+ini/object/cinematic/cinematicobjects.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 24447
+ini/object/cinematic/cinematicobjects.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 24552
+ini/object/cinematic/cinematicobjects.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 24683
+ini/object/cinematic/cinematicobjects.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 32826
+ini/object/cinematic/cinematicobjects.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 32933
 ini/object/cinematic/lastallianceunits.ini: Cannot resolve MappedImage 'HPNumenorean'
 ini/object/cinematic/lastallianceunits.ini: Cannot resolve MappedImage 'UPGondor_Banner'
 ini/object/cinematic/lastallianceunits.ini: Cannot resolve MappedImage 'UPNumenorean_Archer'
@@ -574,6 +588,7 @@ ini/object/civilian/civilianbuildings.ini: Cannot resolve FXParticleSystem or Pa
 ini/object/civilian/civilianbuildings.ini: Cannot resolve MappedImage 'BPGOsgiliath'
 ini/object/civilian/civilianbuildings.ini: Cannot resolve Weapon 'GoodStructureBow'
 ini/object/civilian/civilianbuildings.ini: ModuleTag 'ModuleTag_SoWeCanUseWeapon' is used more than once in 'Furnace'
+ini/object/civilian/civilianbuildings.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 4075
 ini/object/civilian/civilianbuildingsmod.ini: Cannot resolve ModifierList 'DefaultWallArmorBonus'
 ini/object/civilian/ereborbuildingsmod.ini: Cannot resolve ModifierList 'DefaultWallArmorBonus'
 ini/object/civilian/harlindonbuildings.ini: Cannot resolve MappedImage 'BPGOsgiliath'
@@ -609,6 +624,7 @@ ini/object/createahero/createaheroaipowers.inc: Cannot resolve CommandButton 'Co
 ini/object/createahero/createaheroaipowers.inc: Unknown SpecialPowerAIType 'AI_SPECIAL_POWER_GOBLINKING_BATTLEFRENZY'
 ini/object/createahero/createaheroaipowers.inc: Unknown SpecialPowerAIType 'AI_SPECIAL_POWER_SELFAOE_HEALHEROS'
 ini/object/createahero/createaheroanims.inc: 'End' without an open block
+ini/object/createahero/createaherodrawmodules.inc: The conditions of this AnimationState are the same as those of the AnimationState in line 12
 ini/object/createahero/createaheroobjects.inc: Cannot resolve Weapon 'FrigidHandsWeapon1'
 ini/object/createahero/createaheroobjects.inc: Cannot resolve Weapon 'FrigidHandsWeapon2'
 ini/object/createahero/createaheroobjects.inc: Cannot resolve Weapon 'FrigidHandsWeapon3'
@@ -618,6 +634,7 @@ ini/object/createahero/createaheroweaponupgrades.inc: Unknown WeaponSetCondition
 ini/object/createahero/createaheroweaponupgrades.inc: Unknown WeaponSetConditions 'WEAPONSET_CREATE_A_HERO_WS_46'
 ini/object/createahero/createaheroweaponupgrades.inc: Unknown WeaponSetConditions 'WEAPONSET_CREATE_A_HERO_WS_47'
 ini/object/createahero/createaheroweaponupgrades.inc: Unknown WeaponSetConditions 'WEAPONSET_CREATE_A_HERO_WS_48'
+ini/object/demotest/demotest.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 3942
 ini/object/evilfaction/hordes/angmar/angmarhordes.ini: 'HaradBeruthielWarriorsHorde_Summoned' is declared more than once, also in blacknumenoreanwarriorshorde.ini:424
 ini/object/evilfaction/hordes/angmar/angmarhordes.ini: Cannot resolve ChildObject or Object or ObjectReskin 'AngmarRhudaurSpearmenPorcupine'
 ini/object/evilfaction/hordes/angmar/gundabadspearmanhorde.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
@@ -672,6 +689,7 @@ ini/object/evilfaction/hordes/wild/wildmarauderhorde.ini: Cannot resolve AttackP
 ini/object/evilfaction/hordes/wild/wildmarauderswordhorde.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
 ini/object/evilfaction/structures/angmar/angmarcastlewalls.ini: Cannot resolve FXParticleSystem or ParticleSystem 'AngWallConstructDust'
 ini/object/evilfaction/structures/angmar/angmarcastlewalls.ini: Cannot resolve FXParticleSystem or ParticleSystem 'IceWallGateMist02'
+ini/object/evilfaction/structures/angmar/angmarforgeworks.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 331
 ini/object/evilfaction/structures/angmar/angmarsentrytower.ini: ModuleTag 'ModueTag_DurinCommandSetFoundation' is used more than once in 'AngmarSentryTower_IndependentFoundation'
 ini/object/evilfaction/structures/angmar/angmarsentrytower.ini: ModuleTag 'ModueTag_DurinCommandSetFoundation' is used more than once in 'AngmarSentryTower_IndependentFoundation_DE'
 ini/object/evilfaction/structures/dolguldur/ruinoustower.ini: ModuleTag 'ModueTag_DurinCommandSetFoundation' is used more than once in 'GuldurRuinousTowerFoundation'
@@ -700,16 +718,34 @@ ini/object/evilfaction/structures/wild/fissure.ini: Expected a number but found 
 ini/object/evilfaction/structures/wild/fissurefoundation.ini: Expected a number but found '3w'
 ini/object/evilfaction/units/angmar/angmarbannerhilltroll.ini: Cannot resolve MappedImage 'UPMordor_Banner'
 ini/object/evilfaction/units/angmar/angmardarkdunedain.ini: 'HaradBeruthielWarrior_Summoned' is declared more than once, also in blacknumenoreanwarrior.ini:796
+ini/object/evilfaction/units/angmar/angmardirewolf.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 76
+ini/object/evilfaction/units/angmar/angmardirewolf.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 91
 ini/object/evilfaction/units/angmar/angmarhwaldir.ini: The engine only reads the first value of 'OnTriggerRechargeSpecialPower' and ignores the rest of the line
+ini/object/evilfaction/units/angmar/angmarmatriarch.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 135
+ini/object/evilfaction/units/angmar/angmarmorgramir.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 195
+ini/object/evilfaction/units/angmar/angmarrogash.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 412
+ini/object/evilfaction/units/angmar/angmarrogash.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 445
+ini/object/evilfaction/units/angmar/angmarrogash.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 50
 ini/object/evilfaction/units/angmar/angmarthrallmaster.ini: Cannot resolve CommandSet 'AngmarThrallMasterRhudaurHillmen'
 ini/object/evilfaction/units/angmar/angmarthrallmasterbanner.ini: Cannot resolve MappedImage 'UPGondor_Banner'
+ini/object/evilfaction/units/angmar/angmarwhitewolf.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 157
+ini/object/evilfaction/units/angmar/carghul.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 126
+ini/object/evilfaction/units/angmar/carghul.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 525
+ini/object/evilfaction/units/angmar/nauroth.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 145
+ini/object/evilfaction/units/angmar/snowtrolldespoiler.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 539
 ini/object/evilfaction/units/angmar/snowtrollstalker.ini: Cannot resolve AttackPriority 'AttackPriority_SIEGEWEAPON'
+ini/object/evilfaction/units/campaign/CampaignCargast.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 220
 ini/object/evilfaction/units/campaign/campaigngorgthetroll.ini: Cannot resolve AttackPriority 'AttackPriority_SIEGEWEAPON'
+ini/object/evilfaction/units/campaign/campaignwulfgar.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 455
 ini/object/evilfaction/units/campaign/greatspider.ini: Cannot resolve AttackPriority 'AttackPriority_SIEGEWEAPON'
 ini/object/evilfaction/units/campaign/ruffian.ini: Cannot resolve AttackPriority 'AttackPriority_SIEGEWEAPON'
+ini/object/evilfaction/units/dolguldur/ancienteasterling.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 302
+ini/object/evilfaction/units/dolguldur/blackwolf.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 129
 ini/object/evilfaction/units/dolguldur/cargast.ini: Cannot resolve MappedImage 'HEAngmarCargast'
 ini/object/evilfaction/units/dolguldur/cargast.ini: Cannot resolve MappedImage 'HIAngmarCargast'
 ini/object/evilfaction/units/dolguldur/cargast.ini: Cannot resolve MappedImage 'HIAngmarCargast_res'
+ini/object/evilfaction/units/dolguldur/cargast.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 1204
+ini/object/evilfaction/units/dolguldur/cargast.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 220
 ini/object/evilfaction/units/dolguldur/fellbrood.ini: Missing 'End' for block 'Object'
 ini/object/evilfaction/units/dolguldur/fellbrood.ini: Unknown block 'AttackPriority' in 'AIUpdateInterface'
 ini/object/evilfaction/units/dolguldur/fellbrood.ini: Unknown block 'Behavior' in 'AIUpdateInterface'
@@ -730,75 +766,179 @@ ini/object/evilfaction/units/dolguldur/fellbrood.ini: Unknown property 'ShadowTe
 ini/object/evilfaction/units/dolguldur/greatspider.ini: Cannot resolve AttackPriority 'AttackPriority_SIEGEWEAPON'
 ini/object/evilfaction/units/dolguldur/guldurspiderling.ini: Cannot resolve MappedImage 'UPMMSpiders'
 ini/object/evilfaction/units/dolguldur/gwanthaur.ini: Cannot resolve AttackPriority 'AttackPriority_SIEGEWEAPON'
+ini/object/evilfaction/units/dolguldur/harbinger.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 176
 ini/object/evilfaction/units/dolguldur/orcpikeman.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
 ini/object/evilfaction/units/dolguldur/orcravager.ini: Cannot resolve AttackPriority 'AttackPriority_SIEGEWEAPON'
 ini/object/evilfaction/units/dolguldur/saenathra.ini: Cannot resolve Armor 'UnitProductionStructureArmor'
 ini/object/evilfaction/units/dolguldur/spiderrider.ini: Expected a number but found '8.0CA'
 ini/object/evilfaction/units/dolguldur/tombguard.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
+ini/object/evilfaction/units/dolguldur/tombguard.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 335
+ini/object/evilfaction/units/dolguldur/undeadtroll.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 103
+ini/object/evilfaction/units/dolguldur/undeadtroll.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 433
+ini/object/evilfaction/units/dolguldur/undeadtroll.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 46
+ini/object/evilfaction/units/evilbeasts/noldorspecter.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 58
+ini/object/evilfaction/units/evilbeasts/noldorspecter.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 74
 ini/object/evilfaction/units/evilbeasts/risendead.ini: 'RisenDead_Patrol' is declared more than once, also in line 1576
 ini/object/evilfaction/units/evilbeasts/risendead.ini: 'RisenDead_Patrol' is declared more than once, also in line 883
 ini/object/evilfaction/units/evilbeasts/summoneddragon.ini: Cannot resolve FXParticleSystem or ParticleSystem 'SummonedDragonDeathDust'
 ini/object/evilfaction/units/evilbeasts/summoneddragon.ini: Cannot resolve FXParticleSystem or ParticleSystem 'SummonedDragonSmokeRoar'
 ini/object/evilfaction/units/evilbeasts/summoneddragon.ini: Expected FXParticleSystem or ParticleSystem, but 'FX_SummonedDragonFX' is FXList
+ini/object/evilfaction/units/evilbeasts/summoneddragon.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 653
+ini/object/evilfaction/units/evilbeasts/summoneddragon.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 747
 ini/object/evilfaction/units/evilbeasts/watcher.ini: Cannot resolve MappedImage 'HIWatchernew'
 ini/object/evilfaction/units/evilbeasts/wyrm.ini: Cannot resolve FXParticleSystem or ParticleSystem 'WyrmDustCloudDie02'
 ini/object/evilfaction/units/evilbeasts/wyrm.ini: Cannot resolve FXParticleSystem or ParticleSystem 'WyrmDustCloudDie03'
 ini/object/evilfaction/units/evilbeasts/wyrm.ini: Cannot resolve FXParticleSystem or ParticleSystem 'WyrmSplashCloudDie03'
 ini/object/evilfaction/units/evilbeasts/wyrm.ini: Cannot resolve StanceTemplate 'Monster'
+ini/object/evilfaction/units/evilmen/blackrider.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 169
+ini/object/evilfaction/units/evilmen/corsairship.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 1440
+ini/object/evilfaction/units/evilmen/corsairship.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 1461
+ini/object/evilfaction/units/evilmen/corsairship.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 865
+ini/object/evilfaction/units/evilmen/corsairship.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 886
 ini/object/evilfaction/units/evilmen/mumakil.ini: The engine only reads the first value of 'RemoveUpgrade' and ignores the rest of the line
+ini/object/evilfaction/units/evilmen/orcchief01.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 577
 ini/object/evilfaction/units/harad/arbiterofzigur.ini: Expected FXParticleSystem or ParticleSystem, but 'FX_MouthAmbassador' is FXList
 ini/object/evilfaction/units/harad/beastmaster.ini: Cannot resolve AttackPriority 'AttackPriority_HERO'
 ini/object/evilfaction/units/harad/blacknumenoreanpolemarch.ini: Cannot resolve MappedImage 'uipolemarch'
 ini/object/evilfaction/units/harad/blacknumenoreanpolemarch.ini: Cannot resolve MappedImage 'uppolemarch'
+ini/object/evilfaction/units/harad/blacknumenoreanpolemarch.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 256
 ini/object/evilfaction/units/harad/blacknumenoreanspearman.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
 ini/object/evilfaction/units/harad/blacknumenoreanwarrior.ini: 'HaradBeruthielWarrior_Summoned' is declared more than once, also in angmardarkdunedain.ini:950
+ini/object/evilfaction/units/harad/blacknumenoreanwarrior.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 1189
+ini/object/evilfaction/units/harad/blacknumenoreanwarrior.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 1252
+ini/object/evilfaction/units/harad/blacknumenoreanwarrior.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 1269
+ini/object/evilfaction/units/harad/blacknumenoreanwarrior.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 1624
+ini/object/evilfaction/units/harad/blacknumenoreanwarrior.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 1714
+ini/object/evilfaction/units/harad/blacknumenoreanwarrior.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 1731
+ini/object/evilfaction/units/harad/blacknumenoreanwarrior.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 2104
+ini/object/evilfaction/units/harad/blacknumenoreanwarrior.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 2270
+ini/object/evilfaction/units/harad/blacknumenoreanwarrior.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 2287
+ini/object/evilfaction/units/harad/blacknumenoreanwarrior.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 37
+ini/object/evilfaction/units/harad/blacknumenoreanwarrior.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 419
+ini/object/evilfaction/units/harad/blacknumenoreanwarrior.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 54
+ini/object/evilfaction/units/harad/blacknumenoreanwarrior.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 817
+ini/object/evilfaction/units/harad/blacknumenoreanwarrior.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 834
+ini/object/evilfaction/units/harad/burodapan.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 127
+ini/object/evilfaction/units/harad/burodapan.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 186
 ini/object/evilfaction/units/harad/caranlambar.ini: Expected CommandButton, but 'SpecialAbilityCaranLambarPull' is SpecialPower
+ini/object/evilfaction/units/harad/caravan.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 243
+ini/object/evilfaction/units/harad/caravantestversion.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 235
 ini/object/evilfaction/units/harad/deployedcaravan.ini: ModuleTag 'ModuleTag_SoWeCanUseWeapon' is used more than once in 'TradeCaravanDeployed'
 ini/object/evilfaction/units/harad/giantscorpion.ini: Cannot resolve Armor 'UnitProductionStructureArmor'
 ini/object/evilfaction/units/harad/giantscorpion.ini: Cannot resolve AttackPriority 'AttackPriority_SIEGEWEAPON'
+ini/object/evilfaction/units/harad/giantscorpion.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 1027
+ini/object/evilfaction/units/harad/giantscorpion.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 1446
+ini/object/evilfaction/units/harad/giantscorpion.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 338
+ini/object/evilfaction/units/harad/goldenking.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 226
+ini/object/evilfaction/units/harad/harondorarcher.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 1249
+ini/object/evilfaction/units/harad/harondorarcher.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 1266
+ini/object/evilfaction/units/harad/harondorarcher.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 1357
 ini/object/evilfaction/units/harad/harondorinfantrybanner.ini: Expected MappedImage, but 'HaradHarondorSpearmen' is Object
 ini/object/evilfaction/units/harad/harondorspearmen.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
+ini/object/evilfaction/units/harad/harondorspearmen.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 1768
+ini/object/evilfaction/units/harad/harondorspearmen.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 946
 ini/object/evilfaction/units/harad/hasharinblade.ini: The engine only reads the first value of 'RemoveUpgrade' and ignores the rest of the line
 ini/object/evilfaction/units/harad/hasharincrossbow.ini: The engine only reads the first value of 'RemoveUpgrade' and ignores the rest of the line
+ini/object/evilfaction/units/harad/junglewarg.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 150
 ini/object/evilfaction/units/harad/karadd.ini: Cannot resolve AttackPriority 'AttackPriority_SIEGEWEAPON'
+ini/object/evilfaction/units/harad/karadd.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 40
+ini/object/evilfaction/units/harad/karadd.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 506
+ini/object/evilfaction/units/harad/khandishchariot.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 18
 ini/object/evilfaction/units/harad/mahudbanner.ini: Cannot resolve Weapon 'MahudWarriorCudgel'
 ini/object/evilfaction/units/harad/mahudmangonel.ini: Cannot resolve AttackPriority 'AttackPriority_SIEGEWEAPON'
 ini/object/evilfaction/units/harad/mahudwarrior.ini: Cannot resolve AttackPriority 'AttackPriority_SIEGEWEAPON'
+ini/object/evilfaction/units/harad/nafaratimarauder.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 333
+ini/object/evilfaction/units/harad/nafaratimarauderbanner.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 317
+ini/object/evilfaction/units/harad/nomad.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 248
 ini/object/evilfaction/units/harad/siegemumak.ini: Cannot resolve AttackPriority 'AttackPriority_SIEGEWEAPON'
+ini/object/evilfaction/units/harad/suladan.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 528
+ini/object/evilfaction/units/harad/tribaljavelineers.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 1227
+ini/object/evilfaction/units/harad/tribaljavelineers.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 456
+ini/object/evilfaction/units/harad/tribalspearmen.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 1181
+ini/object/evilfaction/units/harad/tribalspearmen.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 1241
+ini/object/evilfaction/units/harad/tribalspearmen.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 185
+ini/object/evilfaction/units/harad/tribalspearmen.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 245
+ini/object/evilfaction/units/harad/watcherofkarna.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 37
+ini/object/evilfaction/units/harad/watcherofkarna.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 67
+ini/object/evilfaction/units/harad/watcherofkarnabanner.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 35
+ini/object/evilfaction/units/harad/watcherofkarnabanner.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 65
 ini/object/evilfaction/units/inn/dunlendingspearman.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
 ini/object/evilfaction/units/inn/dunnishseerraven.ini: Cannot resolve FXList 'FX_GwaihirAirDeath'
 ini/object/evilfaction/units/inn/mahudspears.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
+ini/object/evilfaction/units/inn/mahudspears.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 33
+ini/object/evilfaction/units/inn/mahudspears.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 53
+ini/object/evilfaction/units/inn/mahudspears.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 72
 ini/object/evilfaction/units/inn/moriaspearman.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
+ini/object/evilfaction/units/inn/ravagershield.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 354
 ini/object/evilfaction/units/isengard/ballista.ini: Cannot resolve Armor 'FortressSiegeEngineArmorArmor'
 ini/object/evilfaction/units/isengard/ballista.ini: Cannot resolve AttackPriority 'AttackPriority_SIEGEWEAPON'
 ini/object/evilfaction/units/isengard/berserkerkamikaze.ini: Cannot resolve Weapon 'GrabandDropInfantryImpactWarhead'
+ini/object/evilfaction/units/isengard/berserkerkamikaze.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 110
+ini/object/evilfaction/units/isengard/dunlendingarcher.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 116
+ini/object/evilfaction/units/isengard/dunlendingarcher.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 1362
+ini/object/evilfaction/units/isengard/dunlendingarcher.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 525
+ini/object/evilfaction/units/isengard/dunlendingarcher.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 950
 ini/object/evilfaction/units/isengard/dunlendingaxemen.ini: Cannot resolve ChildObject or Object or ObjectReskin 'IsengardDunlandAxeman'
 ini/object/evilfaction/units/isengard/dunlendingaxemen.ini: The engine only reads the first value of 'GuardMaxRange' and ignores the rest of the line
 ini/object/evilfaction/units/isengard/isengardbannerorc.ini: Cannot resolve MappedImage 'UPIsengard_banner'
+ini/object/evilfaction/units/isengard/isengardbannerorcsmall.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 40
+ini/object/evilfaction/units/isengard/isengardbigwarg.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 137
 ini/object/evilfaction/units/isengard/isengardorcpikeman.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
 ini/object/evilfaction/units/isengard/isengardpikeman.ini: Cannot resolve AttackPriority 'AttackPriority_Pikeman'
+ini/object/evilfaction/units/isengard/isengardscoutnew.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 1522
+ini/object/evilfaction/units/isengard/isengardscoutnew.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 449
+ini/object/evilfaction/units/isengard/isengardtroll.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 251
+ini/object/evilfaction/units/isengard/isengardtroll.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 927
+ini/object/evilfaction/units/isengard/isengardwargpack.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 143
+ini/object/evilfaction/units/isengard/isengardwargpack.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 144
 ini/object/evilfaction/units/isengard/isengardwargriderbanner.ini: Cannot resolve MappedImage 'UPIsengard_banner'
+ini/object/evilfaction/units/isengard/lurtz.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 454
+ini/object/evilfaction/units/isengard/lurtz.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 459
 ini/object/evilfaction/units/isengard/mog.ini: Unknown property 'VoiceExit' in 'UnitSpecificSounds'
 ini/object/evilfaction/units/isengard/sharku.ini: Cannot resolve CommandButton 'Command_SpecialAbilitySharkuBloodHunt_Lvl4'
 ini/object/evilfaction/units/isengard/sharku.ini: Expected CommandButton, but 'SpecialAbilitySharkuTameTheBeast' is SpecialPower
+ini/object/evilfaction/units/isengard/sharku.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 1402
 ini/object/evilfaction/units/isengard/sharkusboys.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
 ini/object/evilfaction/units/isengard/ugluk.ini: Expected CommandButton, but 'SpecialAbilityHwaldarSummonRaiders' is SpecialPower
 ini/object/evilfaction/units/isengard/wildemanspearman.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
 ini/object/evilfaction/units/isengard/wildman.ini: Cannot resolve AttackPriority 'AttackPriority_SIEGEWEAPON'
+ini/object/evilfaction/units/isengard/wulfgar.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 455
 ini/object/evilfaction/units/isengard/wulfgarcrebain.ini: Cannot resolve FXList 'FX_GwaihirAirDeath'
 ini/object/evilfaction/units/mordor/Khamul.ini: Cannot resolve MappedImage 'HEKhamulNew'
 ini/object/evilfaction/units/mordor/Khamul.ini: Cannot resolve MappedImage 'HIKhamulNew'
 ini/object/evilfaction/units/mordor/Khamul.ini: Cannot resolve MappedImage 'HIKhamulResNew'
+ini/object/evilfaction/units/mordor/attacktroll.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 480
+ini/object/evilfaction/units/mordor/attacktroll.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 481
+ini/object/evilfaction/units/mordor/attacktroll.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 78
 ini/object/evilfaction/units/mordor/catapult.ini: Cannot resolve AttackPriority 'AttackPriority_SIEGEWEAPON'
+ini/object/evilfaction/units/mordor/drummertroll.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 341
+ini/object/evilfaction/units/mordor/drummertroll.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 343
+ini/object/evilfaction/units/mordor/easterlingaxeman.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 38
 ini/object/evilfaction/units/mordor/fellbeast.ini: Cannot resolve MappedImage 'HIKhamul_res'
 ini/object/evilfaction/units/mordor/fellbeast.ini: Cannot resolve MappedImage 'HiFellbeastResNew'
 ini/object/evilfaction/units/mordor/haradrimarcher.ini: Cannot resolve MappedImage 'UIMordorHaradrimArchers'
 ini/object/evilfaction/units/mordor/haradrimarcher.ini: Cannot resolve MappedImage 'UPMordorHaradrimArchers'
+ini/object/evilfaction/units/mordor/haradrimarcher.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 1253
+ini/object/evilfaction/units/mordor/haradrimarcher.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 1270
+ini/object/evilfaction/units/mordor/haradrimarcher.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 1310
+ini/object/evilfaction/units/mordor/haradrimarcher.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 1361
+ini/object/evilfaction/units/mordor/haradrimarcher.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 459
+ini/object/evilfaction/units/mordor/haradrimarcher.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 597
 ini/object/evilfaction/units/mordor/haradrimriderbanner.ini: The engine only reads the first value of 'VoiceAttack' and ignores the rest of the line
 ini/object/evilfaction/units/mordor/haradrimriders.ini: The engine only reads the first value of 'VoiceAttack' and ignores the rest of the line
 ini/object/evilfaction/units/mordor/mordorbannerorc.ini: Cannot resolve MappedImage 'UPMordor_Banner'
+ini/object/evilfaction/units/mordor/mordorbannerorc.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 1083
+ini/object/evilfaction/units/mordor/mordorbannerorc.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 2078
+ini/object/evilfaction/units/mordor/mordorbannerorc.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 3051
+ini/object/evilfaction/units/mordor/mordorbannerorc.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 39
+ini/object/evilfaction/units/mordor/mordorbannerorc.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 87
+ini/object/evilfaction/units/mordor/mordorbannerorc.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 983
 ini/object/evilfaction/units/mordor/mordorcorsairbanner.ini: Cannot resolve MappedImage 'UPIsengard_banner'
+ini/object/evilfaction/units/mordor/mordorcorsairbanner.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 38
+ini/object/evilfaction/units/mordor/mordorcorsairbanner.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 58
+ini/object/evilfaction/units/mordor/mordorcorsairbanner.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 77
 ini/object/evilfaction/units/mordor/mordoreasterling.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
+ini/object/evilfaction/units/mordor/mordoreasterling.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 927
 ini/object/evilfaction/units/mordor/mordorfighter.ini: Cannot resolve ChildObject or Object or ObjectReskin 'MordordorFighter'
 ini/object/evilfaction/units/mordor/mordorharadrim.ini: Cannot resolve Armor 'HaradrimSpearmanArmor'
 ini/object/evilfaction/units/mordor/mordorharadrim.ini: Cannot resolve Armor 'HaradrimSpearmanHeavyArmor'
@@ -810,44 +950,108 @@ ini/object/evilfaction/units/mordor/mordorharadrimnew.ini: Cannot resolve Comman
 ini/object/evilfaction/units/mordor/mordorharadrimnew.ini: Cannot resolve MappedImage 'UPInn_HaradSpearman'
 ini/object/evilfaction/units/mordor/mordorharadrimspearman.ini: Cannot resolve MappedImage 'UIMordorHaradSpearmen'
 ini/object/evilfaction/units/mordor/mordorharadrimspearman.ini: Cannot resolve MappedImage 'UPMordorHaradrimSpearmen'
+ini/object/evilfaction/units/mordor/mordormollok.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 413
+ini/object/evilfaction/units/mordor/mordormollok.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 50
 ini/object/evilfaction/units/mordor/mordormorgulorc.ini: Cannot resolve MappedImage 'UPMordor_Banner'
+ini/object/evilfaction/units/mordor/mordormorgulorc.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 857
 ini/object/evilfaction/units/mordor/mordormorgulorcpike.ini: The engine only reads the first value of 'UpgradeToGrant' and ignores the rest of the line
 ini/object/evilfaction/units/mordor/mordorpikeman.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
+ini/object/evilfaction/units/mordor/mordorvanguardbanner.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 128
+ini/object/evilfaction/units/mordor/mordorvariag.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 35
+ini/object/evilfaction/units/mordor/mordorvariag.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 55
+ini/object/evilfaction/units/mordor/mordorvariag.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 74
+ini/object/evilfaction/units/mordor/mordorvariag.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 856
+ini/object/evilfaction/units/mordor/mordorvariag.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 876
+ini/object/evilfaction/units/mordor/mordorvariag.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 895
+ini/object/evilfaction/units/mordor/mordorvariagbanner.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 34
+ini/object/evilfaction/units/mordor/mordorvariagbanner.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 54
+ini/object/evilfaction/units/mordor/mordorvariagbanner.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 73
+ini/object/evilfaction/units/mordor/mountaintroll.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 1668
+ini/object/evilfaction/units/mordor/mountaintroll.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 2502
+ini/object/evilfaction/units/mordor/mountaintroll.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 80
+ini/object/evilfaction/units/mordor/mountaintroll.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 968
+ini/object/evilfaction/units/mordor/mountaintroll.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 980
 ini/object/evilfaction/units/mordor/mouthofsauron.ini: Expected FXParticleSystem or ParticleSystem, but 'FX_MouthAmbassador' is FXList
+ini/object/evilfaction/units/mordor/mouthofsauron.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 408
+ini/object/evilfaction/units/mordor/mouthofsauron.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 633
 ini/object/evilfaction/units/mordor/shelob.ini: Expected FXList, but 'SpellGenericUnsummonFasterMS' is Multisound
 ini/object/evilfaction/units/mordor/siegetower.ini: Cannot resolve MappedImage 'UPMordor_CaveTroll'
 ini/object/evilfaction/units/mordor/tributecart.ini: Cannot resolve MappedImage 'UPMordor_TrollPorter'
+ini/object/evilfaction/units/mordor/witchking.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 2319
 ini/object/evilfaction/units/morgul/bannercarrier.ini: Cannot resolve MappedImage 'UPMordor_Banner'
+ini/object/evilfaction/units/morgul/bannercarrier.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 36
 ini/object/evilfaction/units/morgul/morgulblade.ini: The engine only reads the first value of 'GuardMaxRange' and ignores the rest of the line
+ini/object/evilfaction/units/morgul/morguldarknesswraith.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 337
 ini/object/evilfaction/units/morgul/morgulhunter.ini: Cannot resolve AttackPriority 'AttackPriority_HERO'
+ini/object/evilfaction/units/morgul/ologreaper.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 354
+ini/object/evilfaction/units/morgul/ologreaper.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 41
+ini/object/evilfaction/units/rhun/auxillaryarcher.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 446
 ini/object/evilfaction/units/rhun/balchothwarrior.ini: Cannot resolve MappedImage 'upbalchotwarriors'
 ini/object/evilfaction/units/rhun/belokhza.ini: Unknown property 'VoiceAttackAir' in 'SoundState'
 ini/object/evilfaction/units/rhun/cannon.ini: Cannot resolve AttackPriority 'AttackPriority_SIEGEWEAPON'
+ini/object/evilfaction/units/rhun/dragonknight.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 33
+ini/object/evilfaction/units/rhun/dragonknight.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 50
+ini/object/evilfaction/units/rhun/easterlingchariot.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 16
 ini/object/evilfaction/units/rhun/razari.ini: Cannot resolve MappedImage 'BPGCamp_Plot'
 ini/object/evilfaction/units/rhun/rhunflamesprayer.ini: Cannot resolve AttackPriority 'AttackPriority_SIEGEWEAPON'
+ini/object/evilfaction/units/rhun/rhunkhamul.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 362
+ini/object/evilfaction/units/rhun/vahrus.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 274
+ini/object/evilfaction/units/rhun/vahrus.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 290
+ini/object/evilfaction/units/rhun/vahrus.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 655
+ini/object/evilfaction/units/rhun/wardogalpha.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 150
 ini/object/evilfaction/units/wild/attacktroll.ini: Cannot resolve AttackPriority 'AttackPriority_SIEGEWEAPON'
+ini/object/evilfaction/units/wild/attacktroll.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 523
 ini/object/evilfaction/units/wild/azog.ini: ModuleTag 'ModuleTag_ElvenGiftBonus' is used more than once in 'WildAzogYoung'
 ini/object/evilfaction/units/wild/azog.ini: ModuleTag 'ModuleTag_ElvenGiftBonus' is used more than once in 'WildAzog_Magic'
+ini/object/evilfaction/units/wild/azog.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 1888
+ini/object/evilfaction/units/wild/azog.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 1899
+ini/object/evilfaction/units/wild/azog.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 207
+ini/object/evilfaction/units/wild/azog.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 218
+ini/object/evilfaction/units/wild/azog.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 2835
+ini/object/evilfaction/units/wild/azog.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 2846
 ini/object/evilfaction/units/wild/catapulttroll.ini: Cannot resolve AttackPriority 'AttackPriority_SIEGEWEAPON'
+ini/object/evilfaction/units/wild/catapulttroll.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 362
 ini/object/evilfaction/units/wild/cavetroll.ini: Cannot resolve AttackPriority 'AttackPriority_SIEGEWEAPON'
+ini/object/evilfaction/units/wild/cavetroll.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 1015
+ini/object/evilfaction/units/wild/cavetroll.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 339
 ini/object/evilfaction/units/wild/colddrake.ini: The engine only reads the first value of 'NeedToMaintainFlailingHeight' and ignores the rest of the line
 ini/object/evilfaction/units/wild/durinsbane.ini: Cannot resolve FXParticleSystem or ParticleSystem 'BalrogSword'
 ini/object/evilfaction/units/wild/firedrake.ini: Cannot resolve FXParticleSystem or ParticleSystem 'SummonedDragonDeathDust'
+ini/object/evilfaction/units/wild/firedrake.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 666
 ini/object/evilfaction/units/wild/goblinking.ini: Cannot resolve FXParticleSystem or ParticleSystem 'GoblinKingTaint'
 ini/object/evilfaction/units/wild/goblinking.ini: Cannot resolve MappedImage 'BPGCamp_Plot'
+ini/object/evilfaction/units/wild/goblinking.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 466
+ini/object/evilfaction/units/wild/goblinking.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 601
 ini/object/evilfaction/units/wild/goblintownfighter.ini: Cannot resolve AttackPriority 'AttackPriority_SIEGEWEAPON'
 ini/object/evilfaction/units/wild/goblintownfighter.ini: Expected a number but found '1.0*'
 ini/object/evilfaction/units/wild/greatgoblin.ini: Cannot resolve FXParticleSystem or ParticleSystem 'GoblinKingTaint'
 ini/object/evilfaction/units/wild/gundabadwargpack.ini: ModuleTag 'BodyModuleTag' is used more than once in 'WildWhiteWarg_Slave'
+ini/object/evilfaction/units/wild/gundabadwargpack.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 174
+ini/object/evilfaction/units/wild/hobgoblinplunderer.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 332
 ini/object/evilfaction/units/wild/lugthemauled.ini: Unknown property 'VoiceAttackUniWildLugtheMauled' in 'UnitSpecificSounds'
 ini/object/evilfaction/units/wild/mountaingiant.ini: Cannot resolve AttackPriority 'AttackPriority_SIEGEWEAPON'
 ini/object/evilfaction/units/wild/mountaingiant.ini: Cannot resolve FXParticleSystem or ParticleSystem 'EntSplash'
+ini/object/evilfaction/units/wild/mountaingiant.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 673
+ini/object/evilfaction/units/wild/muzgash.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 315
+ini/object/evilfaction/units/wild/muzgashnew.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 304
 ini/object/evilfaction/units/wild/smaugfoot.ini: Cannot resolve FXParticleSystem or ParticleSystem 'SummonedDragonDeathDust'
 ini/object/evilfaction/units/wild/smaugfoot.ini: Cannot resolve FXParticleSystem or ParticleSystem 'SummonedDragonSmokeRoar'
 ini/object/evilfaction/units/wild/spiderrider.ini: Expected a number but found '8.0CA'
+ini/object/evilfaction/units/wild/trolldestroyer.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 245
+ini/object/evilfaction/units/wild/trolldestroyer.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 383
+ini/object/evilfaction/units/wild/trollheroes.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 1131
+ini/object/evilfaction/units/wild/trollheroes.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 1535
+ini/object/evilfaction/units/wild/trollheroes.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 1830
+ini/object/evilfaction/units/wild/trollheroes.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 390
+ini/object/evilfaction/units/wild/trollheroes.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 41
+ini/object/evilfaction/units/wild/trollheroes.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 812
+ini/object/evilfaction/units/wild/trollpack.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 184
 ini/object/evilfaction/units/wild/wildbannergoblin.ini: Cannot resolve MappedImage 'UPMordor_Banner'
 ini/object/evilfaction/units/wild/wildbannermarauder.ini: Cannot resolve MappedImage 'UPMordor_Banner'
+ini/object/evilfaction/units/wild/wildbannermarauderswords.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 319
 ini/object/evilfaction/units/wild/wildbannerspiderrider.ini: Cannot resolve MappedImage 'UPMordor_Banner'
+ini/object/evilfaction/units/wild/wildgundabadbodyguard.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 61
+ini/object/evilfaction/units/wild/wildmountainorcarcher.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 490
 ini/object/evilfaction/units/wild/wildmountainorcbrute.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
 ini/object/goodfaction/goodfactionsubobjects.ini: Cannot resolve CommandButton 'Command_ConstructRohanOathbreakerHorde'
 ini/object/goodfaction/goodfactionsubobjects.ini: Cannot resolve FXParticleSystem or ParticleSystem 'OathbreakerArrowTrail'
@@ -938,6 +1142,8 @@ ini/object/goodfaction/structures/arnor/arnorcampsandcastles.ini: Cannot resolve
 ini/object/goodfaction/structures/arnor/arnorcampsandcastles.ini: Cannot resolve MappedImage 'BPGondorCastle'
 ini/object/goodfaction/structures/arnor/arnorcampsandcastles.ini: Cannot resolve MappedImage 'BPGondorCastleGate'
 ini/object/goodfaction/structures/arnor/arnorcampsandcastles.ini: Expected FXParticleSystem or ParticleSystem, but 'FX_GondorCastleGateDestroy' is FXList
+ini/object/goodfaction/structures/arnor/arnorcampsandcastles.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 339
+ini/object/goodfaction/structures/arnor/arnorcampsandcastles.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 364
 ini/object/goodfaction/structures/arnor/arnorforge.ini: Cannot resolve Upgrade 'Upgrade_RohanHeavyArmorForRohirrim'
 ini/object/goodfaction/structures/arnor/arnorstonemaker.ini: Cannot resolve MappedImage 'BPGStoneWorker'
 ini/object/goodfaction/structures/arnor/arnortents.ini: The engine only reads the first value of 'UpgradeToRemove' and ignores the rest of the line
@@ -1046,6 +1252,9 @@ ini/object/goodfaction/structures/dwarven/TDHEreborThroneKeep.ini: Cannot resolv
 ini/object/goodfaction/structures/dwarven/dwarfbunker.ini: Cannot resolve CommandSet 'SentryTowerCommandSet'
 ini/object/goodfaction/structures/dwarven/dwarfcastlewalls.ini: Cannot resolve ChildObject or Object or ObjectReskin 'DwarvenWallRamp'
 ini/object/goodfaction/structures/dwarven/dwarfcastlewalls.ini: Cannot resolve MappedImage 'BPDWall_Hub'
+ini/object/goodfaction/structures/dwarven/dwarvenmineshaft.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 233
+ini/object/goodfaction/structures/dwarven/dwarvensiegeworks.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 211
+ini/object/goodfaction/structures/dwarven/ereborforge.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 165
 ini/object/goodfaction/structures/elven/elvenbattletower.ini: 'ElvenBattleTowerFoundation' is declared more than once, also in eaglesbuilding.ini:434
 ini/object/goodfaction/structures/elven/elvenfloodgateexpansion.ini: Cannot resolve MappedImage 'SBGood_Flood'
 ini/object/goodfaction/structures/elven/elvenfortress.ini: Expected SpecialPower, but 'Upgrade_ElvenFortressEaglesNest' is Upgrade
@@ -1062,6 +1271,8 @@ ini/object/goodfaction/structures/men/campsandcastles.ini: Cannot resolve Mapped
 ini/object/goodfaction/structures/men/campsandcastles.ini: Cannot resolve MappedImage 'BPGondorCastle'
 ini/object/goodfaction/structures/men/campsandcastles.ini: Cannot resolve MappedImage 'BPGondorCastleGate'
 ini/object/goodfaction/structures/men/campsandcastles.ini: Expected FXParticleSystem or ParticleSystem, but 'FX_GondorCastleGateDestroy' is FXList
+ini/object/goodfaction/structures/men/campsandcastles.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 368
+ini/object/goodfaction/structures/men/campsandcastles.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 405
 ini/object/goodfaction/structures/men/forge.ini: Cannot resolve Upgrade 'Upgrade_RohanHeavyArmorForRohirrim'
 ini/object/goodfaction/structures/men/fortress.ini: Expected SpecialPower, but 'Upgrade_MenFortressIvoryTower' is Upgrade
 ini/object/goodfaction/structures/men/marketplace.ini: Cannot resolve CommandSet 'DolAmrothMarketPlaceCommandSet'
@@ -1081,6 +1292,8 @@ ini/object/goodfaction/structures/rohan/drafttower.ini: Cannot resolve MappedIma
 ini/object/goodfaction/structures/rohan/rohanfortress.ini: Expected SpecialPower, but 'Upgrade_RohanFortressRideoftheRohirrim' is Upgrade
 ini/object/goodfaction/structures/sigfire.ini: Cannot resolve MappedImage 'BPGSignalFire'
 ini/object/goodfaction/structures/towerdefense/tdlorienflet.ini: Cannot resolve CommandSet 'ElvenTDFletCommandSet'
+ini/object/goodfaction/units/arnor/annuminascaptain.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 33
+ini/object/goodfaction/units/arnor/annuminascaptain.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 63
 ini/object/goodfaction/units/arnor/aranarth.ini: Cannot resolve MappedImage 'BPGCamp_Plot'
 ini/object/goodfaction/units/arnor/aranarth.ini: The engine only reads the first value of 'FastHitsResetReaction' and ignores the rest of the line
 ini/object/goodfaction/units/arnor/arnorcaptain.ini: The engine only reads the first value of 'FastHitsResetReaction' and ignores the rest of the line
@@ -1090,6 +1303,13 @@ ini/object/goodfaction/units/arnor/arnorinfantrybanner.ini: Cannot resolve Mappe
 ini/object/goodfaction/units/arnor/arnorporter.ini: 'ArnorPorterNoSelect' is declared more than once, also in rivendellporter.ini:357
 ini/object/goodfaction/units/arnor/arnortowershieldguard.ini: 'ArnorTowerShieldGuard_Summoned' is declared more than once, also in arnorbreelandguard.ini:767
 ini/object/goodfaction/units/arnor/arnortrebuchet.ini: Cannot resolve AttackPriority 'AttackPriority_SIEGEWEAPON'
+ini/object/goodfaction/units/arnor/arvedui.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 976
+ini/object/goodfaction/units/arnor/cardolanlongbowman.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 122
+ini/object/goodfaction/units/arnor/cardolanlongbowman.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 621
+ini/object/goodfaction/units/arnor/earnur.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 527
+ini/object/goodfaction/units/arnor/elrond.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 295
+ini/object/goodfaction/units/arnor/elrond.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 311
+ini/object/goodfaction/units/arnor/elrond.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 661
 ini/object/goodfaction/units/arnor/elvenimladriswarrior.ini: Cannot resolve Weapon 'InfantryCrushRevenge'
 ini/object/goodfaction/units/arnor/elvenimladriswarrior.ini: Cannot resolve Weapon 'RivendellArcherBowBombard'
 ini/object/goodfaction/units/arnor/elvenimladriswarrior.ini: Cannot resolve Weapon 'RivendellArcherBowWarrior'
@@ -1101,101 +1321,225 @@ ini/object/goodfaction/units/arnor/elvenimladriswarriorsword.ini: Cannot resolve
 ini/object/goodfaction/units/arnor/elvenimladriswarriorsword.ini: Cannot resolve Weapon 'RivendellArcherSilverthornBow'
 ini/object/goodfaction/units/arnor/elvenimladriswarriorsword.ini: Cannot resolve Weapon 'RivendellArcherSilverthornBowBombard'
 ini/object/goodfaction/units/arnor/fornostwarden.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
+ini/object/goodfaction/units/arnor/fornostwarden.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 53
+ini/object/goodfaction/units/arnor/fornostwarden.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 73
+ini/object/goodfaction/units/arnor/fornostwarden.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 832
+ini/object/goodfaction/units/arnor/fornostwarden.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 852
+ini/object/goodfaction/units/arnor/fornostwarden.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 871
+ini/object/goodfaction/units/arnor/fornostwarden.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 92
+ini/object/goodfaction/units/campaign/aragorn.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 2311
+ini/object/goodfaction/units/campaign/arwen.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 226
+ini/object/goodfaction/units/campaign/arwen.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 502
 ini/object/goodfaction/units/campaign/bilbo.ini: The engine only reads the first value of 'BecomeStealthedOneRingFX' and ignores the rest of the line
 ini/object/goodfaction/units/campaign/bilbo.ini: The engine only reads the first value of 'ExitStealthOneRingFX' and ignores the rest of the line
+ini/object/goodfaction/units/campaign/boromir.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 719
+ini/object/goodfaction/units/campaign/campaignberegond.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 624
 ini/object/goodfaction/units/campaign/campaignberegond.ini: The engine only reads the first value of 'FastHitsResetReaction' and ignores the rest of the line
 ini/object/goodfaction/units/campaign/campaignbilboyoung.ini: Cannot resolve MappedImage 'HPCoEBilboMirkwood'
 ini/object/goodfaction/units/campaign/campaignelfhelm.ini: Cannot resolve ModifierList 'ElfhelmRescueCavalry'
 ini/object/goodfaction/units/campaign/campaignelfhelm.ini: Expected CommandButton, but 'SpecialAbilityElfhelmPromotion' is SpecialPower
+ini/object/goodfaction/units/campaign/campaignelfhelm.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 1257
 ini/object/goodfaction/units/campaign/campaignelfhelm.ini: The engine only reads the first value of 'FastHitsResetReaction' and ignores the rest of the line
+ini/object/goodfaction/units/campaign/campaigngamling.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 532
+ini/object/goodfaction/units/campaign/campaignhama.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 523
 ini/object/goodfaction/units/campaign/campaigntheoden.ini: Cannot resolve CommandButton 'Command_SpecialAbilityTheodenStrengthRememberedLvl5'
 ini/object/goodfaction/units/campaign/campaigntheoden.ini: Cannot resolve ModifierList 'AOTRTheodenGloriousChargeLvl10'
+ini/object/goodfaction/units/campaign/campaigntheoden.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 547
 ini/object/goodfaction/units/campaign/dismountedrohirrim.ini: Cannot resolve MappedImage 'UPDismountedRohirrim'
+ini/object/goodfaction/units/campaign/dismountedrohirrim.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 60
+ini/object/goodfaction/units/campaign/dismountedrohirrim.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 786
+ini/object/goodfaction/units/campaign/dismountedrohirrim.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 80
+ini/object/goodfaction/units/campaign/dismountedrohirrim.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 806
+ini/object/goodfaction/units/campaign/dismountedrohirrim.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 825
+ini/object/goodfaction/units/campaign/dismountedrohirrim.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 99
+ini/object/goodfaction/units/campaign/dunedainamdir.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 403
 ini/object/goodfaction/units/campaign/dunedainamdir.ini: The engine only reads the first value of 'FastHitsResetReaction' and ignores the rest of the line
+ini/object/goodfaction/units/campaign/dunedainelegost.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 708
 ini/object/goodfaction/units/campaign/dunedainelegost.ini: The engine only reads the first value of 'FastHitsResetReaction' and ignores the rest of the line
+ini/object/goodfaction/units/campaign/dunedainlothrandir.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 343
 ini/object/goodfaction/units/campaign/dunedainlothrandir.ini: The engine only reads the first value of 'FastHitsResetReaction' and ignores the rest of the line
+ini/object/goodfaction/units/campaign/dunedaintorodan.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 1810
 ini/object/goodfaction/units/campaign/dunedaintorodan.ini: The engine only reads the first value of 'FastHitsResetReaction' and ignores the rest of the line
+ini/object/goodfaction/units/campaign/dunhere.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 535
+ini/object/goodfaction/units/campaign/elladan.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 279
+ini/object/goodfaction/units/campaign/elladan.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 314
+ini/object/goodfaction/units/campaign/elladan.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 582
 ini/object/goodfaction/units/campaign/elladan.ini: The engine only reads the first value of 'FastHitsResetReaction' and ignores the rest of the line
+ini/object/goodfaction/units/campaign/elrohir.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 280
+ini/object/goodfaction/units/campaign/elrohir.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 571
 ini/object/goodfaction/units/campaign/elrohir.ini: The engine only reads the first value of 'FastHitsResetReaction' and ignores the rest of the line
+ini/object/goodfaction/units/campaign/eomer.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 491
 ini/object/goodfaction/units/campaign/eowyn.ini: Cannot resolve FXParticleSystem or ParticleSystem 'CavalrySnowTrails202'
 ini/object/goodfaction/units/campaign/eowyn.ini: Cannot resolve FXParticleSystem or ParticleSystem 'CavalryTrails202'
+ini/object/goodfaction/units/campaign/faramir.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 724
 ini/object/goodfaction/units/campaign/faramir.ini: The engine only reads the first value of 'FastHitsResetReaction' and ignores the rest of the line
+ini/object/goodfaction/units/campaign/frodo.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 1662
 ini/object/goodfaction/units/campaign/frodo.ini: The engine only reads the first value of 'BecomeStealthedOneRingFX' and ignores the rest of the line
 ini/object/goodfaction/units/campaign/frodo.ini: The engine only reads the first value of 'ExitStealthOneRingFX' and ignores the rest of the line
 ini/object/goodfaction/units/campaign/gandalfthewhite.ini: Cannot resolve Locomotor 'HeroWanderLocomotor'
+ini/object/goodfaction/units/campaign/gandalfthewhite.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 266
+ini/object/goodfaction/units/campaign/grimbold.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 698
+ini/object/goodfaction/units/campaign/halbarad.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 1002
+ini/object/goodfaction/units/campaign/halbarad.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 440
 ini/object/goodfaction/units/campaign/halbarad.ini: The engine only reads the first value of 'FastHitsResetReaction' and ignores the rest of the line
+ini/object/goodfaction/units/campaign/haldir.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 1551
+ini/object/goodfaction/units/campaign/helmsdeeptradecaravan.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 255
 ini/object/goodfaction/units/campaign/kingofthedead.ini: Cannot resolve ObjectCreationList 'OCL_KotDSleeplessDead'
+ini/object/goodfaction/units/campaign/kingofthedead.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 331
+ini/object/goodfaction/units/campaign/legolas.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 766
 ini/object/goodfaction/units/campaign/lindir.ini: Cannot resolve Weapon 'InfantryCrushRevenge'
+ini/object/goodfaction/units/campaign/madril.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 655
 ini/object/goodfaction/units/campaign/madril.ini: The engine only reads the first value of 'FastHitsResetReaction' and ignores the rest of the line
 ini/object/goodfaction/units/campaign/rangeranborn.ini: The engine only reads the first value of 'FastHitsResetReaction' and ignores the rest of the line
+ini/object/goodfaction/units/campaign/rangerdamrod.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 648
 ini/object/goodfaction/units/campaign/rangerdamrod.ini: The engine only reads the first value of 'FastHitsResetReaction' and ignores the rest of the line
+ini/object/goodfaction/units/campaign/rangermablung.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 679
 ini/object/goodfaction/units/campaign/rangermablung.ini: The engine only reads the first value of 'FastHitsResetReaction' and ignores the rest of the line
+ini/object/goodfaction/units/campaign/roheryn.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 473
 ini/object/goodfaction/units/campaign/thrain.ini: Cannot resolve MappedImage 'HIAzanulbizarThrain'
 ini/object/goodfaction/units/campaign/thranduilarmor.ini: Cannot resolve ModifierList 'ThranduilBladeOfPurity'
+ini/object/goodfaction/units/campaign/thranduilarmor.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 622
 ini/object/goodfaction/units/campaign/thror.ini: Cannot resolve MappedImage 'HIAzanulbizarThror'
 ini/object/goodfaction/units/dale/agmund.ini: Cannot resolve MappedImage 'HIAgmund'
 ini/object/goodfaction/units/dale/agmund.ini: Cannot resolve MappedImage 'HPAgmund'
 ini/object/goodfaction/units/dale/agmund.ini: Cannot resolve MappedImage 'uibattleofdaleheroesagmundres'
+ini/object/goodfaction/units/dale/brand.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 891
 ini/object/goodfaction/units/dale/dalebanner.ini: Cannot resolve MappedImage 'UPGondor_Banner'
 ini/object/goodfaction/units/dale/dalemenguard.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
+ini/object/goodfaction/units/dale/dalemenguard.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 60
+ini/object/goodfaction/units/dale/dalemenguard.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 80
+ini/object/goodfaction/units/dale/dalemenguard.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 862
+ini/object/goodfaction/units/dale/dalemenguard.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 882
+ini/object/goodfaction/units/dale/dalemenguard.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 901
 ini/object/goodfaction/units/dale/daleroyalguard.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
 ini/object/goodfaction/units/dale/dalespearmen.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
+ini/object/goodfaction/units/dale/dalianjarl.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 1208
+ini/object/goodfaction/units/dale/erland.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 499
 ini/object/goodfaction/units/dale/keeperofblackarrow.ini: Cannot resolve AttackPriority 'AttackPriority_HERO'
+ini/object/goodfaction/units/dale/laketownguard.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 535
+ini/object/goodfaction/units/dale/laketownguard.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 552
 ini/object/goodfaction/units/dale/laketownspears.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
 ini/object/goodfaction/units/dale/princebard.ini: Cannot resolve MappedImage 'HIPrinceBardII'
 ini/object/goodfaction/units/dale/princebard.ini: Cannot resolve MappedImage 'HPPrinceBardII'
 ini/object/goodfaction/units/dale/princebard.ini: Cannot resolve MappedImage 'uibattleofdaleheroesprincebardiires'
+ini/object/goodfaction/units/dale/smuggler.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 38
+ini/object/goodfaction/units/dale/smuggler.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 68
 ini/object/goodfaction/units/dale/vidu.ini: Cannot resolve MappedImage 'HIVidu'
 ini/object/goodfaction/units/dale/vidu.ini: Cannot resolve MappedImage 'HPVidu'
+ini/object/goodfaction/units/dale/vidu.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 36
+ini/object/goodfaction/units/dale/vidu.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 66
 ini/object/goodfaction/units/dale/windlance.ini: Cannot resolve Armor 'FortressSiegeEngineArmorArmor'
 ini/object/goodfaction/units/dale/windlance.ini: Cannot resolve AttackPriority 'AttackPriority_SIEGEWEAPON'
 ini/object/goodfaction/units/dale/windlancesummoned.ini: Cannot resolve AttackPriority 'AttackPriority_SIEGEWEAPON'
 ini/object/goodfaction/units/dolamroth/amrothianguardsmen.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
+ini/object/goodfaction/units/dolamroth/amrothianguardsmen.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 492
+ini/object/goodfaction/units/dolamroth/amrothianmilitia.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 40
+ini/object/goodfaction/units/dolamroth/amrothianmilitia.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 60
+ini/object/goodfaction/units/dolamroth/amrothianmilitia.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 79
+ini/object/goodfaction/units/dolamroth/amrothianmilitia.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 794
+ini/object/goodfaction/units/dolamroth/amrothianmilitia.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 814
+ini/object/goodfaction/units/dolamroth/amrothianmilitia.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 833
+ini/object/goodfaction/units/dolamroth/amrothos.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 220
+ini/object/goodfaction/units/dolamroth/amrothos.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 509
 ini/object/goodfaction/units/dolamroth/amrothos.ini: The engine only reads the first value of 'FastHitsResetReaction' and ignores the rest of the line
 ini/object/goodfaction/units/dolamroth/dismountedblackswan.ini: Cannot resolve Weapon 'RoyalSwanGuardSword'
 ini/object/goodfaction/units/dolamroth/dolamrothswordsmen.ini: Cannot resolve MappedImage 'UIDolManatArms'
 ini/object/goodfaction/units/dolamroth/elphir.ini: The engine only reads the first value of 'OnTriggerRechargeSpecialPower' and ignores the rest of the line
+ini/object/goodfaction/units/dolamroth/eomer.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 539
 ini/object/goodfaction/units/dolamroth/faramir.ini: Cannot resolve CommandButton 'FaramirAmbushAbility'
+ini/object/goodfaction/units/dolamroth/faramir.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 656
 ini/object/goodfaction/units/dolamroth/faramir.ini: The engine only reads the first value of 'FastHitsResetReaction' and ignores the rest of the line
 ini/object/goodfaction/units/dolamroth/imrahil.ini: Cannot resolve Armor 'ToughHeroArmorMounted'
 ini/object/goodfaction/units/dolamroth/imrahil.ini: Cannot resolve CommandButton 'Command_SpecialAbilityImrahilAmrothForGondory'
+ini/object/goodfaction/units/dolamroth/imrahil.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 519
 ini/object/goodfaction/units/dolamroth/imrahil.ini: The engine only reads the first value of 'OnTriggerRechargeSpecialPower' and ignores the rest of the line
 ini/object/goodfaction/units/dolamroth/porter.ini: 'MenPorterNoSelect' is declared more than once, also in porter.ini:327
 ini/object/goodfaction/units/dolamroth/porter.ini: 'MenPorterWotR' is declared more than once, also in porter.ini:332
 ini/object/goodfaction/units/dolamroth/rohanbodyguard.ini: Cannot resolve Weapon 'RoyalSwanGuardSword'
+ini/object/goodfaction/units/dolamroth/rohanbodyguard.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 322
+ini/object/goodfaction/units/dorwinion/dorwinioncaptain.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 38
+ini/object/goodfaction/units/dorwinion/dorwinioncaptain.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 68
+ini/object/goodfaction/units/dorwinion/dorwinionguard.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 60
+ini/object/goodfaction/units/dorwinion/dorwinionguard.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 80
+ini/object/goodfaction/units/dorwinion/dorwinionguard.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 848
+ini/object/goodfaction/units/dorwinion/dorwinionguard.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 868
+ini/object/goodfaction/units/dorwinion/dorwinionguard.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 887
 ini/object/goodfaction/units/dorwinion/dorwinionlegionnaire.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
+ini/object/goodfaction/units/dorwinion/dorwinionlegionnaire.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 102
+ini/object/goodfaction/units/dorwinion/dorwinionlegionnaire.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 63
+ini/object/goodfaction/units/dorwinion/dorwinionlegionnaire.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 83
 ini/object/goodfaction/units/dorwinion/kinnlaiveteran.ini: Cannot resolve Weapon 'InfantryCrushRevenge'
+ini/object/goodfaction/units/dorwinion/kinnlaiveteran.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 115
+ini/object/goodfaction/units/dorwinion/kinnlaiveteran.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 683
+ini/object/goodfaction/units/dorwinion/legatevidu.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 36
+ini/object/goodfaction/units/dorwinion/legatevidu.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 66
 ini/object/goodfaction/units/dwarven/Fireworks.ini: Cannot resolve Armor 'FireWorksArmor'
 ini/object/goodfaction/units/dwarven/Fireworks.ini: Cannot resolve FXParticleSystem or ParticleSystem 'MordorSpireFireFW'
 ini/object/goodfaction/units/dwarven/Fireworks.ini: Cannot resolve FXParticleSystem or ParticleSystem 'fireworknew1'
 ini/object/goodfaction/units/dwarven/Fireworks.ini: Cannot resolve FXParticleSystem or ParticleSystem 'fireworknew2'
 ini/object/goodfaction/units/dwarven/Fireworks.ini: Cannot resolve MappedImage 'BPGCamp_Plot'
 ini/object/goodfaction/units/dwarven/arcah.ini: Cannot resolve FXList 'FX_GwaihirAirDeath'
+ini/object/goodfaction/units/dwarven/brand.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 891
 ini/object/goodfaction/units/dwarven/captainofdale.ini: Cannot resolve MappedImage 'HIBrandCampaign'
 ini/object/goodfaction/units/dwarven/captainofdale.ini: Cannot resolve MappedImage 'HIBrandCampaign_RES'
 ini/object/goodfaction/units/dwarven/captainofdale.ini: Cannot resolve MappedImage 'hpbrandcampaign'
+ini/object/goodfaction/units/dwarven/captainofdale.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 863
+ini/object/goodfaction/units/dwarven/captainofdale.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 867
 ini/object/goodfaction/units/dwarven/dain.ini: The engine only reads the first value of 'RemoveUpgrade' and ignores the rest of the line
 ini/object/goodfaction/units/dwarven/dalebanner.ini: Cannot resolve MappedImage 'UPGondor_Banner'
+ini/object/goodfaction/units/dwarven/dalebanner.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 22
 ini/object/goodfaction/units/dwarven/daleroyalguard.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
 ini/object/goodfaction/units/dwarven/dalespearmen.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
 ini/object/goodfaction/units/dwarven/dorwinionunit.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
 ini/object/goodfaction/units/dwarven/dorwinionunit.ini: Cannot resolve MappedImage 'UIDorwinion'
 ini/object/goodfaction/units/dwarven/dorwinionunit.ini: Cannot resolve MappedImage 'UPDorwinion'
+ini/object/goodfaction/units/dwarven/dorwinionunit.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 102
+ini/object/goodfaction/units/dwarven/dorwinionunit.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 63
+ini/object/goodfaction/units/dwarven/dorwinionunit.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 83
+ini/object/goodfaction/units/dwarven/dorwinionunit.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 873
+ini/object/goodfaction/units/dwarven/dorwinionunit.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 893
+ini/object/goodfaction/units/dwarven/dorwinionunit.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 912
+ini/object/goodfaction/units/dwarven/dwarvenbattlewagon.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 18
+ini/object/goodfaction/units/dwarven/dwarvenbattlewagon.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 23
+ini/object/goodfaction/units/dwarven/dwarvenbattlewagonnew.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 18
 ini/object/goodfaction/units/dwarven/dwarvenbattlewagonphalanx.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
 ini/object/goodfaction/units/dwarven/dwarvencivilian.ini: The engine only reads the first value of 'FastHitsResetReaction' and ignores the rest of the line
 ini/object/goodfaction/units/dwarven/dwarvenguardian_c.ini: The engine only reads the first value of 'FastHitsResetReaction' and ignores the rest of the line
 ini/object/goodfaction/units/dwarven/dwarvenmangonel.ini: Cannot resolve AttackPriority 'AttackPriority_SIEGEWEAPON'
 ini/object/goodfaction/units/dwarven/dwarvenmangonel.ini: Expected FXParticleSystem or ParticleSystem, but 'FX_TraderSiegeActiveBuff' is FXList
+ini/object/goodfaction/units/dwarven/dwarvenphalanx.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 1262
+ini/object/goodfaction/units/dwarven/dwarvenphalanx.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 1340
+ini/object/goodfaction/units/dwarven/dwarvenphalanx.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 323
+ini/object/goodfaction/units/dwarven/dwarvenphalanx.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 325
 ini/object/goodfaction/units/dwarven/dwarvenphalanxbarracks.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
+ini/object/goodfaction/units/dwarven/dwarvenphalanxbarracks.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 329
 ini/object/goodfaction/units/dwarven/dwarvenram.ini: Cannot resolve AttackPriority 'AttackPriority_SIEGEWEAPON'
+ini/object/goodfaction/units/dwarven/dwarvenram.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 245
+ini/object/goodfaction/units/dwarven/dwarvenram.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 257
+ini/object/goodfaction/units/dwarven/dwarvenram.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 63
 ini/object/goodfaction/units/dwarven/dwarvenvaultwarden.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
+ini/object/goodfaction/units/dwarven/dwarvenvaultwarden.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 109
+ini/object/goodfaction/units/dwarven/dwarvenvaultwarden.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 1399
+ini/object/goodfaction/units/dwarven/dwarvenvaultwarden.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 1529
+ini/object/goodfaction/units/dwarven/dwarvenvaultwarden.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 239
+ini/object/goodfaction/units/dwarven/dwarvenvaultwarden.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 698
+ini/object/goodfaction/units/dwarven/dwarvenzerker.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 852
+ini/object/goodfaction/units/dwarven/dwarvenzerkerveteran.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 43
+ini/object/goodfaction/units/dwarven/elegost.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 657
 ini/object/goodfaction/units/dwarven/elegost.ini: The engine only reads the first value of 'FastHitsResetReaction' and ignores the rest of the line
 ini/object/goodfaction/units/dwarven/gandalfthegrey.ini: 'RivendellGandalfTheGrey_Summoned' is declared more than once, also in gandalfthegrey.ini:1335
+ini/object/goodfaction/units/dwarven/gimli.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 185
 ini/object/goodfaction/units/dwarven/gloin.ini: Cannot resolve CommandButton 'Command_SpecialAbilityGloinHealLevel3'
 ini/object/goodfaction/units/dwarven/ironhillsballista.ini: Cannot resolve AttackPriority 'AttackPriority_SIEGEWEAPON'
 ini/object/goodfaction/units/dwarven/ironhillsspears.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
+ini/object/goodfaction/units/dwarven/ironhillsspears.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 309
 ini/object/goodfaction/units/dwarven/ironhillswarriors.ini: Missing 'EndScript' before 'BeginScript'
+ini/object/goodfaction/units/dwarven/ironhillswarriors.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 2283
+ini/object/goodfaction/units/dwarven/ironhillswarriors.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 815
 ini/object/goodfaction/units/dwarven/ironhillswordbotfa.ini: Missing 'EndScript' before 'BeginScript'
+ini/object/goodfaction/units/dwarven/ironhillswordbotfa.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 815
+ini/object/goodfaction/units/dwarven/laketownguard.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 546
+ini/object/goodfaction/units/dwarven/laketownguard.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 563
 ini/object/goodfaction/units/dwarven/laketownspears.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
 ini/object/goodfaction/units/dwarven/mastersspy.ini: The engine only reads the first value of 'FastHitsResetReaction' and ignores the rest of the line
 ini/object/goodfaction/units/dwarven/roac.ini: Cannot resolve FXList 'FX_GwaihirAirDeath'
@@ -1204,67 +1548,179 @@ ini/object/goodfaction/units/dwarven/thorin.ini: The engine only reads the first
 ini/object/goodfaction/units/dwarven/thorin.ini: Unknown property '1' in 'W3DScriptedModelDraw'
 ini/object/goodfaction/units/elven/TREE.ini: 'ElvenWoodTreeOpt' is declared more than once, also in naturetrees.ini:8204
 ini/object/goodfaction/units/elven/TREE.ini: Cannot resolve ChildObject or Object or ObjectReskin 'MAIN_Tree01Valheru'
+ini/object/goodfaction/units/elven/ThranduilMelee.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 483
+ini/object/goodfaction/units/elven/arwen.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 226
+ini/object/goodfaction/units/elven/arwen.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 485
+ini/object/goodfaction/units/elven/arwen.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 503
+ini/object/goodfaction/units/elven/axeelf.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 104
+ini/object/goodfaction/units/elven/axeelf.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 1738
+ini/object/goodfaction/units/elven/axeelf.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 1758
+ini/object/goodfaction/units/elven/axeelf.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 1777
+ini/object/goodfaction/units/elven/axeelf.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 65
+ini/object/goodfaction/units/elven/axeelf.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 85
+ini/object/goodfaction/units/elven/axeelf.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 875
+ini/object/goodfaction/units/elven/axeelf.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 895
+ini/object/goodfaction/units/elven/axeelf.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 914
+ini/object/goodfaction/units/elven/dismountedamroth.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 35
+ini/object/goodfaction/units/elven/dismountedamroth.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 55
+ini/object/goodfaction/units/elven/dismountedamroth.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 74
+ini/object/goodfaction/units/elven/dismountedamroth.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 754
+ini/object/goodfaction/units/elven/dismountedamroth.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 774
+ini/object/goodfaction/units/elven/dismountedamroth.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 793
 ini/object/goodfaction/units/elven/elvenlorienarcher.ini: Missing 'EndScript' before 'BeginScript'
 ini/object/goodfaction/units/elven/elvenloriencerinamrothspear.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
 ini/object/goodfaction/units/elven/elvenloriennandor.ini: Cannot resolve Weapon 'InfantryCrushRevenge'
+ini/object/goodfaction/units/elven/elvenlorienpikeman.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 515
+ini/object/goodfaction/units/elven/elvenlorienwarrior.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 78
+ini/object/goodfaction/units/elven/elvenlorienwarrior.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 98
 ini/object/goodfaction/units/elven/elvenmirkwoodarcher.ini: Cannot resolve MappedImage 'UILothlorienSummonedRangers'
 ini/object/goodfaction/units/elven/elvenmirkwoodarchersummoned.ini: Cannot resolve MappedImage 'UILothlorienSummonedRangers'
 ini/object/goodfaction/units/elven/elvenmirkwoodwarriorinn.ini: Cannot resolve Weapon 'InfantryCrushRevenge'
 ini/object/goodfaction/units/elven/elvenmithlondsentry.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
 ini/object/goodfaction/units/elven/galadhrimwarrior.ini: Cannot resolve Weapon 'InfantryCrushRevenge'
+ini/object/goodfaction/units/elven/glorfindel.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 493
+ini/object/goodfaction/units/elven/glorfindel.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 602
+ini/object/goodfaction/units/elven/haldir.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 1544
 ini/object/goodfaction/units/elven/radagast.ini: Cannot resolve CommandButton 'Command_RadagastDismount'
 ini/object/goodfaction/units/elven/radagastsummoned.ini: Cannot resolve CommandButton 'Command_RadagastDismount'
 ini/object/goodfaction/units/elven/radagastsummoned.ini: Cannot resolve ObjectCreationList 'OCL_SpawnRadagastCampaign'
+ini/object/goodfaction/units/elven/silvertreesentinelswordsman.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 40
+ini/object/goodfaction/units/elven/silvertreesentinelswordsman.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 56
 ini/object/goodfaction/units/ents/entsinfantry.ini: Cannot resolve FXParticleSystem or ParticleSystem 'EntSplash'
 ini/object/goodfaction/units/ents/entsinfantry.ini: Cannot resolve Weapon 'RohanEntRockFromThinAir'
 ini/object/goodfaction/units/ents/entwives.ini: Cannot resolve AttackPriority 'AttackPriority_SIEGEWEAPON'
 ini/object/goodfaction/units/ents/entwives.ini: Cannot resolve FXParticleSystem or ParticleSystem 'EntSplash'
+ini/object/goodfaction/units/ents/entwives.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 364
 ini/object/goodfaction/units/ents/huorn.ini: Cannot resolve FXParticleSystem or ParticleSystem 'EntSplash'
 ini/object/goodfaction/units/ents/treeberd.ini: Cannot resolve FXParticleSystem or ParticleSystem 'EntSplash'
 ini/object/goodfaction/units/gondor/denethor.ini: Cannot resolve CommandButton 'Command_SpecialPowerDenethorLvl10'
+ini/object/goodfaction/units/gondor/denethor.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 38
+ini/object/goodfaction/units/gondor/denethor.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 58
+ini/object/goodfaction/units/gondor/denethor.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 77
+ini/object/goodfaction/units/highpass/highpassambusher.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 38
+ini/object/goodfaction/units/highpass/highpassambusher.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 54
 ini/object/goodfaction/units/highpass/highpassglaivemen.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
 ini/object/goodfaction/units/highpass/highpassranger.ini: Missing 'EndScript' before 'BeginScript'
+ini/object/goodfaction/units/inn/arthedainsentinel.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 489
+ini/object/goodfaction/units/inn/hunterofcombe.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 351
+ini/object/goodfaction/units/inn/lossotharcher.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 333
 ini/object/goodfaction/units/inn/lossotharcher.ini: Unknown property 'VoiceExit' in 'UnitSpecificSounds'
+ini/object/goodfaction/units/inn/noldorknight.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 33
+ini/object/goodfaction/units/inn/noldorknight.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 53
+ini/object/goodfaction/units/inn/noldorknight.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 72
+ini/object/goodfaction/units/inn/pelargirexpeditionary.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 34
+ini/object/goodfaction/units/inn/pelargirexpeditionary.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 54
+ini/object/goodfaction/units/inn/pelargirexpeditionary.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 73
+ini/object/goodfaction/units/inn/sentinelofwoodyend.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 36
+ini/object/goodfaction/units/inn/sentinelofwoodyend.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 52
 ini/object/goodfaction/units/inn/sentinelofwoodyend.ini: The engine only reads the first value of 'CommandSet' and ignores the rest of the line
 ini/object/goodfaction/units/ithilien/anborn.ini: The engine only reads the first value of 'FastHitsResetReaction' and ignores the rest of the line
+ini/object/goodfaction/units/ithilien/beregond.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 630
 ini/object/goodfaction/units/ithilien/beregond.ini: The engine only reads the first value of 'FastHitsResetReaction' and ignores the rest of the line
+ini/object/goodfaction/units/ithilien/boromir.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 627
+ini/object/goodfaction/units/ithilien/damrod.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 648
 ini/object/goodfaction/units/ithilien/damrod.ini: The engine only reads the first value of 'FastHitsResetReaction' and ignores the rest of the line
 ini/object/goodfaction/units/ithilien/faramir.ini: Cannot resolve CommandButton 'FaramirAmbushAbility'
+ini/object/goodfaction/units/ithilien/faramir.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 656
 ini/object/goodfaction/units/ithilien/ithilienoutrider.ini: Cannot resolve Weapon 'IthilienOutriderRaid'
 ini/object/goodfaction/units/ithilien/ithilienpathfinder.ini: Cannot resolve AttackPriority 'AttackPriority_HERO'
 ini/object/goodfaction/units/ithilien/ithilienram.ini: Cannot resolve AttackPriority 'AttackPriority_SIEGEWEAPON'
+ini/object/goodfaction/units/ithilien/ithilienranger.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 125
+ini/object/goodfaction/units/ithilien/ithilienranger.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 494
 ini/object/goodfaction/units/ithilien/ithiliensentinels.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
 ini/object/goodfaction/units/ithilien/ithilientrebuchet.ini: Cannot resolve AttackPriority 'AttackPriority_SIEGEWEAPON'
+ini/object/goodfaction/units/ithilien/mablung.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 673
 ini/object/goodfaction/units/ithilien/mablung.ini: The engine only reads the first value of 'FastHitsResetReaction' and ignores the rest of the line
+ini/object/goodfaction/units/ithilien/madril.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 655
 ini/object/goodfaction/units/ithilien/madril.ini: The engine only reads the first value of 'FastHitsResetReaction' and ignores the rest of the line
 ini/object/goodfaction/units/ithilien/whitecompanyguard.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
 ini/object/goodfaction/units/ithilien/whitecompanysoldier.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
 ini/object/goodfaction/units/ithilien/whitecompanysoldier.ini: Cannot resolve Weapon 'InfantryCrushRevenge'
+ini/object/goodfaction/units/ithilien/whitecompanysoldier.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 129
+ini/object/goodfaction/units/lastalliance/elendil.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 1681
+ini/object/goodfaction/units/lastalliance/elendil.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 978
+ini/object/goodfaction/units/lastalliance/elendur.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 1681
+ini/object/goodfaction/units/lastalliance/elendur.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 978
+ini/object/goodfaction/units/lastalliance/elrond.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 41
+ini/object/goodfaction/units/lastalliance/elrond.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 57
+ini/object/goodfaction/units/lastalliance/isildur.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 1680
+ini/object/goodfaction/units/lastalliance/isildur.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 977
 ini/object/goodfaction/units/lastalliance/lindonelfwarrior.ini: Cannot resolve Weapon 'InfantryCrushRevenge'
+ini/object/goodfaction/units/lastalliance/oropher.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 779
+ini/object/goodfaction/units/lastalliance/oropheralive.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 310
+ini/object/goodfaction/units/lastalliance/oropheralive.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 50
 ini/object/goodfaction/units/lastalliance/secondagespearman.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
 ini/object/goodfaction/units/lastallianceadventuretest/anadunecaptain.ini: Cannot resolve Weapon 'KingsguardSwordWesternesseZealous'
+ini/object/goodfaction/units/lastallianceadventuretest/axeelfLA.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 104
+ini/object/goodfaction/units/lastallianceadventuretest/axeelfLA.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 1617
+ini/object/goodfaction/units/lastallianceadventuretest/axeelfLA.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 1637
+ini/object/goodfaction/units/lastallianceadventuretest/axeelfLA.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 1656
+ini/object/goodfaction/units/lastallianceadventuretest/axeelfLA.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 2106
+ini/object/goodfaction/units/lastallianceadventuretest/axeelfLA.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 2126
+ini/object/goodfaction/units/lastallianceadventuretest/axeelfLA.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 2145
+ini/object/goodfaction/units/lastallianceadventuretest/axeelfLA.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 65
+ini/object/goodfaction/units/lastallianceadventuretest/axeelfLA.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 830
+ini/object/goodfaction/units/lastallianceadventuretest/axeelfLA.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 85
+ini/object/goodfaction/units/lastallianceadventuretest/axeelfLA.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 850
+ini/object/goodfaction/units/lastallianceadventuretest/axeelfLA.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 869
+ini/object/goodfaction/units/lastallianceadventuretest/cirdan.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 383
+ini/object/goodfaction/units/lastallianceadventuretest/durincustodian.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 1866
+ini/object/goodfaction/units/lastallianceadventuretest/durincustodian.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 325
+ini/object/goodfaction/units/lastallianceadventuretest/dwarvenzerker.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 43
+ini/object/goodfaction/units/lastallianceadventuretest/elendil.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 1314
+ini/object/goodfaction/units/lastallianceadventuretest/elendil.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 600
+ini/object/goodfaction/units/lastallianceadventuretest/elrond.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 49
+ini/object/goodfaction/units/lastallianceadventuretest/elrond.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 65
 ini/object/goodfaction/units/lastallianceadventuretest/eryngalenarcher.ini: Missing 'EndScript' before 'BeginScript'
+ini/object/goodfaction/units/lastallianceadventuretest/eryngalenlevy.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 1026
 ini/object/goodfaction/units/lastallianceadventuretest/feredir.ini: Cannot resolve AttackPriority 'AttackPriority_HERO'
+ini/object/goodfaction/units/lastallianceadventuretest/feredir.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 347
 ini/object/goodfaction/units/lastallianceadventuretest/gilgalad.ini: The engine only reads the first value of 'AttributeModifierFX' and ignores the rest of the line
+ini/object/goodfaction/units/lastallianceadventuretest/isildur.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 1005
+ini/object/goodfaction/units/lastallianceadventuretest/isildur.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 1708
 ini/object/goodfaction/units/lastallianceadventuretest/lindonelfarcher.ini: Missing 'EndScript' before 'BeginScript'
 ini/object/goodfaction/units/lastallianceadventuretest/lindonelfwarriorsword.ini: Cannot resolve Weapon 'InfantryCrushRevenge'
+ini/object/goodfaction/units/lastallianceadventuretest/lindonelfwarriorsword.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 30
+ini/object/goodfaction/units/lastallianceadventuretest/lindonelfwarriorsword.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 46
+ini/object/goodfaction/units/lastallianceadventuretest/lindonelfwarriorsword.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 725
+ini/object/goodfaction/units/lastallianceadventuretest/lindonelfwarriorsword.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 741
+ini/object/goodfaction/units/lastallianceadventuretest/noldornoblelord.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 31
+ini/object/goodfaction/units/lastallianceadventuretest/oropheralive.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 310
+ini/object/goodfaction/units/lastallianceadventuretest/oropheralive.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 50
+ini/object/goodfaction/units/lastallianceadventuretest/princethranduil.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 307
+ini/object/goodfaction/units/lastallianceadventuretest/princethranduil.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 55
 ini/object/goodfaction/units/lastallianceadventuretest/raven.ini: Cannot resolve FXList 'FX_GwaihirAirDeath'
 ini/object/goodfaction/units/lastallianceadventuretest/secondagespearman.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
 ini/object/goodfaction/units/lastallianceadventuretest/trebuchet.ini: Cannot resolve AttackPriority 'AttackPriority_SIEGEWEAPON'
 ini/object/goodfaction/units/men/Berethor.ini: Expected CommandButton, but 'SpecialAbilityChallengeofGondor' is SpecialPower
+ini/object/goodfaction/units/men/aragorn.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 1604
+ini/object/goodfaction/units/men/aragorn.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 909
 ini/object/goodfaction/units/men/aragornnew.ini: 'GondorAragornMP' is declared more than once, also in arnoraragorn.ini:2527
+ini/object/goodfaction/units/men/aragornnew.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 1689
+ini/object/goodfaction/units/men/beregond.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 624
 ini/object/goodfaction/units/men/beregond.ini: The engine only reads the first value of 'FastHitsResetReaction' and ignores the rest of the line
 ini/object/goodfaction/units/men/buildplotlargetrebuchet.ini: The engine only reads the first value of 'SinkRate' and ignores the rest of the line
 ini/object/goodfaction/units/men/buildplottrebuchet.ini: The engine only reads the first value of 'SinkRate' and ignores the rest of the line
+ini/object/goodfaction/units/men/elessar.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 1032
+ini/object/goodfaction/units/men/elessar.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 1765
+ini/object/goodfaction/units/men/eowyn.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 282
 ini/object/goodfaction/units/men/faramir.ini: Cannot resolve CommandButton 'FaramirAmbushAbility'
+ini/object/goodfaction/units/men/faramir.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 656
 ini/object/goodfaction/units/men/faramir.ini: The engine only reads the first value of 'FastHitsResetReaction' and ignores the rest of the line
+ini/object/goodfaction/units/men/gandalfringhero.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 668
 ini/object/goodfaction/units/men/gondorcavalrybanner.ini: Cannot resolve MappedImage 'UPGondor_Banner'
 ini/object/goodfaction/units/men/gondordolamrothfighter.ini: Cannot resolve MappedImage 'UIDolManatArms'
 ini/object/goodfaction/units/men/gondorinfantrybanner.ini: Cannot resolve MappedImage 'UPGondor_Banner'
 ini/object/goodfaction/units/men/gondorpike.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
+ini/object/goodfaction/units/men/gondorpike.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 20
 ini/object/goodfaction/units/men/gondorranger.ini: Cannot resolve MappedImage 'UPDunedainRangernew'
+ini/object/goodfaction/units/men/gondorranger.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 183
+ini/object/goodfaction/units/men/gondorranger.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 724
 ini/object/goodfaction/units/men/gondortowershieldguard.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
+ini/object/goodfaction/units/men/imrahil.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 541
+ini/object/goodfaction/units/men/kingofthedeadgreycompany.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 220
 ini/object/goodfaction/units/men/linhirspearmen.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
+ini/object/goodfaction/units/men/madrilsummon.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 655
 ini/object/goodfaction/units/men/madrilsummon.ini: The engine only reads the first value of 'FastHitsResetReaction' and ignores the rest of the line
 ini/object/goodfaction/units/men/pinnathgelinhalberdier.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
 ini/object/goodfaction/units/men/pinnathgelinhalberdier.ini: Cannot resolve MappedImage 'uipinhalb'
@@ -1272,12 +1728,24 @@ ini/object/goodfaction/units/men/pinnathgelinhalberdier.ini: Cannot resolve Mapp
 ini/object/goodfaction/units/men/porter.ini: 'MenPorterNoSelect' is declared more than once, also in porter.ini:350
 ini/object/goodfaction/units/men/porter.ini: 'MenPorterWotR' is declared more than once, also in porter.ini:355
 ini/object/goodfaction/units/men/trebuchet.ini: Cannot resolve AttackPriority 'AttackPriority_SIEGEWEAPON'
+ini/object/goodfaction/units/mirkwood/beorning.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 181
 ini/object/goodfaction/units/mirkwood/dismountedgildedguard.ini: Cannot resolve Weapon 'InfantryCrushRevenge'
+ini/object/goodfaction/units/mirkwood/feren.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 38
+ini/object/goodfaction/units/mirkwood/feren.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 68
+ini/object/goodfaction/units/mirkwood/frumgar.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 531
 ini/object/goodfaction/units/mirkwood/galion.ini: Cannot resolve SpecialPower 'SpecialAbilityMirkwoodGalionDorwinionRedLevel3'
+ini/object/goodfaction/units/mirkwood/galion.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 36
+ini/object/goodfaction/units/mirkwood/galion.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 56
 ini/object/goodfaction/units/mirkwood/greenwoodarcher.ini: Cannot resolve Weapon 'InfantryCrushRevenge'
 ini/object/goodfaction/units/mirkwood/greenwoodarcher.ini: Missing 'EndScript' before 'BeginScript'
+ini/object/goodfaction/units/mirkwood/greenwoodslayer.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 1080
+ini/object/goodfaction/units/mirkwood/greenwoodslayer.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 1096
+ini/object/goodfaction/units/mirkwood/greenwoodslayer.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 67
+ini/object/goodfaction/units/mirkwood/greenwoodslayer.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 83
 ini/object/goodfaction/units/mirkwood/greenwoodspearmen.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
+ini/object/goodfaction/units/mirkwood/kinnlaiwarrior.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 501
 ini/object/goodfaction/units/mirkwood/mirkwoodballista.ini: Cannot resolve AttackPriority 'AttackPriority_SIEGEWEAPON'
+ini/object/goodfaction/units/mirkwood/mirkwoodballista.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 51
 ini/object/goodfaction/units/mirkwood/mirkwoodbatteringram.ini: Cannot resolve AttackPriority 'AttackPriority_SIEGEWEAPON'
 ini/object/goodfaction/units/mirkwood/mirkwoodpalaceguard.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
 ini/object/goodfaction/units/mirkwood/mirkwoodrangerbanner.ini: Missing 'End' for block 'Object'
@@ -1286,13 +1754,25 @@ ini/object/goodfaction/units/mirkwood/mirkwoodrangerbanner.ini: Unknown block 'C
 ini/object/goodfaction/units/mirkwood/mirkwoodspear.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
 ini/object/goodfaction/units/mirkwood/mirkwoodspear.ini: Cannot resolve MappedImage 'UILorienWarrior'
 ini/object/goodfaction/units/mirkwood/mirkwoodwarden.ini: Cannot resolve MappedImage 'UIMirkwoodWarden'
+ini/object/goodfaction/units/mirkwood/mirkwoodwarrior.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 1003
+ini/object/goodfaction/units/mirkwood/mirkwoodwarrior.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 1033
+ini/object/goodfaction/units/mirkwood/mirkwoodwarrior.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 37
+ini/object/goodfaction/units/mirkwood/mirkwoodwarrior.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 67
 ini/object/goodfaction/units/mirkwood/prisonguard.ini: Cannot resolve MappedImage 'UILothlorienInnWarriors'
 ini/object/goodfaction/units/mirkwood/prisonguard.ini: Cannot resolve Weapon 'InfantryCrushRevenge'
+ini/object/goodfaction/units/mirkwood/prisonguard.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 1054
+ini/object/goodfaction/units/mirkwood/prisonguardsword.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 37
+ini/object/goodfaction/units/mirkwood/prisonguardsword.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 67
 ini/object/goodfaction/units/mirkwood/silvanhunter.ini: Cannot resolve AttackPriority 'AttackPriority_HERO'
+ini/object/goodfaction/units/mirkwood/silvanhunter.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 347
+ini/object/goodfaction/units/mirkwood/thranduil.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 1000
+ini/object/goodfaction/units/mirkwood/woodmenmarksmen.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 1281
 ini/object/goodfaction/units/mirkwood/woodmenmarksmen.ini: Unknown property 'VoiceAttackAir' in 'SoundState'
 ini/object/goodfaction/units/rivendell/arnoraragorn.ini: 'GondorAragornMP' is declared more than once, also in aragornnew.ini:2150
+ini/object/goodfaction/units/rivendell/arnoraragorn.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 1818
 ini/object/goodfaction/units/rivendell/arnorbreelandfarmer.ini: 'End' without an open block
 ini/object/goodfaction/units/rivendell/arnorbreelandfarmer.ini: Cannot resolve MappedImage 'UPRohan_Peasant'
+ini/object/goodfaction/units/rivendell/arnorbreelandfarmer.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 788
 ini/object/goodfaction/units/rivendell/arnorbreelandfarmer.ini: Unknown block 'Behavior'
 ini/object/goodfaction/units/rivendell/arnorbreelandfarmer.ini: Unknown block 'ClientBehavior'
 ini/object/goodfaction/units/rivendell/arnorbreelandfarmer.ini: Unknown block 'TransitionState' in 'Object'
@@ -1305,6 +1785,7 @@ ini/object/goodfaction/units/rivendell/arnorbreelandguard.ini: 'ArnorTowerShield
 ini/object/goodfaction/units/rivendell/arnorbreelandguard.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
 ini/object/goodfaction/units/rivendell/arnorbreelandram.ini: Cannot resolve AttackPriority 'AttackPriority_SIEGEWEAPON'
 ini/object/goodfaction/units/rivendell/arnordunedain.ini: Missing 'End' for block 'Object'
+ini/object/goodfaction/units/rivendell/arnordunedain.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 80
 ini/object/goodfaction/units/rivendell/arnordunedain.ini: Unknown block 'ArmorSet' in 'W3DHordeModelDraw'
 ini/object/goodfaction/units/rivendell/arnordunedain.ini: Unknown block 'Behavior' in 'W3DHordeModelDraw'
 ini/object/goodfaction/units/rivendell/arnordunedain.ini: Unknown block 'Body' in 'W3DHordeModelDraw'
@@ -1371,37 +1852,100 @@ ini/object/goodfaction/units/rivendell/arnordunedain.ini: Unknown property 'Voic
 ini/object/goodfaction/units/rivendell/arnordunedain.ini: Unknown property 'VoiceRetreatToCastle' in 'W3DHordeModelDraw'
 ini/object/goodfaction/units/rivendell/arnordunedain.ini: Unknown property 'VoiceSelect' in 'W3DHordeModelDraw'
 ini/object/goodfaction/units/rivendell/arnordunedain.ini: Unknown property 'VoiceSelectBattle' in 'W3DHordeModelDraw'
+ini/object/goodfaction/units/rivendell/arnorgreycompany.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 777
 ini/object/goodfaction/units/rivendell/arnorhalbarad.ini: Cannot resolve MappedImage 'BPGCamp_Plot'
+ini/object/goodfaction/units/rivendell/arnorhalbarad.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 231
+ini/object/goodfaction/units/rivendell/arnorhalbarad.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 793
 ini/object/goodfaction/units/rivendell/arnorhalbarad.ini: The engine only reads the first value of 'FastHitsResetReaction' and ignores the rest of the line
 ini/object/goodfaction/units/rivendell/arnorhalbaradsummon.ini: The engine only reads the first value of 'FastHitsResetReaction' and ignores the rest of the line
+ini/object/goodfaction/units/rivendell/bolger.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 283
+ini/object/goodfaction/units/rivendell/cirdan.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 406
+ini/object/goodfaction/units/rivendell/cirdan.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 47
+ini/object/goodfaction/units/rivendell/cirdan.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 63
 ini/object/goodfaction/units/rivendell/dunedainanims.inc: 'End' without an open block
+ini/object/goodfaction/units/rivendell/elladan.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 28
+ini/object/goodfaction/units/rivendell/elladan.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 314
+ini/object/goodfaction/units/rivendell/elladan.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 45
 ini/object/goodfaction/units/rivendell/elladan.ini: The engine only reads the first value of 'FastHitsResetReaction' and ignores the rest of the line
+ini/object/goodfaction/units/rivendell/elrohir.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 28
+ini/object/goodfaction/units/rivendell/elrohir.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 319
 ini/object/goodfaction/units/rivendell/elrohir.ini: The engine only reads the first value of 'FastHitsResetReaction' and ignores the rest of the line
+ini/object/goodfaction/units/rivendell/elrond.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 302
+ini/object/goodfaction/units/rivendell/elrond.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 318
+ini/object/goodfaction/units/rivendell/elrond.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 665
 ini/object/goodfaction/units/rivendell/elvenrivendellarcher.ini: Missing 'EndScript' before 'BeginScript'
 ini/object/goodfaction/units/rivendell/elvenrivendellglaivemen.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
+ini/object/goodfaction/units/rivendell/elvenrivendellswordsmen.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 38
+ini/object/goodfaction/units/rivendell/elvenrivendellswordsmen.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 54
 ini/object/goodfaction/units/rivendell/gandalfthegrey.ini: 'RivendellGandalfTheGrey_Summoned' is declared more than once, also in gandalfthegrey.ini:1317
+ini/object/goodfaction/units/rivendell/gildor.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 499
+ini/object/goodfaction/units/rivendell/glorfindel.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 539
+ini/object/goodfaction/units/rivendell/maggot.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 1146
+ini/object/goodfaction/units/rivendell/maggot.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 1641
 ini/object/goodfaction/units/rivendell/noldorexile.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
 ini/object/goodfaction/units/rivendell/rivendellporter.ini: 'ArnorPorterNoSelect' is declared more than once, also in arnorporter.ini:294
+ini/object/goodfaction/units/rivendell/summonedelendil.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 964
+ini/object/goodfaction/units/rivendell/summonedfingolfin.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 41
+ini/object/goodfaction/units/rivendell/summonedfingolfin.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 61
+ini/object/goodfaction/units/rivendell/summonedfingolfin.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 80
 ini/object/goodfaction/units/rohan/elfhelm.ini: Expected CommandButton, but 'SpecialAbilityElfhelmPromotion' is SpecialPower
+ini/object/goodfaction/units/rohan/elfhelm.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 1248
 ini/object/goodfaction/units/rohan/elfhelm.ini: The engine only reads the first value of 'FastHitsResetReaction' and ignores the rest of the line
+ini/object/goodfaction/units/rohan/eomer.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 473
+ini/object/goodfaction/units/rohan/eowyn.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 164
+ini/object/goodfaction/units/rohan/eowyn.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 852
 ini/object/goodfaction/units/rohan/firienholtwardens.ini: Cannot resolve Weapon 'Halifirien'
+ini/object/goodfaction/units/rohan/firienholtwardens.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 323
+ini/object/goodfaction/units/rohan/gamling.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 534
+ini/object/goodfaction/units/rohan/hama.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 529
+ini/object/goodfaction/units/rohan/hirgon.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 341
+ini/object/goodfaction/units/rohan/peasant.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 725
 ini/object/goodfaction/units/rohan/rohanbatteringram.ini: Cannot resolve AttackPriority 'AttackPriority_SIEGEWEAPON'
 ini/object/goodfaction/units/rohan/rohanmangonel.ini: Cannot resolve AttackPriority 'AttackPriority_SIEGEWEAPON'
+ini/object/goodfaction/units/rohan/summonedaragorn.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 1844
+ini/object/goodfaction/units/rohan/summonedlegolas.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 714
 ini/object/goodfaction/units/rohan/theoden.ini: Cannot resolve MappedImage 'UPGondorTheoden'
+ini/object/goodfaction/units/rohan/theoden.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 1656
+ini/object/goodfaction/units/rohan/theoden.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 548
+ini/object/goodfaction/units/rohan/theodred.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 420
 ini/object/goodfaction/units/rohan/westfolders.ini: Cannot resolve ChildObject or Object or ObjectReskin 'RohanWestolder'
 ini/object/goodfaction/units/rohan/westfolders.ini: Cannot resolve MappedImage 'UIWestolder'
 ini/object/goodfaction/units/rohan/westfolders.ini: Cannot resolve MappedImage 'UPWestolder'
 ini/object/goodfaction/units/rohan/yeomenspearmen.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
 ini/object/goodfaction/units/shire/bucklandbraves.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
+ini/object/goodfaction/units/shire/fattybolger.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 283
+ini/object/goodfaction/units/shire/gildor.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 506
+ini/object/goodfaction/units/shire/huntersofchetwood.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 349
+ini/object/goodfaction/units/shire/marishhound.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 73
+ini/object/goodfaction/units/shire/meriadoc.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 925
 ini/object/goodfaction/units/shire/meriadoc.ini: The engine only reads the first value of 'FastHitsResetReaction' and ignores the rest of the line
 ini/object/goodfaction/units/shire/noldorexile.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
+ini/object/goodfaction/units/shire/peregrin.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 843
 ini/object/goodfaction/units/shire/peregrin.ini: The engine only reads the first value of 'FastHitsResetReaction' and ignores the rest of the line
+ini/object/goodfaction/units/shire/rangerbow.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 273
+ini/object/goodfaction/units/shire/rangerbow.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 491
+ini/object/goodfaction/units/shire/sentinelsofthewoodyend.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 36
+ini/object/goodfaction/units/shire/sentinelsofthewoodyend.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 52
 ini/object/goodfaction/units/shire/sentinelsofthewoodyend.ini: The engine only reads the first value of 'CommandSet' and ignores the rest of the line
 ini/object/goodfaction/units/towerdefense/tdlorienarcher.ini: Cannot resolve MappedImage 'UILorienArchers'
 ini/object/modcinematic/cinematicobjects.ini: 'CineClouds_2' is declared more than once, also in fxparticlesystem.ini:20784
 ini/object/modcinematic/cinematicobjects.ini: Cannot resolve CommandSet 'BatteringRamCommandSet'
 ini/object/modcinematic/cinematicobjects.ini: Cannot resolve CommandSet 'PorterCommandSet'
 ini/object/modcinematic/cinematicobjects.ini: Cannot resolve MappedImage 'UPMordor_Porter'
+ini/object/modcinematic/cinematicobjects.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 14126
+ini/object/modcinematic/cinematicobjects.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 14666
+ini/object/modcinematic/cinematicobjects.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 16004
+ini/object/modcinematic/cinematicobjects.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 17948
+ini/object/modcinematic/cinematicobjects.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 23457
+ini/object/modcinematic/cinematicobjects.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 23546
+ini/object/modcinematic/cinematicobjects.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 23637
+ini/object/modcinematic/cinematicobjects.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 23763
+ini/object/modcinematic/cinematicobjects.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 24171
+ini/object/modcinematic/cinematicobjects.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 24260
+ini/object/modcinematic/cinematicobjects.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 24365
+ini/object/modcinematic/cinematicobjects.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 24496
+ini/object/modcinematic/cinematicobjects.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 32638
+ini/object/modcinematic/cinematicobjects.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 32745
 ini/object/modcinematic/lastallianceunits.ini: Cannot resolve ChildObject or Object or ObjectReskin 'LAElvenWarriorLineFormation'
 ini/object/modcinematic/lastallianceunits.ini: Cannot resolve CommandSet 'RohanElvenWarriorDoubleHordeCommandSet'
 ini/object/modcinematic/lastallianceunits.ini: Cannot resolve MappedImage 'HPNumenorean'
@@ -1413,21 +1957,35 @@ ini/object/nature/aotrrocks.ini: 'AotRDolGuldurCliffb01a' is declared more than 
 ini/object/nature/aotrrocks.ini: 'AotRDolGuldurCliffb02' is declared more than once, also in AotRDolGuldur.ini:1347
 ini/object/nature/aotrrocks.ini: 'AotRDolGuldurCliffb03' is declared more than once, also in AotRDolGuldur.ini:1367
 ini/object/nature/naturetrees.ini: 'ElvenWoodTreeOpt' is declared more than once, also in TREE.ini:441
+ini/object/neutral/aotrhilltroll.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 257
+ini/object/neutral/aotrhilltroll.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 978
+ini/object/neutral/aotrjungletroll.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 254
+ini/object/neutral/aotrjungletroll.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 975
 ini/object/neutral/aotrlossoth.ini: Cannot resolve ChildObject or Object or ObjectReskin 'LossothCaptain'
 ini/object/neutral/aotrmammoth.ini: Cannot resolve MappedImage 'UIMordorMumakil'
+ini/object/neutral/aotrsnowtroll.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 266
+ini/object/neutral/aotrsnowtroll.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 987
+ini/object/neutral/aotrstonetroll.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 255
+ini/object/neutral/aotrstonetroll.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 976
 ini/object/neutral/captureflag.ini: Cannot resolve MappedImage 'BPGCamp_Plot'
 ini/object/neutral/customstuff.ini: Cannot resolve Weapon 'CustomDwarfDefender'
+ini/object/neutral/customstuff.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 4483
 ini/object/neutral/customstuff.ini: The engine only reads the first value of 'FastHitsResetReaction' and ignores the rest of the line
 ini/object/neutral/everholtboar.ini: Cannot resolve AttackPriority 'AttackPriority_SIEGEWEAPON'
+ini/object/neutral/everholtboar.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 58
 ini/object/neutral/firedrakelair.ini: Expected Armor, but 'FireDrakeLair' is Object
 ini/object/neutral/holes.ini: 'UAFireDrakeLairHole' is declared more than once, also in line 247
 ini/object/neutral/holes.ini: 'UAFireDrakeLairHole' is declared more than once, also in line 251
 ini/object/neutral/neutralkaradd.ini: Cannot resolve AttackPriority 'AttackPriority_SIEGEWEAPON'
+ini/object/neutral/neutralkaradd.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 397
+ini/object/neutral/neutralkaradd.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 40
+ini/object/neutral/neutralscorpion.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 339
 ini/object/neutral/neutralunits.ini: Cannot resolve AttackPriority 'AttackPriority_SIEGEWEAPON'
 ini/object/neutral/neutralunits.ini: Cannot resolve FXParticleSystem or ParticleSystem 'BalrogSword'
 ini/object/neutral/neutralunits.ini: Cannot resolve MappedImage 'HICaveBats'
 ini/object/neutral/neutralunits.ini: Cannot resolve MappedImage 'HICrebainnew'
 ini/object/neutral/neutralunits.ini: Cannot resolve MappedImage 'HPShelobNew'
+ini/object/neutral/neutralunits.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 3661
 ini/object/neutral/playerfortress.ini: Cannot resolve CommandSet 'PlayerFortressCommandSet'
 ini/object/neutral/restoreman.ini: Cannot resolve AttackPriority 'AttackPriority_SIEGEWEAPON'
 ini/object/neutral/rowdytubdwarflair.ini: Cannot resolve Armor 'DwarfStructureArmor'
@@ -1437,9 +1995,13 @@ ini/object/obsolete/dwarvenmagicdoor.ini: Cannot resolve Weapon 'GoodStructureBo
 ini/object/obsolete/evilmenharadrim.ini: Cannot resolve MappedImage 'UIMordorHaradrimArchers'
 ini/object/obsolete/kingpalace.ini: Cannot resolve CommandSet 'MordorHaradrimPalaceCommandSet'
 ini/object/obsolete/kingpalace.ini: Cannot resolve macro 'MORDOR_HARADRIMPALACE_HEALTH'
+ini/object/obsolete/mordorcavetroll.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 227
+ini/object/obsolete/mordorcavetroll.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 230
 ini/object/obsolete/obsolete.ini: Cannot resolve MappedImage 'HPDamrod'
 ini/object/obsolete/obsolete.ini: Cannot resolve MappedImage 'UPMordor_Banner'
 ini/object/obsolete/obsolete.ini: Cannot resolve ModifierList 'DamrodPassiveLeadership'
+ini/object/obsolete/obsolete.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 11989
+ini/object/obsolete/obsolete.ini: The conditions of this AnimationState are the same as those of the AnimationState in line 13137
 ini/object/obsolete/obsolete.ini: The engine only reads the first value of 'FastHitsResetReaction' and ignores the rest of the line
 ini/object/obsolete/rohan/battletower.ini: Cannot resolve CommandSet 'BattleTowerCommandSet'
 ini/object/system/eggs.ini: Cannot resolve ObjectCreationList 'OCL_MonolithSleeplessDead'

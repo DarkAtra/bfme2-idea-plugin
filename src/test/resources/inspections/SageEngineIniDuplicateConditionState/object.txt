@@ -1,0 +1,2 @@
+object.ini:11:26: WARNING 'ACCELERATE MOVING' The conditions of this AnimationState are the same as those of the AnimationState in line 8
+object.ini:24:26: WARNING 'damaged' The conditions of this ConditionState are the same as those of the ConditionState in line 21
