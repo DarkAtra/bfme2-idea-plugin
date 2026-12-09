@@ -3,6 +3,8 @@ package de.darkatra.bfme2.ini.validation
 import com.intellij.openapi.util.TextRange
 import com.intellij.psi.PsiWhiteSpace
 import com.intellij.psi.util.elementType
+import com.intellij.psi.PsiElement
+import de.darkatra.bfme2.ini.psi.SageEngineIniBlock
 import de.darkatra.bfme2.ini.psi.SageEngineIniMacroStatement
 import de.darkatra.bfme2.ini.psi.SageEngineIniPropertyAssignment
 import de.darkatra.bfme2.ini.psi.SageEngineIniTokenTypes
@@ -56,4 +58,14 @@ fun SageEngineIniPropertyAssignment.hasExpressionValue(): Boolean {
         sibling = sibling.nextSibling
     }
     return sibling is SageEngineIniMacroStatement
+}
+
+/**
+ * The words of a block header after its keyword, e.g. `MOVING ACCELERATE` of `AnimationState = MOVING ACCELERATE`.
+ */
+fun SageEngineIniBlock.headerWords(): List<PsiElement> {
+    return generateSequence(firstChild?.nextSibling) { it.nextSibling }
+        .takeWhile { !(it is PsiWhiteSpace && it.textContains('\n')) && it.elementType != SageEngineIniTokenTypes.COMMENT_START }
+        .filter { it.elementType == SageEngineIniTokenTypes.VALUE || it.elementType == SageEngineIniTokenTypes.NUMBER }
+        .toList()
 }

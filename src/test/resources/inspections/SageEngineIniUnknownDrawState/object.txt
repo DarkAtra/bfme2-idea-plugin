@@ -1,0 +1,3 @@
+object.ini:7:29: WEAK WARNING 'STATE_Selected' No state with StateName 'STATE_Selected' and no TransitionState 'STATE_Selected' in this Draw
+object.ini:7:85: WEAK WARNING 'TRANS_SelectedToIdle' No TransitionState 'TRANS_SelectedToIdle' in this Draw
+object.ini:9:56: WEAK WARNING 'STATE_Moving' No state with StateName 'STATE_Moving' and no TransitionState 'STATE_Moving' in this Draw

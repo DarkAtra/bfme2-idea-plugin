@@ -106,6 +106,15 @@
         />
         <localInspection
             language="SageEngineIni"
+            shortName="SageEngineIniUnknownDrawState"
+            displayName="Unknown state in draw script"
+            groupName="Sage Engine INI"
+            enabledByDefault="true"
+            level="WEAK WARNING"
+            implementationClass="de.darkatra.bfme2.ini.validation.SageEngineIniUnknownDrawStateInspection"
+        />
+        <localInspection
+            language="SageEngineIni"
             shortName="SageEngineIniSpuriousBlockLabel"
             displayName="Ignored &apos;=&apos; in block header"
             groupName="Sage Engine INI"

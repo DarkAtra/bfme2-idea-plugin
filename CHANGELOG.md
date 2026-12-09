@@ -10,6 +10,7 @@
 - Ranges whose low value is greater than their high value are reported, e.g. `BurstDelay = 20 15`
 - Quick fixes that turn ignored values into a comment and swap the values of inverted ranges
 - Condition and animation states of a draw module with the same conditions as an earlier state are reported
+- Draw scripts that start a transition or compare the previous state with a name that the draw module doesn't declare are reported
 
 ### Fixed
 

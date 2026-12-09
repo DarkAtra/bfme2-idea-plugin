@@ -1,0 +1,12 @@
+<html>
+<body>
+Reports names in the scripts of a draw module that none of its states declare, e.g. a script copied from another unit:
+<ul>
+    <li>transitions started with <code>CurDrawableSetTransitionAnimState("TRANS_SelectedToIdle")</code> without a
+        <code>TransitionState = TRANS_SelectedToIdle</code></li>
+    <li>state names compared with the result of <code>CurDrawablePrevAnimationState()</code>, e.g. <code>Prev == "STATE_Selected"</code>,
+        without a state that has <code>StateName = STATE_Selected</code> or a <code>TransitionState = STATE_Selected</code></li>
+</ul>
+Draws that include parts of themselves with <code>#include</code> are not checked, because the names can be declared in the included file.
+</body>
+</html>

@@ -6,10 +6,7 @@ import com.intellij.openapi.util.TextRange
 import com.intellij.psi.PsiDocumentManager
 import com.intellij.psi.PsiElement
 import com.intellij.psi.PsiElementVisitor
-import com.intellij.psi.PsiWhiteSpace
-import com.intellij.psi.util.elementType
 import de.darkatra.bfme2.ini.psi.SageEngineIniBlock
-import de.darkatra.bfme2.ini.psi.SageEngineIniTokenTypes
 
 /**
  * Reports condition and animation states of a draw module whose conditions equal those of an earlier state of the same kind, e.g. two
@@ -47,12 +44,5 @@ class SageEngineIniDuplicateConditionStateInspection : LocalInspectionTool() {
                 }
             }
         }
-    }
-
-    private fun SageEngineIniBlock.headerWords(): List<PsiElement> {
-        return generateSequence(firstChild?.nextSibling) { it.nextSibling }
-            .takeWhile { !(it is PsiWhiteSpace && it.textContains('\n')) && it.elementType != SageEngineIniTokenTypes.COMMENT_START }
-            .filter { it.elementType == SageEngineIniTokenTypes.VALUE || it.elementType == SageEngineIniTokenTypes.NUMBER }
-            .toList()
     }
 }
