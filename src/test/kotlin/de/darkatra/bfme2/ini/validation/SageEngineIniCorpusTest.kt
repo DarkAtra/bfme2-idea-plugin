@@ -38,6 +38,7 @@ class SageEngineIniCorpusTest : LightPlatformCodeInsightFixture4TestCase() {
             SageEngineIniUnknownDrawStateInspection(),
             SageEngineIniUnresolvedStringLabelInspection(),
             SageEngineIniRepeatedFlagInspection(),
+            SageEngineIniIncompleteCommandButtonInspection(),
         )
 
         // files like the voice.ini of mods are larger than the IDE's default limit, above which they aren't parsed

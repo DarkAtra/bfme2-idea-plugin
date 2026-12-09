@@ -1,0 +1,2 @@
+commandbutton.ini:11:15: WARNING 'SPECIAL_POWER' 'SPECIAL_POWER' needs the property 'SpecialPower'
+commandbutton.ini:14:15: WARNING 'UNIT_BUILD' 'UNIT_BUILD' needs the property 'Object'
