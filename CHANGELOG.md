@@ -13,6 +13,8 @@
 - Condition and animation states of a draw module with the same conditions as an earlier state are reported, as are weapon and armor
   sets of an object with the same `Conditions` as an earlier set
 - Damage types of an `Armor` that a later line overrides are reported, with a quick fix that removes them
+- Weapons, armors, FX lists, object creation lists, locomotors, command buttons, command sets and modifier lists that nothing references are
+  reported as unused
 - Draw scripts that start a transition or compare the previous state with a name that the draw module doesn't declare are reported
 - String labels, e.g. `DisplayName = OBJECT:ElvenMallornTree`, that none of the `.str` and `.csf` string tables of the project and the
   additional directories contain are reported

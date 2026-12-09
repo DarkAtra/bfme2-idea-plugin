@@ -115,6 +115,24 @@ object SageEngineIniDeclarationLookup {
         return file.findDeclarationBlocks(kind, name)
     }
 
+    /**
+     * Whether any file of the project or the additional directories uses [name] as a [kind]. Only the index is read.
+     */
+    fun hasUseSites(project: Project, kind: String, name: String): Boolean {
+        var found = false
+        FileBasedIndex.getInstance().processValues(
+            SAGE_ENGINE_INI_DECLARATION_INDEX_ID,
+            SageEngineIniDeclarationIndexKey.create(kind, name),
+            null,
+            { _, value ->
+                found = value.mask and SageEngineIniDeclarationIndexKey.USE_SITE != 0
+                !found
+            },
+            SageEngineIniSources.scope(project)
+        )
+        return found
+    }
+
     fun findUseSites(project: Project, kind: String, name: String): List<PsiElement> {
         return withIndexedFiles(project, kind, name, SageEngineIniDeclarationIndexKey.USE_SITE) { file ->
             file.findDeclarationUseSites(kind, name)
