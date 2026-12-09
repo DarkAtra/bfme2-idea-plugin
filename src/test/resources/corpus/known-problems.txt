@@ -415,6 +415,16 @@ ini/fxparticlesystem.ini: Cannot resolve FXList 'FX_DragonStrikeGroundDro'
 ini/fxparticlesystem.ini: Cannot resolve FXParticleSystem or ParticleSystem 'AbhorredDeadSummonSmoke'
 ini/fxparticlesystem.ini: Expected a number but found '-.2.5'
 ini/fxparticlesystem.ini: The engine only reads the first value of 'SystemLifetime' and ignores the rest of the line
+ini/fxparticlesystem.ini: The low value 0 is greater than the high value -0.16
+ini/fxparticlesystem.ini: The low value 0 is greater than the high value -0.64
+ini/fxparticlesystem.ini: The low value 1 is greater than the high value 0
+ini/fxparticlesystem.ini: The low value 2 is greater than the high value 0
+ini/fxparticlesystem.ini: The low value 20 is greater than the high value 15
+ini/fxparticlesystem.ini: The low value 30 is greater than the high value 20
+ini/fxparticlesystem.ini: The low value 396 is greater than the high value 395
+ini/fxparticlesystem.ini: The low value 40 is greater than the high value 30
+ini/fxparticlesystem.ini: The low value 6 is greater than the high value 3
+ini/fxparticlesystem.ini: The low value 90 is greater than the high value 60
 ini/fxparticlesystemcustom.ini: 'FXSplash02' is declared more than once, also in fxparticlesystem.ini:33091
 ini/fxparticlesystemcustom.ini: 'FXSplash02' is declared more than once, also in fxparticlesystem.ini:38427
 ini/fxparticlesystemcustom.ini: 'LevelUpSparks' is declared more than once, also in fxparticlesystem.ini:44132

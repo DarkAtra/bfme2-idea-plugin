@@ -1,2 +1,4 @@
 fxparticlesystem.ini:2:20: WARNING '396 395' The low value 396 is greater than the high value 395
 fxparticlesystem.ini:4:18: WARNING '20% 15%' The low value 20% is greater than the high value 15%
+fxparticlesystem.ini:10:24: WARNING '396 395' The low value 396 is greater than the high value 395
+fxparticlesystem.ini:11:22: WARNING '1 0' The low value 1 is greater than the high value 0

@@ -8,10 +8,13 @@
 
 - Values the engine ignores are reported, e.g. `IsGrantable = Yes SCIENCE_EyeofSauron` or a comment without `;` after a single value
 - Ranges whose low value is greater than their high value are reported, e.g. `BurstDelay = 20 15`
+- Quick fixes that turn ignored values into a comment and swap the values of inverted ranges
 
 ### Fixed
 
 - `PlayerPositions` of an `AIBase` and `ModelCondition` of a `ModifierList` accept several values, like the engine
+- The delays, counts, lifetimes and sizes of the `System` in an `FXParticleSystem` are read as ranges, and the `Size` substitutions of a
+  `FontSubstitution` are accepted
 
 ## `1.0.4`
 
