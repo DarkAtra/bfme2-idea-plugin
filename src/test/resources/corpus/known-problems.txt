@@ -172,6 +172,8 @@ ini/commandbutton.ini: Expected RadiusCursorTemplate, but 'HSSarumanThunderbolt'
 ini/commandbutton.ini: Expected RadiusCursorTemplate, but 'SBOrcHorn' is MappedImage
 ini/commandbutton.ini: Expected Upgrade, but 'Command_PurchaseUpgradeElvenBasicTrainingForElvesLAAdventure' is CommandButton
 ini/commandbutton.ini: Expected Upgrade, but 'SCIENCE_FreezingRain' is Science
+ini/commandbutton.ini: The engine only reads the first value of 'CommandTrigger' and ignores the rest of the line
+ini/commandbutton.ini: The engine only reads the first value of 'Upgrade' and ignores the rest of the line
 ini/commandmapdebug.ini: 'DEBUG_LOSE' is declared more than once, also in line 18
 ini/commandmapdebug.ini: 'DEBUG_LOSE' is declared more than once, also in line 19
 ini/commandmapdebug.ini: 'DEBUG_LOSE' is declared more than once, also in line 32
@@ -180,6 +182,7 @@ ini/commandmapdebug.ini: 'DEBUG_WIN' is declared more than once, also in line 1
 ini/commandmapdebug.ini: 'DEBUG_WIN' is declared more than once, also in line 11
 ini/commandmapdebug.ini: 'DEBUG_WIN' is declared more than once, also in line 13
 ini/commandmapdebug.ini: 'DEBUG_WIN' is declared more than once, also in line 25
+ini/commandset.ini: The engine only reads the first value of '2' and ignores the rest of the line
 ini/createaherosystemarcher.inc: Cannot resolve Upgrade '@Upgrade_CHB08'
 ini/createaherosystemarcher.inc: Cannot resolve Upgrade '@Upgrade_CHBOD01'
 ini/createaherosystemarcher.inc: Cannot resolve Upgrade '@Upgrade_CHBOD02'
@@ -311,6 +314,8 @@ ini/experiencelevels.ini: Cannot resolve Upgrade 'Upgrade_MiniHordeLvl8'
 ini/experiencelevels.ini: Cannot resolve Upgrade 'Upgrade_MiniHordeLvl9'
 ini/experiencelevels.ini: Cannot resolve Upgrade 'Upgrade_RingWraithSpeechCraft'
 ini/experiencelevels_createahero.inc: Cannot resolve Upgrade 'Upgrade_CreateAHeroGloriousCharge'
+ini/fire.ini: The engine only reads the first value of 'ScorchSize' and ignores the rest of the line
+ini/fontsubstitution.ini: The engine only reads the first value of 'Size' and ignores the rest of the line
 ini/fxlist.ini: 'FX_ArwenFlood' is declared more than once, also in line 14299
 ini/fxlist.ini: 'FX_ArwenFlood' is declared more than once, also in line 28536
 ini/fxlist.ini: 'FX_ArwenInitialSpawn' is declared more than once, also in line 10366
@@ -364,6 +369,7 @@ ini/fxlist.ini: Cannot resolve FXParticleSystem or ParticleSystem 'WKLightningSt
 ini/fxlist.ini: Cannot resolve FXParticleSystem or ParticleSystem 'WitchKingOpenMordorFinalLight'
 ini/fxlist.ini: Cannot resolve FXParticleSystem or ParticleSystem 'WitheringWinterShafts'
 ini/fxlist.ini: Expected FXParticleSystem or ParticleSystem, but 'AngborHorn' is AudioEvent
+ini/fxlist.ini: The engine only reads the first value of 'Name' and ignores the rest of the line
 ini/fxparticlesystem.ini: 'CineClouds_2' is declared more than once, also in cinematicobjects.ini:1683
 ini/fxparticlesystem.ini: 'CineClouds_2' is declared more than once, also in cinematicobjects.ini:1686
 ini/fxparticlesystem.ini: 'ElegostKingsfoilFX03' is declared more than once, also in line 119375
@@ -408,6 +414,7 @@ ini/fxparticlesystem.ini: 'fireworkCloud' is declared more than once, also in li
 ini/fxparticlesystem.ini: Cannot resolve FXList 'FX_DragonStrikeGroundDro'
 ini/fxparticlesystem.ini: Cannot resolve FXParticleSystem or ParticleSystem 'AbhorredDeadSummonSmoke'
 ini/fxparticlesystem.ini: Expected a number but found '-.2.5'
+ini/fxparticlesystem.ini: The engine only reads the first value of 'SystemLifetime' and ignores the rest of the line
 ini/fxparticlesystemcustom.ini: 'FXSplash02' is declared more than once, also in fxparticlesystem.ini:33091
 ini/fxparticlesystemcustom.ini: 'FXSplash02' is declared more than once, also in fxparticlesystem.ini:38427
 ini/fxparticlesystemcustom.ini: 'LevelUpSparks' is declared more than once, also in fxparticlesystem.ini:44132
@@ -456,6 +463,7 @@ ini/livingworldicons/mowicons.ini: 'HeroTheodenIcon' is declared more than once,
 ini/livingworldicons/mowicons.ini: 'MoWArmyIcon' is declared more than once, also in arnoricons.ini:4
 ini/livingworldregioneffects.ini: Unknown block 'MouseoutEffectFlareup' in 'LivingWorldRegionEffects'
 ini/locomotor.ini: Expected Yes or No but found '1'
+ini/locomotor.ini: The engine only reads the first value of 'FastTurnRadius' and ignores the rest of the line
 ini/mappedimages/aptimages/aptimages.ini: 'UCFormation_Line' is declared more than once, also in unitcommands.ini:335
 ini/mappedimages/aptimages/buildingradialbuttons.ini: 'BPCastleWall' is declared more than once, also in line 1243
 ini/mappedimages/aptimages/buildingradialbuttons.ini: 'BPCastleWall' is declared more than once, also in line 3611
@@ -527,11 +535,13 @@ ini/music.ini: 'aotr_gondorbattle1' is declared more than once, also in line 135
 ini/music.ini: 'aotr_gondorbattle1' is declared more than once, also in line 1475
 ini/music.ini: 'aotr_haldirjoins' is declared more than once, also in line 524
 ini/music.ini: 'aotr_haldirjoins' is declared more than once, also in line 528
+ini/music.ini: The engine only reads the first value of 'Volume' and ignores the rest of the line
 ini/object/cinematic/cinematicobjects.ini: 'CineClouds_2' is declared more than once, also in fxparticlesystem.ini:16248
 ini/object/cinematic/cinematicobjects.ini: Cannot resolve MappedImage 'UPMordor_Porter'
 ini/object/cinematic/lastallianceunits.ini: Cannot resolve MappedImage 'HPNumenorean'
 ini/object/cinematic/lastallianceunits.ini: Cannot resolve MappedImage 'UPGondor_Banner'
 ini/object/cinematic/lastallianceunits.ini: Cannot resolve MappedImage 'UPNumenorean_Archer'
+ini/object/cinematic/lastallianceunits.ini: The engine only reads the first value of 'FastHitsResetReaction' and ignores the rest of the line
 ini/object/civilian/AOTRCampaignProps.ini: Cannot resolve MappedImage 'BPGCamp_Plot'
 ini/object/civilian/AOTRMinasTirithStructures.ini: Cannot resolve ModifierList 'DefaultWallArmorBonus'
 ini/object/civilian/AotRDolGuldur.ini: 'AotRDolGuldurCliffB01' is declared more than once, also in aotrrocks.ini:2007
@@ -622,6 +632,7 @@ ini/object/evilfaction/hordes/harad/nafaratimaraudershorde.ini: Cannot resolve C
 ini/object/evilfaction/hordes/harad/nomadslavehorde.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
 ini/object/evilfaction/hordes/harad/risencarrionhorde.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
 ini/object/evilfaction/hordes/harad/watchersofkarnahorde.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
+ini/object/evilfaction/hordes/harad/watchersofkarnahorde.ini: The engine only reads the first value of 'RemoveUpgrade' and ignores the rest of the line
 ini/object/evilfaction/hordes/inn/dunlandspearmen.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
 ini/object/evilfaction/hordes/inn/mahudspears.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
 ini/object/evilfaction/hordes/inn/moriaspearmen.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
@@ -644,6 +655,7 @@ ini/object/evilfaction/hordes/rhun/balchothwarriorshorde.ini: Cannot resolve Map
 ini/object/evilfaction/hordes/rhun/dragonknighthorde.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
 ini/object/evilfaction/hordes/rhun/dragonknighthorde.ini: Cannot resolve CommandButton 'Command_SpecialAbilityFlamesofAncalagon'
 ini/object/evilfaction/hordes/wild/hobgoblinplunderers.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
+ini/object/evilfaction/hordes/wild/hobgoblinplunderers.ini: The engine only reads the first value of 'RemoveUpgrade' and ignores the rest of the line
 ini/object/evilfaction/hordes/wild/mountainorcbrutehordes.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
 ini/object/evilfaction/hordes/wild/mountainorcbrutehordes.ini: Cannot resolve ChildObject or Object or ObjectReskin 'WildMarauderSword'
 ini/object/evilfaction/hordes/wild/wildmarauderhorde.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
@@ -657,11 +669,13 @@ ini/object/evilfaction/structures/dolguldur/sharedtaint.ini: Cannot resolve FXPa
 ini/object/evilfaction/structures/dolguldur/sharedtaint.ini: Cannot resolve MappedImage 'BPGCamp_Plot'
 ini/object/evilfaction/structures/dolguldur/twistedtree.ini: Cannot resolve Armor 'UnitProductionStructureArmor'
 ini/object/evilfaction/structures/evilmen/campsandcastles.ini: Cannot resolve MappedImage 'BPMCamp_Plot'
+ini/object/evilfaction/structures/evilmen/tents.ini: The engine only reads the first value of 'UpgradeToRemove' and ignores the rest of the line
 ini/object/evilfaction/structures/harad/hornofkarna.ini: Cannot resolve Weapon 'GoodStructureBow'
 ini/object/evilfaction/structures/harad/southronbarricade.ini: Cannot resolve MappedImage 'UIGondorBattleTower'
 ini/object/evilfaction/structures/isengard/campsandcastles.ini: Cannot resolve MappedImage 'BPICamp'
 ini/object/evilfaction/structures/isengard/campsandcastles.ini: Cannot resolve MappedImage 'BPICamp_Plot'
 ini/object/evilfaction/structures/isengard/isengardfortress.ini: Cannot resolve CommandSet 'IsengardFortressExpansionPadSideCommandSet'
+ini/object/evilfaction/structures/isengard/tents.ini: The engine only reads the first value of 'UpgradeToRemove' and ignores the rest of the line
 ini/object/evilfaction/structures/mordor/barricade.ini: Cannot resolve AttackPriority 'BATTLE_TOWER'
 ini/object/evilfaction/structures/mordor/barricade.ini: Cannot resolve FXParticleSystem or ParticleSystem 'BuildingContructDustExpMordor'
 ini/object/evilfaction/structures/mordor/campsandcastles.ini: Cannot resolve MappedImage 'BPMCamp'
@@ -676,6 +690,7 @@ ini/object/evilfaction/structures/wild/fissure.ini: Expected a number but found 
 ini/object/evilfaction/structures/wild/fissurefoundation.ini: Expected a number but found '3w'
 ini/object/evilfaction/units/angmar/angmarbannerhilltroll.ini: Cannot resolve MappedImage 'UPMordor_Banner'
 ini/object/evilfaction/units/angmar/angmardarkdunedain.ini: 'HaradBeruthielWarrior_Summoned' is declared more than once, also in blacknumenoreanwarrior.ini:796
+ini/object/evilfaction/units/angmar/angmarhwaldir.ini: The engine only reads the first value of 'OnTriggerRechargeSpecialPower' and ignores the rest of the line
 ini/object/evilfaction/units/angmar/angmarthrallmaster.ini: Cannot resolve CommandSet 'AngmarThrallMasterRhudaurHillmen'
 ini/object/evilfaction/units/angmar/angmarthrallmasterbanner.ini: Cannot resolve MappedImage 'UPGondor_Banner'
 ini/object/evilfaction/units/angmar/snowtrollstalker.ini: Cannot resolve AttackPriority 'AttackPriority_SIEGEWEAPON'
@@ -720,6 +735,7 @@ ini/object/evilfaction/units/evilbeasts/wyrm.ini: Cannot resolve FXParticleSyste
 ini/object/evilfaction/units/evilbeasts/wyrm.ini: Cannot resolve FXParticleSystem or ParticleSystem 'WyrmDustCloudDie03'
 ini/object/evilfaction/units/evilbeasts/wyrm.ini: Cannot resolve FXParticleSystem or ParticleSystem 'WyrmSplashCloudDie03'
 ini/object/evilfaction/units/evilbeasts/wyrm.ini: Cannot resolve StanceTemplate 'Monster'
+ini/object/evilfaction/units/evilmen/mumakil.ini: The engine only reads the first value of 'RemoveUpgrade' and ignores the rest of the line
 ini/object/evilfaction/units/harad/arbiterofzigur.ini: Expected FXParticleSystem or ParticleSystem, but 'FX_MouthAmbassador' is FXList
 ini/object/evilfaction/units/harad/beastmaster.ini: Cannot resolve AttackPriority 'AttackPriority_HERO'
 ini/object/evilfaction/units/harad/blacknumenoreanpolemarch.ini: Cannot resolve MappedImage 'uipolemarch'
@@ -732,6 +748,8 @@ ini/object/evilfaction/units/harad/giantscorpion.ini: Cannot resolve Armor 'Unit
 ini/object/evilfaction/units/harad/giantscorpion.ini: Cannot resolve AttackPriority 'AttackPriority_SIEGEWEAPON'
 ini/object/evilfaction/units/harad/harondorinfantrybanner.ini: Expected MappedImage, but 'HaradHarondorSpearmen' is Object
 ini/object/evilfaction/units/harad/harondorspearmen.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
+ini/object/evilfaction/units/harad/hasharinblade.ini: The engine only reads the first value of 'RemoveUpgrade' and ignores the rest of the line
+ini/object/evilfaction/units/harad/hasharincrossbow.ini: The engine only reads the first value of 'RemoveUpgrade' and ignores the rest of the line
 ini/object/evilfaction/units/harad/karadd.ini: Cannot resolve AttackPriority 'AttackPriority_SIEGEWEAPON'
 ini/object/evilfaction/units/harad/mahudbanner.ini: Cannot resolve Weapon 'MahudWarriorCudgel'
 ini/object/evilfaction/units/harad/mahudmangonel.ini: Cannot resolve AttackPriority 'AttackPriority_SIEGEWEAPON'
@@ -745,6 +763,7 @@ ini/object/evilfaction/units/isengard/ballista.ini: Cannot resolve Armor 'Fortre
 ini/object/evilfaction/units/isengard/ballista.ini: Cannot resolve AttackPriority 'AttackPriority_SIEGEWEAPON'
 ini/object/evilfaction/units/isengard/berserkerkamikaze.ini: Cannot resolve Weapon 'GrabandDropInfantryImpactWarhead'
 ini/object/evilfaction/units/isengard/dunlendingaxemen.ini: Cannot resolve ChildObject or Object or ObjectReskin 'IsengardDunlandAxeman'
+ini/object/evilfaction/units/isengard/dunlendingaxemen.ini: The engine only reads the first value of 'GuardMaxRange' and ignores the rest of the line
 ini/object/evilfaction/units/isengard/isengardbannerorc.ini: Cannot resolve MappedImage 'UPIsengard_banner'
 ini/object/evilfaction/units/isengard/isengardorcpikeman.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
 ini/object/evilfaction/units/isengard/isengardpikeman.ini: Cannot resolve AttackPriority 'AttackPriority_Pikeman'
@@ -765,6 +784,8 @@ ini/object/evilfaction/units/mordor/fellbeast.ini: Cannot resolve MappedImage 'H
 ini/object/evilfaction/units/mordor/fellbeast.ini: Cannot resolve MappedImage 'HiFellbeastResNew'
 ini/object/evilfaction/units/mordor/haradrimarcher.ini: Cannot resolve MappedImage 'UIMordorHaradrimArchers'
 ini/object/evilfaction/units/mordor/haradrimarcher.ini: Cannot resolve MappedImage 'UPMordorHaradrimArchers'
+ini/object/evilfaction/units/mordor/haradrimriderbanner.ini: The engine only reads the first value of 'VoiceAttack' and ignores the rest of the line
+ini/object/evilfaction/units/mordor/haradrimriders.ini: The engine only reads the first value of 'VoiceAttack' and ignores the rest of the line
 ini/object/evilfaction/units/mordor/mordorbannerorc.ini: Cannot resolve MappedImage 'UPMordor_Banner'
 ini/object/evilfaction/units/mordor/mordorcorsairbanner.ini: Cannot resolve MappedImage 'UPIsengard_banner'
 ini/object/evilfaction/units/mordor/mordoreasterling.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
@@ -780,12 +801,14 @@ ini/object/evilfaction/units/mordor/mordorharadrimnew.ini: Cannot resolve Mapped
 ini/object/evilfaction/units/mordor/mordorharadrimspearman.ini: Cannot resolve MappedImage 'UIMordorHaradSpearmen'
 ini/object/evilfaction/units/mordor/mordorharadrimspearman.ini: Cannot resolve MappedImage 'UPMordorHaradrimSpearmen'
 ini/object/evilfaction/units/mordor/mordormorgulorc.ini: Cannot resolve MappedImage 'UPMordor_Banner'
+ini/object/evilfaction/units/mordor/mordormorgulorcpike.ini: The engine only reads the first value of 'UpgradeToGrant' and ignores the rest of the line
 ini/object/evilfaction/units/mordor/mordorpikeman.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
 ini/object/evilfaction/units/mordor/mouthofsauron.ini: Expected FXParticleSystem or ParticleSystem, but 'FX_MouthAmbassador' is FXList
 ini/object/evilfaction/units/mordor/shelob.ini: Expected FXList, but 'SpellGenericUnsummonFasterMS' is Multisound
 ini/object/evilfaction/units/mordor/siegetower.ini: Cannot resolve MappedImage 'UPMordor_CaveTroll'
 ini/object/evilfaction/units/mordor/tributecart.ini: Cannot resolve MappedImage 'UPMordor_TrollPorter'
 ini/object/evilfaction/units/morgul/bannercarrier.ini: Cannot resolve MappedImage 'UPMordor_Banner'
+ini/object/evilfaction/units/morgul/morgulblade.ini: The engine only reads the first value of 'GuardMaxRange' and ignores the rest of the line
 ini/object/evilfaction/units/morgul/morgulhunter.ini: Cannot resolve AttackPriority 'AttackPriority_HERO'
 ini/object/evilfaction/units/rhun/balchothwarrior.ini: Cannot resolve MappedImage 'upbalchotwarriors'
 ini/object/evilfaction/units/rhun/belokhza.ini: Unknown property 'VoiceAttackAir' in 'SoundState'
@@ -797,6 +820,7 @@ ini/object/evilfaction/units/wild/azog.ini: ModuleTag 'ModuleTag_ElvenGiftBonus'
 ini/object/evilfaction/units/wild/azog.ini: ModuleTag 'ModuleTag_ElvenGiftBonus' is used more than once in 'WildAzog_Magic'
 ini/object/evilfaction/units/wild/catapulttroll.ini: Cannot resolve AttackPriority 'AttackPriority_SIEGEWEAPON'
 ini/object/evilfaction/units/wild/cavetroll.ini: Cannot resolve AttackPriority 'AttackPriority_SIEGEWEAPON'
+ini/object/evilfaction/units/wild/colddrake.ini: The engine only reads the first value of 'NeedToMaintainFlailingHeight' and ignores the rest of the line
 ini/object/evilfaction/units/wild/durinsbane.ini: Cannot resolve FXParticleSystem or ParticleSystem 'BalrogSword'
 ini/object/evilfaction/units/wild/firedrake.ini: Cannot resolve FXParticleSystem or ParticleSystem 'SummonedDragonDeathDust'
 ini/object/evilfaction/units/wild/goblinking.ini: Cannot resolve FXParticleSystem or ParticleSystem 'GoblinKingTaint'
@@ -825,7 +849,10 @@ ini/object/goodfaction/hordes/arnor/arnorhordes.ini: Cannot resolve ChildObject 
 ini/object/goodfaction/hordes/arnor/arnorhordes.ini: Cannot resolve ChildObject or Object or ObjectReskin 'RohanRoyalGuardFoot_Summoned'
 ini/object/goodfaction/hordes/arnor/arnorhordes.ini: Cannot resolve ModifierList 'ArnorFighterBlock'
 ini/object/goodfaction/hordes/arnor/arnorhordes.ini: Expected ModifierList, but 'ArnorTowerShieldGuardHordePorcupine' is ChildObject
+ini/object/goodfaction/hordes/arnor/arthedainknights.ini: The engine only reads the first value of 'RemoveUpgrade' and ignores the rest of the line
+ini/object/goodfaction/hordes/arnor/fornostsoldiers.ini: The engine only reads the first value of 'RemoveUpgrade' and ignores the rest of the line
 ini/object/goodfaction/hordes/arnor/fornostwardens.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
+ini/object/goodfaction/hordes/arnor/fornostwardens.ini: The engine only reads the first value of 'RemoveUpgrade' and ignores the rest of the line
 ini/object/goodfaction/hordes/dale/bardingphalanxhorde.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
 ini/object/goodfaction/hordes/dale/dalemenguardhorde.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
 ini/object/goodfaction/hordes/dale/daleroyalguards.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
@@ -840,7 +867,9 @@ ini/object/goodfaction/hordes/dorwinion/dorwinionlegionnaires.ini: Cannot resolv
 ini/object/goodfaction/hordes/dwarven/bardingphalanxhorde.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
 ini/object/goodfaction/hordes/dwarven/daleroyalguards.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
 ini/object/goodfaction/hordes/dwarven/dorwinionhorde.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
+ini/object/goodfaction/hordes/dwarven/ironhillwarriorsspear.ini: The engine only reads the first value of 'AlternateFormation' and ignores the rest of the line
 ini/object/goodfaction/hordes/dwarven/ironhillwarriorsword.ini: Cannot resolve ChildObject or Object or ObjectReskin 'IronHillsWarriorSowrdHordeBlock'
+ini/object/goodfaction/hordes/dwarven/ironhillwarriorsword.ini: The engine only reads the first value of 'AlternateFormation' and ignores the rest of the line
 ini/object/goodfaction/hordes/dwarven/khazaduzbadulhorde.ini: Cannot resolve CommandButton 'Command_SpecialAbilityRisingAnger'
 ini/object/goodfaction/hordes/dwarven/laketownhorde.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
 ini/object/goodfaction/hordes/dwarven/phalanxhorde.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
@@ -862,6 +891,7 @@ ini/object/goodfaction/hordes/inn/pelargirexpeditionaries.ini: Cannot resolve At
 ini/object/goodfaction/hordes/ithilien/hostofthewest.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
 ini/object/goodfaction/hordes/ithilien/ithiliensentinelhorde.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
 ini/object/goodfaction/hordes/ithilien/whitecompanyguards.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
+ini/object/goodfaction/hordes/lastallianceadventure/lindonelfwarriorhordesword.ini: The engine only reads the first value of 'RemoveUpgrade' and ignores the rest of the line
 ini/object/goodfaction/hordes/lastallianceadventure/wyrmslayershorde.ini: Cannot resolve CommandButton 'Command_ZealotAxeThrow'
 ini/object/goodfaction/hordes/men/anorienspearmen.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
 ini/object/goodfaction/hordes/men/fountainguard.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
@@ -884,6 +914,7 @@ ini/object/goodfaction/hordes/mirkwood/mirkwoodspear.ini: Cannot resolve AttackP
 ini/object/goodfaction/hordes/mirkwood/prisonguards.ini: Cannot resolve MappedImage 'UILothlorienInnWarriors'
 ini/object/goodfaction/hordes/rivendell/breelandguardhorde.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
 ini/object/goodfaction/hordes/rivendell/dunedainhorde.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
+ini/object/goodfaction/hordes/rivendell/noldorexilehorde.ini: The engine only reads the first value of 'MaxLifetime' and ignores the rest of the line
 ini/object/goodfaction/hordes/rivendell/rivendellglaivesmenhorde.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
 ini/object/goodfaction/hordes/rivendell/rivendellrevelershorde.ini: Cannot resolve AttackPriority 'AttackPriority_SIEGEWEAPON'
 ini/object/goodfaction/hordes/rohan/yeomenspearmen.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
@@ -899,6 +930,7 @@ ini/object/goodfaction/structures/arnor/arnorcampsandcastles.ini: Cannot resolve
 ini/object/goodfaction/structures/arnor/arnorcampsandcastles.ini: Expected FXParticleSystem or ParticleSystem, but 'FX_GondorCastleGateDestroy' is FXList
 ini/object/goodfaction/structures/arnor/arnorforge.ini: Cannot resolve Upgrade 'Upgrade_RohanHeavyArmorForRohirrim'
 ini/object/goodfaction/structures/arnor/arnorstonemaker.ini: Cannot resolve MappedImage 'BPGStoneWorker'
+ini/object/goodfaction/structures/arnor/arnortents.ini: The engine only reads the first value of 'UpgradeToRemove' and ignores the rest of the line
 ini/object/goodfaction/structures/campaign/rohanroyalbanner.ini: Cannot resolve Locomotor 'FakeImmobileLocomotor'
 ini/object/goodfaction/structures/campaign/rohanroyalbanner.ini: Cannot resolve MappedImage 'BPRohan_GamlingBanner'
 ini/object/goodfaction/structures/dolamroth/belfalasbeach.ini: Cannot resolve ObjectCreationList 'OCL_BelfalasBeachFlowerGrass1'
@@ -941,6 +973,7 @@ ini/object/goodfaction/structures/dwarven/TDHBuildings/camp/TDHdwarfcampgate.ini
 ini/object/goodfaction/structures/dwarven/TDHBuildings/camp/TDHdwarfcampgate.ini: Cannot resolve MappedImage 'BPDwarf_CampGatehouse'
 ini/object/goodfaction/structures/dwarven/TDHBuildings/camp/TDHdwarfcampgate.ini: Cannot resolve Weapon 'DwarfCampGatehouseBow'
 ini/object/goodfaction/structures/dwarven/TDHBuildings/camp/TDHdwarfcampgate.ini: Expected FXParticleSystem or ParticleSystem, but 'FX_GondorCastleGateDestroy' is FXList
+ini/object/goodfaction/structures/dwarven/TDHBuildings/camp/TDHdwarfcampgate.ini: The engine only reads the first value of 'AnimationBlendTime' and ignores the rest of the line
 ini/object/goodfaction/structures/dwarven/TDHBuildings/camp/TDHdwarfcampwalls.ini: Cannot resolve Armor 'DwarfCampWall'
 ini/object/goodfaction/structures/dwarven/TDHBuildings/camp/TDHdwarfcampwalls.ini: Cannot resolve MappedImage 'BPDwarf_CampElevator'
 ini/object/goodfaction/structures/dwarven/TDHBuildings/camp/TDHdwarfcampwalls.ini: Cannot resolve MappedImage 'BPDwarf_CampWall'
@@ -1024,6 +1057,7 @@ ini/object/goodfaction/structures/men/fortress.ini: Expected SpecialPower, but '
 ini/object/goodfaction/structures/men/marketplace.ini: Cannot resolve CommandSet 'DolAmrothMarketPlaceCommandSet'
 ini/object/goodfaction/structures/men/sentrytower.ini: Cannot resolve MappedImage 'UIGondorBattleTower'
 ini/object/goodfaction/structures/men/stonemaker.ini: Cannot resolve MappedImage 'BPGStoneWorker'
+ini/object/goodfaction/structures/men/tents.ini: The engine only reads the first value of 'UpgradeToRemove' and ignores the rest of the line
 ini/object/goodfaction/structures/mirkwood/mirkwoodcaveentranceexpansion.ini: Cannot resolve MappedImage 'UPGreenwoodCaveExpansion'
 ini/object/goodfaction/structures/mirkwood/mirkwoodfortress.ini: Cannot resolve ModifierList 'MirkwoodFortressOromeTribute'
 ini/object/goodfaction/structures/mirkwood/mirkwoodfortress.ini: Expected SpecialPower, but 'Upgrade_ElvenFortressEaglesNest' is Upgrade
@@ -1038,6 +1072,9 @@ ini/object/goodfaction/structures/rohan/rohanfortress.ini: Expected SpecialPower
 ini/object/goodfaction/structures/sigfire.ini: Cannot resolve MappedImage 'BPGSignalFire'
 ini/object/goodfaction/structures/towerdefense/tdlorienflet.ini: Cannot resolve CommandSet 'ElvenTDFletCommandSet'
 ini/object/goodfaction/units/arnor/aranarth.ini: Cannot resolve MappedImage 'BPGCamp_Plot'
+ini/object/goodfaction/units/arnor/aranarth.ini: The engine only reads the first value of 'FastHitsResetReaction' and ignores the rest of the line
+ini/object/goodfaction/units/arnor/arnorcaptain.ini: The engine only reads the first value of 'FastHitsResetReaction' and ignores the rest of the line
+ini/object/goodfaction/units/arnor/arnorcaptainstealthless.ini: The engine only reads the first value of 'FastHitsResetReaction' and ignores the rest of the line
 ini/object/goodfaction/units/arnor/arnorcavalrybanner.ini: Cannot resolve MappedImage 'UPGondor_Banner'
 ini/object/goodfaction/units/arnor/arnorinfantrybanner.ini: Cannot resolve MappedImage 'UPGondor_Banner'
 ini/object/goodfaction/units/arnor/arnorporter.ini: 'ArnorPorterNoSelect' is declared more than once, also in rivendellporter.ini:357
@@ -1054,17 +1091,35 @@ ini/object/goodfaction/units/arnor/elvenimladriswarriorsword.ini: Cannot resolve
 ini/object/goodfaction/units/arnor/elvenimladriswarriorsword.ini: Cannot resolve Weapon 'RivendellArcherSilverthornBow'
 ini/object/goodfaction/units/arnor/elvenimladriswarriorsword.ini: Cannot resolve Weapon 'RivendellArcherSilverthornBowBombard'
 ini/object/goodfaction/units/arnor/fornostwarden.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
+ini/object/goodfaction/units/campaign/bilbo.ini: The engine only reads the first value of 'BecomeStealthedOneRingFX' and ignores the rest of the line
+ini/object/goodfaction/units/campaign/bilbo.ini: The engine only reads the first value of 'ExitStealthOneRingFX' and ignores the rest of the line
+ini/object/goodfaction/units/campaign/campaignberegond.ini: The engine only reads the first value of 'FastHitsResetReaction' and ignores the rest of the line
 ini/object/goodfaction/units/campaign/campaignbilboyoung.ini: Cannot resolve MappedImage 'HPCoEBilboMirkwood'
 ini/object/goodfaction/units/campaign/campaignelfhelm.ini: Cannot resolve ModifierList 'ElfhelmRescueCavalry'
 ini/object/goodfaction/units/campaign/campaignelfhelm.ini: Expected CommandButton, but 'SpecialAbilityElfhelmPromotion' is SpecialPower
+ini/object/goodfaction/units/campaign/campaignelfhelm.ini: The engine only reads the first value of 'FastHitsResetReaction' and ignores the rest of the line
 ini/object/goodfaction/units/campaign/campaigntheoden.ini: Cannot resolve CommandButton 'Command_SpecialAbilityTheodenStrengthRememberedLvl5'
 ini/object/goodfaction/units/campaign/campaigntheoden.ini: Cannot resolve ModifierList 'AOTRTheodenGloriousChargeLvl10'
 ini/object/goodfaction/units/campaign/dismountedrohirrim.ini: Cannot resolve MappedImage 'UPDismountedRohirrim'
+ini/object/goodfaction/units/campaign/dunedainamdir.ini: The engine only reads the first value of 'FastHitsResetReaction' and ignores the rest of the line
+ini/object/goodfaction/units/campaign/dunedainelegost.ini: The engine only reads the first value of 'FastHitsResetReaction' and ignores the rest of the line
+ini/object/goodfaction/units/campaign/dunedainlothrandir.ini: The engine only reads the first value of 'FastHitsResetReaction' and ignores the rest of the line
+ini/object/goodfaction/units/campaign/dunedaintorodan.ini: The engine only reads the first value of 'FastHitsResetReaction' and ignores the rest of the line
+ini/object/goodfaction/units/campaign/elladan.ini: The engine only reads the first value of 'FastHitsResetReaction' and ignores the rest of the line
+ini/object/goodfaction/units/campaign/elrohir.ini: The engine only reads the first value of 'FastHitsResetReaction' and ignores the rest of the line
 ini/object/goodfaction/units/campaign/eowyn.ini: Cannot resolve FXParticleSystem or ParticleSystem 'CavalrySnowTrails202'
 ini/object/goodfaction/units/campaign/eowyn.ini: Cannot resolve FXParticleSystem or ParticleSystem 'CavalryTrails202'
+ini/object/goodfaction/units/campaign/faramir.ini: The engine only reads the first value of 'FastHitsResetReaction' and ignores the rest of the line
+ini/object/goodfaction/units/campaign/frodo.ini: The engine only reads the first value of 'BecomeStealthedOneRingFX' and ignores the rest of the line
+ini/object/goodfaction/units/campaign/frodo.ini: The engine only reads the first value of 'ExitStealthOneRingFX' and ignores the rest of the line
 ini/object/goodfaction/units/campaign/gandalfthewhite.ini: Cannot resolve Locomotor 'HeroWanderLocomotor'
+ini/object/goodfaction/units/campaign/halbarad.ini: The engine only reads the first value of 'FastHitsResetReaction' and ignores the rest of the line
 ini/object/goodfaction/units/campaign/kingofthedead.ini: Cannot resolve ObjectCreationList 'OCL_KotDSleeplessDead'
 ini/object/goodfaction/units/campaign/lindir.ini: Cannot resolve Weapon 'InfantryCrushRevenge'
+ini/object/goodfaction/units/campaign/madril.ini: The engine only reads the first value of 'FastHitsResetReaction' and ignores the rest of the line
+ini/object/goodfaction/units/campaign/rangeranborn.ini: The engine only reads the first value of 'FastHitsResetReaction' and ignores the rest of the line
+ini/object/goodfaction/units/campaign/rangerdamrod.ini: The engine only reads the first value of 'FastHitsResetReaction' and ignores the rest of the line
+ini/object/goodfaction/units/campaign/rangermablung.ini: The engine only reads the first value of 'FastHitsResetReaction' and ignores the rest of the line
 ini/object/goodfaction/units/campaign/thrain.ini: Cannot resolve MappedImage 'HIAzanulbizarThrain'
 ini/object/goodfaction/units/campaign/thranduilarmor.ini: Cannot resolve ModifierList 'ThranduilBladeOfPurity'
 ini/object/goodfaction/units/campaign/thror.ini: Cannot resolve MappedImage 'HIAzanulbizarThror'
@@ -1086,11 +1141,15 @@ ini/object/goodfaction/units/dale/windlance.ini: Cannot resolve Armor 'FortressS
 ini/object/goodfaction/units/dale/windlance.ini: Cannot resolve AttackPriority 'AttackPriority_SIEGEWEAPON'
 ini/object/goodfaction/units/dale/windlancesummoned.ini: Cannot resolve AttackPriority 'AttackPriority_SIEGEWEAPON'
 ini/object/goodfaction/units/dolamroth/amrothianguardsmen.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
+ini/object/goodfaction/units/dolamroth/amrothos.ini: The engine only reads the first value of 'FastHitsResetReaction' and ignores the rest of the line
 ini/object/goodfaction/units/dolamroth/dismountedblackswan.ini: Cannot resolve Weapon 'RoyalSwanGuardSword'
 ini/object/goodfaction/units/dolamroth/dolamrothswordsmen.ini: Cannot resolve MappedImage 'UIDolManatArms'
+ini/object/goodfaction/units/dolamroth/elphir.ini: The engine only reads the first value of 'OnTriggerRechargeSpecialPower' and ignores the rest of the line
 ini/object/goodfaction/units/dolamroth/faramir.ini: Cannot resolve CommandButton 'FaramirAmbushAbility'
+ini/object/goodfaction/units/dolamroth/faramir.ini: The engine only reads the first value of 'FastHitsResetReaction' and ignores the rest of the line
 ini/object/goodfaction/units/dolamroth/imrahil.ini: Cannot resolve Armor 'ToughHeroArmorMounted'
 ini/object/goodfaction/units/dolamroth/imrahil.ini: Cannot resolve CommandButton 'Command_SpecialAbilityImrahilAmrothForGondory'
+ini/object/goodfaction/units/dolamroth/imrahil.ini: The engine only reads the first value of 'OnTriggerRechargeSpecialPower' and ignores the rest of the line
 ini/object/goodfaction/units/dolamroth/porter.ini: 'MenPorterNoSelect' is declared more than once, also in porter.ini:327
 ini/object/goodfaction/units/dolamroth/porter.ini: 'MenPorterWotR' is declared more than once, also in porter.ini:332
 ini/object/goodfaction/units/dolamroth/rohanbodyguard.ini: Cannot resolve Weapon 'RoyalSwanGuardSword'
@@ -1105,6 +1164,7 @@ ini/object/goodfaction/units/dwarven/arcah.ini: Cannot resolve FXList 'FX_Gwaihi
 ini/object/goodfaction/units/dwarven/captainofdale.ini: Cannot resolve MappedImage 'HIBrandCampaign'
 ini/object/goodfaction/units/dwarven/captainofdale.ini: Cannot resolve MappedImage 'HIBrandCampaign_RES'
 ini/object/goodfaction/units/dwarven/captainofdale.ini: Cannot resolve MappedImage 'hpbrandcampaign'
+ini/object/goodfaction/units/dwarven/dain.ini: The engine only reads the first value of 'RemoveUpgrade' and ignores the rest of the line
 ini/object/goodfaction/units/dwarven/dalebanner.ini: Cannot resolve MappedImage 'UPGondor_Banner'
 ini/object/goodfaction/units/dwarven/daleroyalguard.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
 ini/object/goodfaction/units/dwarven/dalespearmen.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
@@ -1112,11 +1172,14 @@ ini/object/goodfaction/units/dwarven/dorwinionunit.ini: Cannot resolve AttackPri
 ini/object/goodfaction/units/dwarven/dorwinionunit.ini: Cannot resolve MappedImage 'UIDorwinion'
 ini/object/goodfaction/units/dwarven/dorwinionunit.ini: Cannot resolve MappedImage 'UPDorwinion'
 ini/object/goodfaction/units/dwarven/dwarvenbattlewagonphalanx.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
+ini/object/goodfaction/units/dwarven/dwarvencivilian.ini: The engine only reads the first value of 'FastHitsResetReaction' and ignores the rest of the line
+ini/object/goodfaction/units/dwarven/dwarvenguardian_c.ini: The engine only reads the first value of 'FastHitsResetReaction' and ignores the rest of the line
 ini/object/goodfaction/units/dwarven/dwarvenmangonel.ini: Cannot resolve AttackPriority 'AttackPriority_SIEGEWEAPON'
 ini/object/goodfaction/units/dwarven/dwarvenmangonel.ini: Expected FXParticleSystem or ParticleSystem, but 'FX_TraderSiegeActiveBuff' is FXList
 ini/object/goodfaction/units/dwarven/dwarvenphalanxbarracks.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
 ini/object/goodfaction/units/dwarven/dwarvenram.ini: Cannot resolve AttackPriority 'AttackPriority_SIEGEWEAPON'
 ini/object/goodfaction/units/dwarven/dwarvenvaultwarden.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
+ini/object/goodfaction/units/dwarven/elegost.ini: The engine only reads the first value of 'FastHitsResetReaction' and ignores the rest of the line
 ini/object/goodfaction/units/dwarven/gandalfthegrey.ini: 'RivendellGandalfTheGrey_Summoned' is declared more than once, also in gandalfthegrey.ini:1335
 ini/object/goodfaction/units/dwarven/gloin.ini: Cannot resolve CommandButton 'Command_SpecialAbilityGloinHealLevel3'
 ini/object/goodfaction/units/dwarven/ironhillsballista.ini: Cannot resolve AttackPriority 'AttackPriority_SIEGEWEAPON'
@@ -1124,8 +1187,10 @@ ini/object/goodfaction/units/dwarven/ironhillsspears.ini: Cannot resolve AttackP
 ini/object/goodfaction/units/dwarven/ironhillswarriors.ini: Missing 'EndScript' before 'BeginScript'
 ini/object/goodfaction/units/dwarven/ironhillswordbotfa.ini: Missing 'EndScript' before 'BeginScript'
 ini/object/goodfaction/units/dwarven/laketownspears.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
+ini/object/goodfaction/units/dwarven/mastersspy.ini: The engine only reads the first value of 'FastHitsResetReaction' and ignores the rest of the line
 ini/object/goodfaction/units/dwarven/roac.ini: Cannot resolve FXList 'FX_GwaihirAirDeath'
 ini/object/goodfaction/units/dwarven/rowdytubdwarf.ini: Cannot resolve AttackPriority 'AttackPriority_SIEGEWEAPON'
+ini/object/goodfaction/units/dwarven/thorin.ini: The engine only reads the first value of 'RemoveUpgrade' and ignores the rest of the line
 ini/object/goodfaction/units/dwarven/thorin.ini: Unknown property '1' in 'W3DScriptedModelDraw'
 ini/object/goodfaction/units/elven/TREE.ini: 'ElvenWoodTreeOpt' is declared more than once, also in naturetrees.ini:8204
 ini/object/goodfaction/units/elven/TREE.ini: Cannot resolve ChildObject or Object or ObjectReskin 'MAIN_Tree01Valheru'
@@ -1150,12 +1215,18 @@ ini/object/goodfaction/units/gondor/denethor.ini: Cannot resolve CommandButton '
 ini/object/goodfaction/units/highpass/highpassglaivemen.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
 ini/object/goodfaction/units/highpass/highpassranger.ini: Missing 'EndScript' before 'BeginScript'
 ini/object/goodfaction/units/inn/lossotharcher.ini: Unknown property 'VoiceExit' in 'UnitSpecificSounds'
+ini/object/goodfaction/units/inn/sentinelofwoodyend.ini: The engine only reads the first value of 'CommandSet' and ignores the rest of the line
+ini/object/goodfaction/units/ithilien/anborn.ini: The engine only reads the first value of 'FastHitsResetReaction' and ignores the rest of the line
+ini/object/goodfaction/units/ithilien/beregond.ini: The engine only reads the first value of 'FastHitsResetReaction' and ignores the rest of the line
+ini/object/goodfaction/units/ithilien/damrod.ini: The engine only reads the first value of 'FastHitsResetReaction' and ignores the rest of the line
 ini/object/goodfaction/units/ithilien/faramir.ini: Cannot resolve CommandButton 'FaramirAmbushAbility'
 ini/object/goodfaction/units/ithilien/ithilienoutrider.ini: Cannot resolve Weapon 'IthilienOutriderRaid'
 ini/object/goodfaction/units/ithilien/ithilienpathfinder.ini: Cannot resolve AttackPriority 'AttackPriority_HERO'
 ini/object/goodfaction/units/ithilien/ithilienram.ini: Cannot resolve AttackPriority 'AttackPriority_SIEGEWEAPON'
 ini/object/goodfaction/units/ithilien/ithiliensentinels.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
 ini/object/goodfaction/units/ithilien/ithilientrebuchet.ini: Cannot resolve AttackPriority 'AttackPriority_SIEGEWEAPON'
+ini/object/goodfaction/units/ithilien/mablung.ini: The engine only reads the first value of 'FastHitsResetReaction' and ignores the rest of the line
+ini/object/goodfaction/units/ithilien/madril.ini: The engine only reads the first value of 'FastHitsResetReaction' and ignores the rest of the line
 ini/object/goodfaction/units/ithilien/whitecompanyguard.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
 ini/object/goodfaction/units/ithilien/whitecompanysoldier.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
 ini/object/goodfaction/units/ithilien/whitecompanysoldier.ini: Cannot resolve Weapon 'InfantryCrushRevenge'
@@ -1164,6 +1235,7 @@ ini/object/goodfaction/units/lastalliance/secondagespearman.ini: Cannot resolve 
 ini/object/goodfaction/units/lastallianceadventuretest/anadunecaptain.ini: Cannot resolve Weapon 'KingsguardSwordWesternesseZealous'
 ini/object/goodfaction/units/lastallianceadventuretest/eryngalenarcher.ini: Missing 'EndScript' before 'BeginScript'
 ini/object/goodfaction/units/lastallianceadventuretest/feredir.ini: Cannot resolve AttackPriority 'AttackPriority_HERO'
+ini/object/goodfaction/units/lastallianceadventuretest/gilgalad.ini: The engine only reads the first value of 'AttributeModifierFX' and ignores the rest of the line
 ini/object/goodfaction/units/lastallianceadventuretest/lindonelfarcher.ini: Missing 'EndScript' before 'BeginScript'
 ini/object/goodfaction/units/lastallianceadventuretest/lindonelfwarriorsword.ini: Cannot resolve Weapon 'InfantryCrushRevenge'
 ini/object/goodfaction/units/lastallianceadventuretest/raven.ini: Cannot resolve FXList 'FX_GwaihirAirDeath'
@@ -1171,7 +1243,11 @@ ini/object/goodfaction/units/lastallianceadventuretest/secondagespearman.ini: Ca
 ini/object/goodfaction/units/lastallianceadventuretest/trebuchet.ini: Cannot resolve AttackPriority 'AttackPriority_SIEGEWEAPON'
 ini/object/goodfaction/units/men/Berethor.ini: Expected CommandButton, but 'SpecialAbilityChallengeofGondor' is SpecialPower
 ini/object/goodfaction/units/men/aragornnew.ini: 'GondorAragornMP' is declared more than once, also in arnoraragorn.ini:2527
+ini/object/goodfaction/units/men/beregond.ini: The engine only reads the first value of 'FastHitsResetReaction' and ignores the rest of the line
+ini/object/goodfaction/units/men/buildplotlargetrebuchet.ini: The engine only reads the first value of 'SinkRate' and ignores the rest of the line
+ini/object/goodfaction/units/men/buildplottrebuchet.ini: The engine only reads the first value of 'SinkRate' and ignores the rest of the line
 ini/object/goodfaction/units/men/faramir.ini: Cannot resolve CommandButton 'FaramirAmbushAbility'
+ini/object/goodfaction/units/men/faramir.ini: The engine only reads the first value of 'FastHitsResetReaction' and ignores the rest of the line
 ini/object/goodfaction/units/men/gondorcavalrybanner.ini: Cannot resolve MappedImage 'UPGondor_Banner'
 ini/object/goodfaction/units/men/gondordolamrothfighter.ini: Cannot resolve MappedImage 'UIDolManatArms'
 ini/object/goodfaction/units/men/gondorinfantrybanner.ini: Cannot resolve MappedImage 'UPGondor_Banner'
@@ -1179,6 +1255,7 @@ ini/object/goodfaction/units/men/gondorpike.ini: Cannot resolve AttackPriority '
 ini/object/goodfaction/units/men/gondorranger.ini: Cannot resolve MappedImage 'UPDunedainRangernew'
 ini/object/goodfaction/units/men/gondortowershieldguard.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
 ini/object/goodfaction/units/men/linhirspearmen.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
+ini/object/goodfaction/units/men/madrilsummon.ini: The engine only reads the first value of 'FastHitsResetReaction' and ignores the rest of the line
 ini/object/goodfaction/units/men/pinnathgelinhalberdier.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
 ini/object/goodfaction/units/men/pinnathgelinhalberdier.ini: Cannot resolve MappedImage 'uipinhalb'
 ini/object/goodfaction/units/men/pinnathgelinhalberdier.ini: Cannot resolve MappedImage 'uppinhalb'
@@ -1285,13 +1362,18 @@ ini/object/goodfaction/units/rivendell/arnordunedain.ini: Unknown property 'Voic
 ini/object/goodfaction/units/rivendell/arnordunedain.ini: Unknown property 'VoiceSelect' in 'W3DHordeModelDraw'
 ini/object/goodfaction/units/rivendell/arnordunedain.ini: Unknown property 'VoiceSelectBattle' in 'W3DHordeModelDraw'
 ini/object/goodfaction/units/rivendell/arnorhalbarad.ini: Cannot resolve MappedImage 'BPGCamp_Plot'
+ini/object/goodfaction/units/rivendell/arnorhalbarad.ini: The engine only reads the first value of 'FastHitsResetReaction' and ignores the rest of the line
+ini/object/goodfaction/units/rivendell/arnorhalbaradsummon.ini: The engine only reads the first value of 'FastHitsResetReaction' and ignores the rest of the line
 ini/object/goodfaction/units/rivendell/dunedainanims.inc: 'End' without an open block
+ini/object/goodfaction/units/rivendell/elladan.ini: The engine only reads the first value of 'FastHitsResetReaction' and ignores the rest of the line
+ini/object/goodfaction/units/rivendell/elrohir.ini: The engine only reads the first value of 'FastHitsResetReaction' and ignores the rest of the line
 ini/object/goodfaction/units/rivendell/elvenrivendellarcher.ini: Missing 'EndScript' before 'BeginScript'
 ini/object/goodfaction/units/rivendell/elvenrivendellglaivemen.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
 ini/object/goodfaction/units/rivendell/gandalfthegrey.ini: 'RivendellGandalfTheGrey_Summoned' is declared more than once, also in gandalfthegrey.ini:1317
 ini/object/goodfaction/units/rivendell/noldorexile.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
 ini/object/goodfaction/units/rivendell/rivendellporter.ini: 'ArnorPorterNoSelect' is declared more than once, also in arnorporter.ini:294
 ini/object/goodfaction/units/rohan/elfhelm.ini: Expected CommandButton, but 'SpecialAbilityElfhelmPromotion' is SpecialPower
+ini/object/goodfaction/units/rohan/elfhelm.ini: The engine only reads the first value of 'FastHitsResetReaction' and ignores the rest of the line
 ini/object/goodfaction/units/rohan/firienholtwardens.ini: Cannot resolve Weapon 'Halifirien'
 ini/object/goodfaction/units/rohan/rohanbatteringram.ini: Cannot resolve AttackPriority 'AttackPriority_SIEGEWEAPON'
 ini/object/goodfaction/units/rohan/rohanmangonel.ini: Cannot resolve AttackPriority 'AttackPriority_SIEGEWEAPON'
@@ -1301,7 +1383,10 @@ ini/object/goodfaction/units/rohan/westfolders.ini: Cannot resolve MappedImage '
 ini/object/goodfaction/units/rohan/westfolders.ini: Cannot resolve MappedImage 'UPWestolder'
 ini/object/goodfaction/units/rohan/yeomenspearmen.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
 ini/object/goodfaction/units/shire/bucklandbraves.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
+ini/object/goodfaction/units/shire/meriadoc.ini: The engine only reads the first value of 'FastHitsResetReaction' and ignores the rest of the line
 ini/object/goodfaction/units/shire/noldorexile.ini: Cannot resolve AttackPriority 'AttackPriority_PIKEMAN'
+ini/object/goodfaction/units/shire/peregrin.ini: The engine only reads the first value of 'FastHitsResetReaction' and ignores the rest of the line
+ini/object/goodfaction/units/shire/sentinelsofthewoodyend.ini: The engine only reads the first value of 'CommandSet' and ignores the rest of the line
 ini/object/goodfaction/units/towerdefense/tdlorienarcher.ini: Cannot resolve MappedImage 'UILorienArchers'
 ini/object/modcinematic/cinematicobjects.ini: 'CineClouds_2' is declared more than once, also in fxparticlesystem.ini:20784
 ini/object/modcinematic/cinematicobjects.ini: Cannot resolve CommandSet 'BatteringRamCommandSet'
@@ -1312,6 +1397,7 @@ ini/object/modcinematic/lastallianceunits.ini: Cannot resolve CommandSet 'RohanE
 ini/object/modcinematic/lastallianceunits.ini: Cannot resolve MappedImage 'HPNumenorean'
 ini/object/modcinematic/lastallianceunits.ini: Cannot resolve MappedImage 'UPGondor_Banner'
 ini/object/modcinematic/lastallianceunits.ini: Cannot resolve MappedImage 'UPNumenorean_Archer'
+ini/object/modcinematic/lastallianceunits.ini: The engine only reads the first value of 'FastHitsResetReaction' and ignores the rest of the line
 ini/object/nature/aotrrocks.ini: 'AotRDolGuldurCliffb01' is declared more than once, also in AotRDolGuldur.ini:1286
 ini/object/nature/aotrrocks.ini: 'AotRDolGuldurCliffb01a' is declared more than once, also in AotRDolGuldur.ini:1307
 ini/object/nature/aotrrocks.ini: 'AotRDolGuldurCliffb02' is declared more than once, also in AotRDolGuldur.ini:1347
@@ -1321,6 +1407,7 @@ ini/object/neutral/aotrlossoth.ini: Cannot resolve ChildObject or Object or Obje
 ini/object/neutral/aotrmammoth.ini: Cannot resolve MappedImage 'UIMordorMumakil'
 ini/object/neutral/captureflag.ini: Cannot resolve MappedImage 'BPGCamp_Plot'
 ini/object/neutral/customstuff.ini: Cannot resolve Weapon 'CustomDwarfDefender'
+ini/object/neutral/customstuff.ini: The engine only reads the first value of 'FastHitsResetReaction' and ignores the rest of the line
 ini/object/neutral/everholtboar.ini: Cannot resolve AttackPriority 'AttackPriority_SIEGEWEAPON'
 ini/object/neutral/firedrakelair.ini: Expected Armor, but 'FireDrakeLair' is Object
 ini/object/neutral/holes.ini: 'UAFireDrakeLairHole' is declared more than once, also in line 247
@@ -1343,6 +1430,7 @@ ini/object/obsolete/kingpalace.ini: Cannot resolve macro 'MORDOR_HARADRIMPALACE_
 ini/object/obsolete/obsolete.ini: Cannot resolve MappedImage 'HPDamrod'
 ini/object/obsolete/obsolete.ini: Cannot resolve MappedImage 'UPMordor_Banner'
 ini/object/obsolete/obsolete.ini: Cannot resolve ModifierList 'DamrodPassiveLeadership'
+ini/object/obsolete/obsolete.ini: The engine only reads the first value of 'FastHitsResetReaction' and ignores the rest of the line
 ini/object/obsolete/rohan/battletower.ini: Cannot resolve CommandSet 'BattleTowerCommandSet'
 ini/object/system/eggs.ini: Cannot resolve ObjectCreationList 'OCL_MonolithSleeplessDead'
 ini/object/system/system.ini: Cannot resolve CommandButton 'Command_SpellBookElvenkingDecree'
@@ -1411,10 +1499,41 @@ ini/objectcreationlist.ini: Cannot resolve ChildObject or Object or ObjectReskin
 ini/objectcreationlist.ini: Cannot resolve Weapon 'FireWorksExplosionWeapon2'
 ini/objectcreationlist.ini: Cannot resolve Weapon 'FireWorksExplosionWeapon3'
 ini/objectcreationlist.ini: Expected ChildObject or Object or ObjectReskin, but 'SpellBookSunflare' is SpecialPower
+ini/particlesystem.ini: The low value -0.25 is greater than the high value -0.35
+ini/particlesystem.ini: The low value -0.50 is greater than the high value -1.00
+ini/particlesystem.ini: The low value -1.600 is greater than the high value -4.000
+ini/particlesystem.ini: The low value -16.000 is greater than the high value -36.000
+ini/particlesystem.ini: The low value -3.00 is greater than the high value -3.50
+ini/particlesystem.ini: The low value -5.00 is greater than the high value -25.00
+ini/particlesystem.ini: The low value 0.00 is greater than the high value -0.20
+ini/particlesystem.ini: The low value 0.00 is greater than the high value -0.80
+ini/particlesystem.ini: The low value 0.00 is greater than the high value -1.00
+ini/particlesystem.ini: The low value 0.000 is greater than the high value -0.160
+ini/particlesystem.ini: The low value 0.000 is greater than the high value -4.000
+ini/particlesystem.ini: The low value 0.25 is greater than the high value -0.25
+ini/particlesystem.ini: The low value 0.80 is greater than the high value 0.70
+ini/particlesystem.ini: The low value 0.80 is greater than the high value 0.75
+ini/particlesystem.ini: The low value 0.800 is greater than the high value -0.800
+ini/particlesystem.ini: The low value 0.800 is greater than the high value -1.600
+ini/particlesystem.ini: The low value 0.800 is greater than the high value 0.000
+ini/particlesystem.ini: The low value 0.85 is greater than the high value 0.80
+ini/particlesystem.ini: The low value 0.90 is greater than the high value 0.80
+ini/particlesystem.ini: The low value 0.90 is greater than the high value 0.85
+ini/particlesystem.ini: The low value 0.95 is greater than the high value 0.80
+ini/particlesystem.ini: The low value 0.95 is greater than the high value 0.88
+ini/particlesystem.ini: The low value 0.95 is greater than the high value 0.90
+ini/particlesystem.ini: The low value 0.95 is greater than the high value 0.94
+ini/particlesystem.ini: The low value 0.99 is greater than the high value 0.95
+ini/particlesystem.ini: The low value 1.00 is greater than the high value -1.00
+ini/particlesystem.ini: The low value 2.00 is greater than the high value 0.00
+ini/particlesystem.ini: The low value 396.00 is greater than the high value 395.00
+ini/particlesystem.ini: The low value 5.00 is greater than the high value -5.00
+ini/particlesystem.ini: The low value 5.00 is greater than the high value 1.00
 ini/roads.ini: 'DwarfSidewalk2' is declared more than once, also in line 438
 ini/roads.ini: 'DwarfSidewalk2' is declared more than once, also in line 443
 ini/roads.ini: Cannot resolve ChildObject or Object or ObjectReskin 'EuropeanTowerBridge01'
 ini/science.ini: Cannot resolve Science 'or'
+ini/science.ini: The engine only reads the first value of 'IsGrantable' and ignores the rest of the line
 ini/soundeffects.ini: 'GuldurFountSelect' is declared more than once, also in line 26268
 ini/soundeffects.ini: 'GuldurFountSelect' is declared more than once, also in line 5958
 ini/soundeffects.ini: 'GuldurGaolSelect' is declared more than once, also in line 26244
@@ -1425,6 +1544,7 @@ ini/soundeffects.ini: 'SpellHaradRallyingCall' is declared more than once, also 
 ini/soundeffects.ini: 'SpellHaradRallyingCall' is declared more than once, also in line 28671
 ini/soundeffects.ini: 'ThorinDuBekarEffect' is declared more than once, also in line 23175
 ini/soundeffects.ini: 'ThorinDuBekarEffect' is declared more than once, also in line 27839
+ini/specialpower.ini: The engine only reads the first value of 'ViewObjectRange' and ignores the rest of the line
 ini/terrain.ini: 'GrassAotRForestLeaves08' is declared more than once, also in line 6638
 ini/terrain.ini: 'GrassAotRForestLeaves08' is declared more than once, also in line 6648
 ini/terrain.ini: 'GrassMediumType14_T' is declared more than once, also in line 1117
@@ -1443,6 +1563,7 @@ ini/terrain.ini: 'SnowType6' is declared more than once, also in line 2076
 ini/terrain.ini: 'SnowType6' is declared more than once, also in line 2081
 ini/upgrade.ini: Cannot resolve FXList 'FX_PorterDeliverMithrilMail'
 ini/upgrade.ini: Cannot resolve FXList 'FX_PorterDeliverSiegeHammer'
+ini/upgrade.ini: The engine only reads the first value of 'BuildTime' and ignores the rest of the line
 ini/voice.ini: 'ArnCaptVoiceSelectMS' is declared more than once, also in line 64298
 ini/voice.ini: 'ArnCaptVoiceSelectMS' is declared more than once, also in line 64322
 ini/voice.ini: 'AzogNewVoiceHunt' is declared more than once, also in line 111882
@@ -1620,6 +1741,14 @@ ini/weapon.ini: Cannot resolve ObjectCreationList 'OCL_WanderingDeadSpawn'
 ini/weapon.ini: Cannot resolve Weapon 'MSpectersJauntLeapWarhead'
 ini/weapon.ini: Cannot resolve macro 'MORDOR_HARADRIM_BOW_DAMAGE'
 ini/weapon.ini: Expected ModifierList, but 'CorpseFliesDebuff' is Weapon
+ini/weapon.ini: The engine only reads the first value of 'DelayTime' and ignores the rest of the line
+ini/weapon.ini: The engine only reads the first value of 'FiringDuration' and ignores the rest of the line
+ini/weapon.ini: The engine only reads the first value of 'HitPercentage' and ignores the rest of the line
+ini/weapon.ini: The engine only reads the first value of 'MaxWeaponSpeed' and ignores the rest of the line
+ini/weapon.ini: The engine only reads the first value of 'PreAttackType' and ignores the rest of the line
+ini/weapon.ini: The engine only reads the first value of 'ProjectileTemplateName' and ignores the rest of the line
+ini/weapon.ini: The engine only reads the first value of 'Radius' and ignores the rest of the line
+ini/weapon.ini: The engine only reads the first value of 'ShockWaveAmount' and ignores the rest of the line
 ini/weapon.ini: Unexpected '='
 ini/weapon.ini: Unknown DamageFXType 'EARTH1'
 ini/weapon.ini: Unknown DamageFXType 'EARTH2'

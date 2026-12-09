@@ -1,0 +1,3 @@
+object.ini:2:21: WARNING '200' The engine only reads the first value of 'BuildCost' and ignores the rest of the line
+object.ini:7:45: WARNING 'ElvenMallornTreeCommandSet' The engine only reads the first value of 'CommandSet' and ignores the rest of the line
+object.ini:9:40: WARNING 'If set' The engine only reads the first value of 'FastHitsResetReaction' and ignores the rest of the line
