@@ -133,6 +133,13 @@ object SageEngineIniDeclarationLookup {
         return found
     }
 
+    /**
+     * Whether a module of any object uses the special power [name] as its `SpecialPowerTemplate`. Only the index is read.
+     */
+    fun isSpecialPowerTemplate(project: Project, name: String): Boolean {
+        return hasUseSites(project, SageEngineIniDeclarationIndexKey.SPECIAL_POWER_TEMPLATE, name)
+    }
+
     fun findUseSites(project: Project, kind: String, name: String): List<PsiElement> {
         return withIndexedFiles(project, kind, name, SageEngineIniDeclarationIndexKey.USE_SITE) { file ->
             file.findDeclarationUseSites(kind, name)

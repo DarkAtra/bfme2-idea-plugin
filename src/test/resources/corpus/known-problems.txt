@@ -1520,6 +1520,55 @@ ini/commandbutton.ini: Expected RadiusCursorTemplate, but 'HSSarumanThunderbolt'
 ini/commandbutton.ini: Expected RadiusCursorTemplate, but 'SBOrcHorn' is MappedImage
 ini/commandbutton.ini: Expected Upgrade, but 'Command_PurchaseUpgradeElvenBasicTrainingForElvesLAAdventure' is CommandButton
 ini/commandbutton.ini: Expected Upgrade, but 'SCIENCE_FreezingRain' is Science
+ini/commandbutton.ini: No module uses 'FiresOfDoomSpecialPower_AI' as its SpecialPowerTemplate, so no object can use this button
+ini/commandbutton.ini: No module uses 'SpecialAbilitRohanFarmPeasantry' as its SpecialPowerTemplate, so no object can use this button
+ini/commandbutton.ini: No module uses 'SpecialAbilitRohanFarmProduction' as its SpecialPowerTemplate, so no object can use this button
+ini/commandbutton.ini: No module uses 'SpecialAbility202AragornAthelasBG' as its SpecialPowerTemplate, so no object can use this button
+ini/commandbutton.ini: No module uses 'SpecialAbilityAccursedBastionWordOfPower' as its SpecialPowerTemplate, so no object can use this button
+ini/commandbutton.ini: No module uses 'SpecialAbilityAragornAthelas' as its SpecialPowerTemplate, so no object can use this button
+ini/commandbutton.ini: No module uses 'SpecialAbilityArnorFortressBoilingOil' as its SpecialPowerTemplate, so no object can use this button
+ini/commandbutton.ini: No module uses 'SpecialAbilityArnorFortressIvoryTowerVision' as its SpecialPowerTemplate, so no object can use this button
+ini/commandbutton.ini: No module uses 'SpecialAbilityArwenEvenstarEnemies' as its SpecialPowerTemplate, so no object can use this button
+ini/commandbutton.ini: No module uses 'SpecialAbilityAttachTracker' as its SpecialPowerTemplate, so no object can use this button
+ini/commandbutton.ini: No module uses 'SpecialAbilityAzogCrippleLvl10' as its SpecialPowerTemplate, so no object can use this button
+ini/commandbutton.ini: No module uses 'SpecialAbilityAzogCrippleLvl3' as its SpecialPowerTemplate, so no object can use this button
+ini/commandbutton.ini: No module uses 'SpecialAbilityAzogCrippleLvl6' as its SpecialPowerTemplate, so no object can use this button
+ini/commandbutton.ini: No module uses 'SpecialAbilityBardIIDisarm' as its SpecialPowerTemplate, so no object can use this button
+ini/commandbutton.ini: No module uses 'SpecialAbilityBatCloud' as its SpecialPowerTemplate, so no object can use this button
+ini/commandbutton.ini: No module uses 'SpecialAbilityBlackArrowsSummoned' as its SpecialPowerTemplate, so no object can use this button
+ini/commandbutton.ini: No module uses 'SpecialAbilityBlackEasterlingSummon' as its SpecialPowerTemplate, so no object can use this button
+ini/commandbutton.ini: No module uses 'SpecialAbilityCreateRisenDead' as its SpecialPowerTemplate, so no object can use this button
+ini/commandbutton.ini: No module uses 'SpecialAbilityCreateRisenDeadLvl2' as its SpecialPowerTemplate, so no object can use this button
+ini/commandbutton.ini: No module uses 'SpecialAbilityElfhelmQuickRescue2' as its SpecialPowerTemplate, so no object can use this button
+ini/commandbutton.ini: No module uses 'SpecialAbilityElrondElvenGrace' as its SpecialPowerTemplate, so no object can use this button
+ini/commandbutton.ini: No module uses 'SpecialAbilityElrondRestorationHeal' as its SpecialPowerTemplate, so no object can use this button
+ini/commandbutton.ini: No module uses 'SpecialAbilityElvenGrace' as its SpecialPowerTemplate, so no object can use this button
+ini/commandbutton.ini: No module uses 'SpecialAbilityGaladrielNenyaGifts' as its SpecialPowerTemplate, so no object can use this button
+ini/commandbutton.ini: No module uses 'SpecialAbilityGaladrielNenyaInvul' as its SpecialPowerTemplate, so no object can use this button
+ini/commandbutton.ini: No module uses 'SpecialAbilityGildorExileSummon2' as its SpecialPowerTemplate, so no object can use this button
+ini/commandbutton.ini: No module uses 'SpecialAbilityGlisteningDown' as its SpecialPowerTemplate, so no object can use this button
+ini/commandbutton.ini: No module uses 'SpecialAbilityGorbagBleedWeapon_Campaign' as its SpecialPowerTemplate, so no object can use this button
+ini/commandbutton.ini: No module uses 'SpecialAbilityGorbagHeroModeLevel7' as its SpecialPowerTemplate, so no object can use this button
+ini/commandbutton.ini: No module uses 'SpecialAbilityGuldurBuilderKiller' as its SpecialPowerTemplate, so no object can use this button
+ini/commandbutton.ini: No module uses 'SpecialAbilityGuldurDarkEncroachment' as its SpecialPowerTemplate, so no object can use this button
+ini/commandbutton.ini: No module uses 'SpecialAbilityGuldurHillOfSorcery' as its SpecialPowerTemplate, so no object can use this button
+ini/commandbutton.ini: No module uses 'SpecialAbilityHasharinDispatch' as its SpecialPowerTemplate, so no object can use this button
+ini/commandbutton.ini: No module uses 'SpecialAbilityMightofRhunSummon' as its SpecialPowerTemplate, so no object can use this button
+ini/commandbutton.ini: No module uses 'SpecialAbilityNecromancerAbhorredDreadDummy' as its SpecialPowerTemplate, so no object can use this button
+ini/commandbutton.ini: No module uses 'SpecialAbilityRangerLure' as its SpecialPowerTemplate, so no object can use this button
+ini/commandbutton.ini: No module uses 'SpecialAbilityRangerLureHorde' as its SpecialPowerTemplate, so no object can use this button
+ini/commandbutton.ini: No module uses 'SpecialAbilityShagratLugburzCaptainSelf' as its SpecialPowerTemplate, so no object can use this button
+ini/commandbutton.ini: No module uses 'SpecialAbilityShrugOff' as its SpecialPowerTemplate, so no object can use this button
+ini/commandbutton.ini: No module uses 'SpecialAbilityShrugOff2' as its SpecialPowerTemplate, so no object can use this button
+ini/commandbutton.ini: No module uses 'SpecialAbilityStonehelmArmorBuff' as its SpecialPowerTemplate, so no object can use this button
+ini/commandbutton.ini: No module uses 'SpecialAbilityTheodredDetermination' as its SpecialPowerTemplate, so no object can use this button
+ini/commandbutton.ini: No module uses 'SpecialAbilityUnleash' as its SpecialPowerTemplate, so no object can use this button
+ini/commandbutton.ini: No module uses 'SpecialAbilityVenomSacSpider' as its SpecialPowerTemplate, so no object can use this button
+ini/commandbutton.ini: No module uses 'SpecialAbilityVolleyCorsairBomb' as its SpecialPowerTemplate, so no object can use this button
+ini/commandbutton.ini: No module uses 'SpecialAbilityWhiteCouncilDummyPower' as its SpecialPowerTemplate, so no object can use this button
+ini/commandbutton.ini: No module uses 'SpecialAbilityWitchkingMorgulBlade' as its SpecialPowerTemplate, so no object can use this button
+ini/commandbutton.ini: No module uses 'SpecialAbilityWitchkingSanctumFrostball' as its SpecialPowerTemplate, so no object can use this button
+ini/commandbutton.ini: No module uses 'SpecialPowerTreeSpawnTornado' as its SpecialPowerTemplate, so no object can use this button
 ini/commandbutton.ini: The engine only reads the first value of 'CommandTrigger' and ignores the rest of the line
 ini/commandbutton.ini: The engine only reads the first value of 'Upgrade' and ignores the rest of the line
 ini/commandmapdebug.ini: 'DEBUG_LOSE' is declared more than once, also in line 18

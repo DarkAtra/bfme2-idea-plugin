@@ -1,2 +1,3 @@
 commandbutton.ini:11:15: WARNING 'SPECIAL_POWER' 'SPECIAL_POWER' needs the property 'SpecialPower'
 commandbutton.ini:14:15: WARNING 'UNIT_BUILD' 'UNIT_BUILD' needs the property 'Object'
+commandbutton.ini:46:20: WARNING 'SpecialAbilityOrphan' No module uses 'SpecialAbilityOrphan' as its SpecialPowerTemplate, so no object can use this button

@@ -21,7 +21,8 @@
 - String labels, e.g. `DisplayName = OBJECT:ElvenMallornTree`, that none of the `.str` and `.csf` string tables of the project and the
   additional directories contain are reported
 - Flags that are listed more than once in the same value or both added and removed are reported, with a quick fix for repeated flags
-- Command buttons that lack what their command needs are reported, e.g. a `Command = SPECIAL_POWER` without a `SpecialPower`
+- Command buttons that lack what their command needs are reported, e.g. a `Command = SPECIAL_POWER` without a `SpecialPower` or with a
+  special power that no module uses as its `SpecialPowerTemplate`
 - A `ChildObject` or `ObjectReskin` whose parent is only declared further down in the same file is reported
 
 ### Fixed

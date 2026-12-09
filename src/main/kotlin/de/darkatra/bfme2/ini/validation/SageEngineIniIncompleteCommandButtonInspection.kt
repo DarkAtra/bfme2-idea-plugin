@@ -4,11 +4,13 @@ import com.intellij.codeInspection.LocalInspectionTool
 import com.intellij.codeInspection.ProblemsHolder
 import com.intellij.psi.PsiElement
 import com.intellij.psi.PsiElementVisitor
+import de.darkatra.bfme2.ini.declarations.SageEngineIniDeclarationLookup
 import de.darkatra.bfme2.ini.psi.SageEngineIniBlock
 import de.darkatra.bfme2.ini.psi.SageEngineIniPropertyAssignment
 
 /**
- * Reports command buttons that lack what their command needs, e.g. a `Command = SPECIAL_POWER` without a `SpecialPower`. The type of
+ * Reports command buttons that lack what their command needs, e.g. a `Command = SPECIAL_POWER` without a `SpecialPower` or with a special
+ * power that no module uses as its `SpecialPowerTemplate`. The type of
  * the upgrade of an upgrade button isn't checked: Age of the Ring, which runs on the stock engine, uses player upgrades for `OBJECT_UPGRADE`.
  */
 class SageEngineIniIncompleteCommandButtonInspection : LocalInspectionTool() {
@@ -40,10 +42,32 @@ class SageEngineIniIncompleteCommandButtonInspection : LocalInspectionTool() {
                 val command = commandAssignment.valueWords().firstOrNull() ?: return
                 val requiredProperty = requiredProperties[command.text.uppercase()] ?: return
 
-                if (assignments[requiredProperty] == null) {
+                val requiredAssignment = assignments[requiredProperty]
+                if (requiredAssignment == null) {
                     holder.registerProblem(commandAssignment, command.range, "'${command.text}' needs the property '$requiredProperty'")
+                    return
+                }
+
+                if (command.text.equals("SPECIAL_POWER", ignoreCase = true)) {
+                    checkSpecialPowerModule(requiredAssignment, holder)
                 }
             }
+        }
+    }
+
+    // the module that executes a special power is the one that names it as its SpecialPowerTemplate, so without one no object can use it
+    private fun checkSpecialPowerModule(assignment: SageEngineIniPropertyAssignment, holder: ProblemsHolder) {
+        val specialPower = assignment.valueWords().firstOrNull() ?: return
+        val project = assignment.project
+        if (SageEngineIniDeclarationLookup.declaredNames(project, specialPower.text, setOf("SpecialPower")).isEmpty()) {
+            return
+        }
+        if (!SageEngineIniDeclarationLookup.isSpecialPowerTemplate(project, specialPower.text)) {
+            holder.registerProblem(
+                assignment,
+                specialPower.range,
+                "No module uses '${specialPower.text}' as its SpecialPowerTemplate, so no object can use this button"
+            )
         }
     }
 }

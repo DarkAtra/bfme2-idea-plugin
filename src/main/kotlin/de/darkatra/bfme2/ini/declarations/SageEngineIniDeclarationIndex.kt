@@ -99,6 +99,16 @@ class SageEngineIniDeclarationIndex : FileBasedIndexExtension<String, Declaratio
     }
 
     private fun MutableMap<String, DeclarationOccurrence>.indexUseSites(propertyName: String, values: String) {
+        if (propertyName == "SpecialPowerTemplate") {
+            values.split(WHITESPACE).firstOrNull { it.isNotBlank() }?.let { name ->
+                mergeOccurrence(
+                    SageEngineIniDeclarationIndexKey.create(SageEngineIniDeclarationIndexKey.SPECIAL_POWER_TEMPLATE, name.trim()),
+                    SageEngineIniDeclarationIndexKey.USE_SITE,
+                    ""
+                )
+            }
+        }
+
         SageEngineIniDeclarationSchema.prefixedNameReference(propertyName)?.let { (prefixLength, kinds) ->
             kinds.forEach { kind ->
                 mergeOccurrence(SageEngineIniDeclarationIndexKey.create(kind, propertyName.substring(prefixLength)), SageEngineIniDeclarationIndexKey.USE_SITE, "")
@@ -144,7 +154,7 @@ class SageEngineIniDeclarationIndex : FileBasedIndexExtension<String, Declaratio
 
     override fun getValueExternalizer(): DataExternalizer<DeclarationOccurrence> = OccurrenceExternalizer
 
-    override fun getVersion(): Int = 38
+    override fun getVersion(): Int = 39
 
     override fun getInputFilter(): FileBasedIndex.InputFilter = object : DefaultFileTypeSpecificInputFilter(SageEngineIniFileType) {
 
@@ -174,6 +184,9 @@ object SageEngineIniDeclarationIndexKey {
 
     const val DECLARATION: Int = 1
     const val USE_SITE: Int = 2
+
+    /** The pseudo kind of the special powers that a module uses as its `SpecialPowerTemplate`, which can't be a block keyword. */
+    const val SPECIAL_POWER_TEMPLATE: String = "#SpecialPowerTemplate"
 
     /** Names are lowercased so the case-insensitive reference names of the game map to a single index key. */
     fun create(kind: String, name: String): String = "$kind ${name.lowercase()}"
