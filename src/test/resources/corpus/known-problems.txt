@@ -3445,6 +3445,7 @@ ini/soundeffects.ini: 'GuldurGaolSelect' is declared more than once, also in lin
 ini/soundeffects.ini: 'GuldurGaolSelect' is declared more than once, also in line 5967
 ini/soundeffects.ini: 'LegolasKnifeModeMS' is declared more than once, also in voice.ini:20009
 ini/soundeffects.ini: 'LegolasKnifeModeMS' is declared more than once, also in voice.ini:51121
+ini/soundeffects.ini: 'MinRange' (500) is greater than 'MaxRange' (100)
 ini/soundeffects.ini: 'SpellHaradRallyingCall' is declared more than once, also in line 10770
 ini/soundeffects.ini: 'SpellHaradRallyingCall' is declared more than once, also in line 28671
 ini/soundeffects.ini: 'ThorinDuBekarEffect' is declared more than once, also in line 23175
@@ -3628,6 +3629,8 @@ ini/voice.ini: 'mgfotr_sam141' is declared more than once, also in line 16341
 ini/voice.ini: 'mgfotr_sam141' is declared more than once, also in line 16350
 ini/voice.ini: 'mgfotr_witchking012' is declared more than once, also in line 29642
 ini/voice.ini: 'mgfotr_witchking012' is declared more than once, also in line 29651
+ini/weapon.ini: 'MinWeaponSpeed' (121) is greater than 'MaxWeaponSpeed' (100)
+ini/weapon.ini: 'MinWeaponSpeed' (402) is greater than 'MaxWeaponSpeed' (400)
 ini/weapon.ini: Cannot resolve ChildObject or Object or ObjectReskin 'DunedainArrowArrowBombard'
 ini/weapon.ini: Cannot resolve ChildObject or Object or ObjectReskin 'OldRivendellArcherArrow'
 ini/weapon.ini: Cannot resolve ChildObject or Object or ObjectReskin 'OldRivendellArcherArrowBombard'

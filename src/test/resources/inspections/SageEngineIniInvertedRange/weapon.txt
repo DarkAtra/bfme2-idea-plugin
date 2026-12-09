@@ -1,0 +1,2 @@
+weapon.ini:3:26: WARNING '250' 'MinimumAttackRange' (250) is greater than 'AttackRange' (200)
+weapon.ini:4:22: WARNING '121' 'MinWeaponSpeed' (121) is greater than 'MaxWeaponSpeed' (100)

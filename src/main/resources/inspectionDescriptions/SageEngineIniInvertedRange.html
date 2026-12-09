@@ -2,6 +2,9 @@
 <body>
 Reports ranges whose low value is greater than their high value, e.g. <code>BurstDelay = 20 15</code> in an
 <code>FXParticleSystem</code>. The random value code of Command &amp; Conquer: Generals, which the engine is based on, returns the high value
-for such a range, so the value most likely isn't random as intended. Ranges whose values are macros are not checked.
+for such a range, so the value most likely isn't random as intended.
+<p>Pairs of properties whose minimum is greater than their maximum are reported as well, e.g. <code>MinWeaponSpeed = 121</code> and
+    <code>MaxWeaponSpeed = 100</code> or a <code>MinimumAttackRange</code> above the <code>AttackRange</code> of a weapon.</p>
+<p>Values that are macros are not checked.</p>
 </body>
 </html>
