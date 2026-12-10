@@ -27,4 +27,9 @@ tasks.test {
     val iniCorpus = providers.environmentVariable("BFME2_INI_CORPUS").orElse("")
     inputs.property("iniCorpus", iniCorpus)
     environment("BFME2_INI_CORPUS", iniCorpus.get())
+
+    // opt-in game folders for SageEngineIniGameAssetsTest
+    val gameDirectories = providers.environmentVariable("BFME2_GAME_DIRECTORIES").orElse("")
+    inputs.property("gameDirectories", gameDirectories)
+    environment("BFME2_GAME_DIRECTORIES", gameDirectories.get())
 }
