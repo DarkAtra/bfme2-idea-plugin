@@ -8,6 +8,7 @@ import com.intellij.openapi.vfs.VirtualFileManager
 import com.intellij.psi.search.FilenameIndex
 import com.intellij.psi.util.CachedValueProvider
 import com.intellij.psi.util.CachedValuesManager
+import de.darkatra.bfme2.InvalidDataException
 import de.darkatra.bfme2.big.BigArchive
 import java.io.IOException
 
@@ -31,13 +32,13 @@ class SageEngineIniAssets(val models: Set<String>, val sounds: Set<String>, val 
                 val scope = SageEngineIniSources.scope(project)
                 val archives = FilenameIndex.getAllFilesByExt(project, "big", scope).toList()
                 val looseFiles = (modelExtensions + soundExtensions).flatMap { FilenameIndex.getAllFilesByExt(project, it, scope) }
-                val archivedNames = archives.map(::archivedNames).filter { it.isNotEmpty() }
-                val names = looseFiles.map { it.name } + archivedNames.flatten()
+                val namesPerArchive = archives.map(::archivedNames).filter { it.isNotEmpty() }
+                val names = looseFiles.map { it.name } + namesPerArchive.flatten()
 
                 val assets = SageEngineIniAssets(
                     models = names.namesWithExtension(modelExtensions),
                     sounds = names.namesWithExtension(soundExtensions),
-                    hasArchives = archivedNames.isNotEmpty()
+                    hasArchives = namesPerArchive.isNotEmpty()
                 )
                 CachedValueProvider.Result.create(
                     assets,
@@ -58,13 +59,20 @@ class SageEngineIniAssets(val models: Set<String>, val sounds: Set<String>, val 
 
         // only the file table of the archives is read, the archives of the game are several hundred megabytes large
         private fun archivedNames(archive: VirtualFile): List<String> {
-            val path = archive.fileSystem.getNioPath(archive) ?: return emptyList()
+            val path = archive.fileSystem.getNioPath(archive)
+            if (path == null) {
+                log.warn("Could not read the archive ${archive.path}, it isn't on the local file system")
+                return emptyList()
+            }
             return try {
                 BigArchive.from(path).entries.map { it.name }
             } catch (e: IOException) {
                 log.warn("Could not read the archive ${archive.path}", e)
                 emptyList()
             } catch (e: IllegalStateException) {
+                log.warn("${archive.path} isn't a valid archive", e)
+                emptyList()
+            } catch (e: InvalidDataException) {
                 log.warn("${archive.path} isn't a valid archive", e)
                 emptyList()
             }

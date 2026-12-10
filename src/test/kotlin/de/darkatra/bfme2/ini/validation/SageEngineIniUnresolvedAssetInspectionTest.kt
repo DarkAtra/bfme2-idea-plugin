@@ -1,9 +1,11 @@
 package de.darkatra.bfme2.ini.validation
 
-import com.intellij.testFramework.fixtures.LightPlatformCodeInsightFixture4TestCase
 import com.intellij.openapi.util.io.FileUtil
 import com.intellij.testFramework.IndexingTestUtil
+import com.intellij.testFramework.fixtures.LightPlatformCodeInsightFixture4TestCase
+import de.darkatra.bfme2.ini.declarations.SageEngineIniAssets
 import de.darkatra.bfme2.ini.settings.SageEngineIniSettings
+import org.assertj.core.api.Assertions.assertThat
 import org.junit.After
 import org.junit.Test
 import java.io.ByteArrayOutputStream
@@ -65,6 +67,21 @@ class SageEngineIniUnresolvedAssetInspectionTest : LightPlatformCodeInsightFixtu
         myFixture.checkHighlighting(true, false, false)
     }
 
+    @Test
+    fun `should read the file names of the archives that aren't cut off`() {
+
+        val directory = FileUtil.createTempDirectory("sage-engine-ini-game", null).also { gameDirectory = it }
+        File(directory, "W3D.big").writeBytes(archive("art\\w3d\\hu\\huelvnwar_skn.w3d", "data\\audio\\sounds\\guelvenwarriorselect.wav"))
+        File(directory, "Cut.big").writeBytes(archive("art\\w3d\\hu\\huelvnwar_atka.w3d").let { it.copyOf(it.size - 3) })
+        SageEngineIniSettings.getInstance(project).updateAdditionalSourceDirectories(listOf(directory.path))
+        IndexingTestUtil.waitUntilIndexesAreReady(project)
+
+        val assets = SageEngineIniAssets.of(project)
+
+        assertThat(assets.hasArchives).isTrue()
+        assertThat(assets.models).containsExactly("huelvnwar_skn")
+        assertThat(assets.sounds).containsExactly("guelvenwarriorselect")
+    }
 
     private fun archive(vararg names: String): ByteArray {
         val bytes = ByteArrayOutputStream()
