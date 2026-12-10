@@ -2,7 +2,7 @@
 
 # Bfme2-idea-plugin Changelog
 
-## Unreleased
+## `1.0.5`
 
 ### Added
 
