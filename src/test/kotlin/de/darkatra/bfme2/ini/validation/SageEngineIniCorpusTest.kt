@@ -45,6 +45,8 @@ class SageEngineIniCorpusTest : LightPlatformCodeInsightFixture4TestCase() {
         )
 
         // files like the voice.ini of mods are larger than the IDE's default limit, above which they aren't parsed
+        // the replacement FileSizeLimit.getDefaultIntellisenseLimit() is internal API
+        @Suppress("DEPRECATION")
         val maxFileSize = PersistentFSConstants.getMaxIntellisenseFileSize()
         PersistentFSConstants.setMaxIntellisenseFileSize(MAX_FILE_SIZE)
         val problems = try {
