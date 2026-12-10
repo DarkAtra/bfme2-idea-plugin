@@ -7,6 +7,12 @@ plugins {
 }
 
 dependencies {
+    // the IDE provides the Kotlin standard library and Guava, which the reader of archive contents uses
+    implementation(libs.bfme2.big) {
+        exclude(group = "org.jetbrains.kotlin")
+        exclude(group = "com.google.guava")
+    }
+
     testImplementation(libs.assertj)
     testImplementation(libs.junit)
 

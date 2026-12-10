@@ -1,20 +1,32 @@
 package de.darkatra.bfme2.ini.validation
 
 import com.intellij.testFramework.fixtures.LightPlatformCodeInsightFixture4TestCase
-import de.darkatra.bfme2.ini.declarations.SageEngineIniAssets
-import org.assertj.core.api.Assertions.assertThat
+import com.intellij.openapi.util.io.FileUtil
+import com.intellij.testFramework.IndexingTestUtil
+import de.darkatra.bfme2.ini.settings.SageEngineIniSettings
+import org.junit.After
 import org.junit.Test
-import java.io.ByteArrayInputStream
 import java.io.ByteArrayOutputStream
-import java.io.DataInputStream
 import java.io.DataOutputStream
+import java.io.File
 
 class SageEngineIniUnresolvedAssetInspectionTest : LightPlatformCodeInsightFixture4TestCase() {
 
-    @Test
-    fun `should report models and sound files that neither the project nor its archives contain`() {
+    private var gameDirectory: File? = null
 
-        myFixture.addFileToProject("game/W3D.big", String(archive("art\\w3d\\hu\\huelvnwar_skn.w3d", "art\\w3d\\hu\\huelvnwar_atka.w3d"), Charsets.ISO_8859_1))
+    @After
+    fun resetAdditionalSourceDirectories() {
+        SageEngineIniSettings.getInstance(project).updateAdditionalSourceDirectories(emptyList())
+        gameDirectory?.let { FileUtil.delete(it) }
+    }
+
+    @Test
+    fun `should report models and sound files that neither the project nor the archives of additional directories contain`() {
+
+        val directory = FileUtil.createTempDirectory("sage-engine-ini-game", null).also { gameDirectory = it }
+        File(directory, "W3D.big").writeBytes(archive("art\\w3d\\hu\\huelvnwar_skn.w3d", "art\\w3d\\hu\\huelvnwar_atka.w3d"))
+        SageEngineIniSettings.getInstance(project).updateAdditionalSourceDirectories(listOf(directory.path))
+        IndexingTestUtil.waitUntilIndexesAreReady(project)
         myFixture.addFileToProject("data/audio/sounds/guelvenwarriorselect.wav", "")
         myFixture.enableInspections(SageEngineIniUnresolvedAssetInspection())
         myFixture.configureByText(
@@ -53,13 +65,6 @@ class SageEngineIniUnresolvedAssetInspectionTest : LightPlatformCodeInsightFixtu
         myFixture.checkHighlighting(true, false, false)
     }
 
-    @Test
-    fun `should read the file names of archives`() {
-
-        val names = SageEngineIniAssets.archivedNames(DataInputStream(ByteArrayInputStream(archive("data\\ini\\object.ini", "art\\w3d\\a.w3d"))))
-
-        assertThat(names).containsExactly("data\\ini\\object.ini", "art\\w3d\\a.w3d")
-    }
 
     private fun archive(vararg names: String): ByteArray {
         val bytes = ByteArrayOutputStream()
@@ -67,7 +72,7 @@ class SageEngineIniUnresolvedAssetInspectionTest : LightPlatformCodeInsightFixtu
             output.writeBytes("BIGF")
             output.writeInt(0)
             output.writeInt(names.size)
-            output.writeInt(0)
+            output.writeInt(16 + names.sumOf { 9 + it.length })
             names.forEach { name ->
                 output.writeInt(0)
                 output.writeInt(0)

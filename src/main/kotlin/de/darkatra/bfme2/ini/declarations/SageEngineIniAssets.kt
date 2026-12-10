@@ -8,14 +8,14 @@ import com.intellij.openapi.vfs.VirtualFileManager
 import com.intellij.psi.search.FilenameIndex
 import com.intellij.psi.util.CachedValueProvider
 import com.intellij.psi.util.CachedValuesManager
-import java.io.DataInputStream
+import de.darkatra.bfme2.big.BigArchive
 import java.io.IOException
 
 /**
  * The model and sound files of the project and the additional directories, loose or packed in `.big` archives, by their lowercase name
  * without directory and extension, e.g. `huelvnwar_skn` for `art/w3d/hu/huelvnwar_skn.w3d`.
  *
- * @param hasArchives whether any `.big` archive was found. Without the game's archives most assets are unknown.
+ * @param hasArchives whether any `.big` archive could be read. Without the game's archives most assets are unknown.
  */
 class SageEngineIniAssets(val models: Set<String>, val sounds: Set<String>, val hasArchives: Boolean) {
 
@@ -31,12 +31,13 @@ class SageEngineIniAssets(val models: Set<String>, val sounds: Set<String>, val 
                 val scope = SageEngineIniSources.scope(project)
                 val archives = FilenameIndex.getAllFilesByExt(project, "big", scope).toList()
                 val looseFiles = (modelExtensions + soundExtensions).flatMap { FilenameIndex.getAllFilesByExt(project, it, scope) }
-                val names = looseFiles.map { it.name } + archives.flatMap(::archivedNames)
+                val archivedNames = archives.map(::archivedNames).filter { it.isNotEmpty() }
+                val names = looseFiles.map { it.name } + archivedNames.flatten()
 
                 val assets = SageEngineIniAssets(
                     models = names.namesWithExtension(modelExtensions),
                     sounds = names.namesWithExtension(soundExtensions),
-                    hasArchives = archives.isNotEmpty()
+                    hasArchives = archivedNames.isNotEmpty()
                 )
                 CachedValueProvider.Result.create(
                     assets,
@@ -55,29 +56,17 @@ class SageEngineIniAssets(val models: Set<String>, val sounds: Set<String>, val 
                 .toSet()
         }
 
+        // only the file table of the archives is read, the archives of the game are several hundred megabytes large
         private fun archivedNames(archive: VirtualFile): List<String> {
+            val path = archive.fileSystem.getNioPath(archive) ?: return emptyList()
             return try {
-                archive.inputStream.use { archivedNames(DataInputStream(it.buffered())) }
+                BigArchive.from(path).entries.map { it.name }
             } catch (e: IOException) {
                 log.warn("Could not read the archive ${archive.path}", e)
                 emptyList()
-            }
-        }
-
-        // "BIGF" or "BIG4", the archive size, then the file count and the header size in big-endian, then per file its offset, size and a
-        // zero-terminated name. Only the header is read, the archives of the game are several hundred megabytes large.
-        internal fun archivedNames(input: DataInputStream): List<String> {
-            val magic = ByteArray(4).also { input.readFully(it) }.toString(Charsets.ISO_8859_1)
-            if (magic != "BIGF" && magic != "BIG4") {
-                return emptyList()
-            }
-            input.readInt()
-            val fileCount = input.readInt()
-            input.readInt()
-            return List(fileCount) {
-                input.readInt()
-                input.readInt()
-                generateSequence { input.readByte() }.takeWhile { it != 0.toByte() }.toList().toByteArray().toString(Charsets.ISO_8859_1)
+            } catch (e: IllegalStateException) {
+                log.warn("${archive.path} isn't a valid archive", e)
+                emptyList()
             }
         }
     }
