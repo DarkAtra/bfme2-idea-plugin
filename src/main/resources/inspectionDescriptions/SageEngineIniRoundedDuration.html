@@ -1,0 +1,11 @@
+<html>
+<body>
+Reports durations in milliseconds that the engine rounds up to whole logic frames. The game logic runs at 5 frames per second, so a frame
+lasts 200 ms, and most durations are converted to frames while the INI files are read, rounding up. A value that is not a multiple of 200
+behaves exactly like the next multiple, e.g. <code>PreAttackDelay = 585</code> like <code>600</code> and <code>FiringDuration = 815</code>
+like <code>1000</code>, which is misleading when comparing values, e.g. the attack rates of two weapons.
+<p>Values of macros are checked as well. Only properties that the engine rounds are reported: some durations keep fractions of a frame,
+    e.g. the <code>TimeForFullHeal</code> of a <code>GarrisonContain</code>, but not of a <code>HealContain</code>.</p>
+<p>The quick fixes round the value up to the duration the game uses or down to the previous whole frame.</p>
+</body>
+</html>

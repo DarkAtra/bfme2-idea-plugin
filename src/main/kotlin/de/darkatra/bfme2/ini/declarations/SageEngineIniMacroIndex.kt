@@ -3,7 +3,11 @@ package de.darkatra.bfme2.ini.declarations
 import com.intellij.openapi.project.Project
 import com.intellij.openapi.vfs.VirtualFile
 import com.intellij.psi.PsiElement
+import com.intellij.psi.PsiFile
 import com.intellij.psi.PsiManager
+import com.intellij.psi.PsiWhiteSpace
+import com.intellij.psi.util.CachedValueProvider
+import com.intellij.psi.util.CachedValuesManager
 import com.intellij.psi.util.PsiTreeUtil
 import com.intellij.psi.util.elementType
 import com.intellij.util.indexing.DataIndexer
@@ -82,6 +86,20 @@ object SageEngineIniMacros {
             .filter { it.text.equals(name, ignoreCase = true) }
     }
 
+    /**
+     * The values of the `#define` statements of the macro [name], e.g. `585` of `#define THEODEN_PREATTACKDELAY 585`. Definitions without
+     * a single value token, e.g. `#define X #MULTIPLY( Y 2 )`, are left out. Only the best ranked source is considered, see
+     * [SageEngineIniSources.keepBestRanked].
+     */
+    fun findValues(project: Project, name: String): List<String> {
+        val psiManager = PsiManager.getInstance(project)
+        val files = FileBasedIndex.getInstance()
+            .getContainingFiles(SAGE_ENGINE_INI_MACRO_INDEX_ID, name.lowercase(), SageEngineIniSources.scope(project))
+        return SageEngineIniSources.keepBestRanked(project, files) { it }
+            .mapNotNull { psiManager.findFile(it) }
+            .flatMap { definedValues(it)[name.lowercase()].orEmpty() }
+    }
+
     fun allNames(project: Project): List<String> {
         val fileBasedIndex = FileBasedIndex.getInstance()
         val scope = SageEngineIniSources.scope(project)
@@ -89,6 +107,22 @@ object SageEngineIniMacros {
             .flatMap { fileBasedIndex.getValues(SAGE_ENGINE_INI_MACRO_INDEX_ID, it, scope) }
             .distinct()
             .sortedWith(String.CASE_INSENSITIVE_ORDER)
+    }
+
+    // cached per file because an inspection looks up the macros of thousands of values
+    private fun definedValues(file: PsiFile): Map<String, List<String>> {
+        return CachedValuesManager.getCachedValue(file) {
+            val values = PsiTreeUtil.findChildrenOfType(file, SageEngineIniMacroStatement::class.java)
+                .mapNotNull { statement ->
+                    val name = definedName(statement) ?: return@mapNotNull null
+                    val value = generateSequence(name.nextSibling) { it.nextSibling }.firstOrNull { it !is PsiWhiteSpace }
+                        ?.takeIf { it.elementType == SageEngineIniTokenTypes.NUMBER || it.elementType == SageEngineIniTokenTypes.VALUE }
+                        ?: return@mapNotNull null
+                    name.text.lowercase() to value.text
+                }
+                .groupBy({ it.first }, { it.second })
+            CachedValueProvider.Result.create(values, file)
+        }
     }
 
     /**

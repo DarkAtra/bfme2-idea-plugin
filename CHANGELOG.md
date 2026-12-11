@@ -2,6 +2,13 @@
 
 # Bfme2-idea-plugin Changelog
 
+## Unreleased
+
+### Added
+
+- Durations that the engine rounds up to whole logic frames of 200 ms are reported, e.g. `PreAttackDelay = 585`, which behaves like
+  `600`, also when the value is a macro, with quick fixes that round the value up or down
+
 ## `1.0.5`
 
 ### Added

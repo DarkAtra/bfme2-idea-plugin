@@ -1,0 +1,11 @@
+weapon.ini:5:22: WEAK WARNING 'THEODEN_PREATTACKDELAY' THEODEN_PREATTACKDELAY (585 ms) is rounded up to 3 logic frames, the game uses 600 ms
+weapon.ini:9:22: WEAK WARNING '815' 815 ms is rounded up to 5 logic frames, the game uses 1000 ms
+weapon.ini:13:28: WEAK WARNING '1' 1 ms is rounded up to 1 logic frame, the game uses 200 ms
+weapon.ini:14:27: WEAK WARNING '2500.5' 2500 ms is rounded up to 13 logic frames, the game uses 2600 ms
+weapon.ini:15:25: WEAK WARNING '150' 150 ms is rounded up to 1 logic frame, the game uses 200 ms
+weapon.ini:16:26: WEAK WARNING '500' 500 ms is rounded up to 3 logic frames, the game uses 600 ms
+weapon.ini:17:26: WEAK WARNING 'THEODEN_PREATTACKDELAY' THEODEN_PREATTACKDELAY (585 ms) is rounded up to 3 logic frames, the game uses 600 ms
+weapon.ini:17:53: WEAK WARNING '1001' 1001 ms is rounded up to 6 logic frames, the game uses 1200 ms
+weapon.ini:23:27: WEAK WARNING '1500' 1500 ms is rounded up to 8 logic frames, the game uses 1600 ms
+weapon.ini:29:24: WEAK WARNING '1100' 1100 ms is rounded up to 6 logic frames, the game uses 1200 ms
+weapon.ini:34:16: WEAK WARNING '150' 150 ms is rounded up to 1 logic frame, the game uses 200 ms

@@ -97,6 +97,15 @@
         />
         <localInspection
             language="SageEngineIni"
+            shortName="SageEngineIniRoundedDuration"
+            displayName="Duration rounded up to whole logic frames"
+            groupName="Sage Engine INI"
+            enabledByDefault="true"
+            level="WEAK WARNING"
+            implementationClass="de.darkatra.bfme2.ini.validation.SageEngineIniRoundedDurationInspection"
+        />
+        <localInspection
+            language="SageEngineIni"
             shortName="SageEngineIniDuplicateConditionState"
             displayName="Duplicate condition state"
             groupName="Sage Engine INI"

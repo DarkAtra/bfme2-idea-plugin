@@ -175,6 +175,23 @@ class SageEngineIniSwapRangeQuickFix(private val replacement: String) : LocalQui
 }
 
 /**
+ * Replaces a duration that the engine rounds up to whole logic frames with a multiple of 200 ms, either the one the engine uses or the one
+ * below it.
+ */
+class SageEngineIniRoundDurationQuickFix(private val direction: String, private val milliseconds: Long) : LocalQuickFix {
+
+    override fun getName(): String = "Round $direction to $milliseconds"
+
+    override fun getFamilyName(): String = "Round to whole logic frames"
+
+    override fun applyFix(project: Project, descriptor: ProblemDescriptor) {
+        val element = descriptor.psiElement ?: return
+        val range = (descriptor.textRangeInElement ?: return).shiftRight(element.textRange.startOffset)
+        element.editDocument(project) { it.replaceString(range.startOffset, range.endOffset, milliseconds.toString()) }
+    }
+}
+
+/**
  * Removes an `=` that doesn't belong there, e.g. in the block header `ThreatBreakdown = Tag` or in `RemoveModule = ModuleTag_Death`.
  */
 class SageEngineIniRemoveEqualsQuickFix : LocalQuickFix {
