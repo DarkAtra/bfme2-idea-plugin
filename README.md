@@ -13,13 +13,54 @@ Alternatively, download it directly from the [JetBrains Marketplace](https://plu
 
 ## Features
 
-- Sage Engine INI file type registration for `.ini` files
-- Syntax highlighting for blocks, properties, values, numbers, strings, comments, macros, operators, and script bodies
-- Formatting for nested blocks, aligned property assignments, comments, and script sections
-- Include-file navigation for `#include "path/to/file.inc"` macros
-- Include path completion from the current file directory
-- Lightweight PSI structure for blocks, property assignments, macro statements, comments, and script blocks
-- Lua language injection into `BeginScript` blocks, provided by any installed Lua plugin that registers the `Lua` language
+### Editing
+
+- File type for Sage Engine `.ini` and `.inc` files. Standard `.ini` files that start with a `[section]` header are left as plain text
+- Syntax highlighting for blocks, properties, values, numbers, strings, comments, macros, operators and script bodies, plus contextual
+  highlighting of the blocks, modules and properties that the engine knows
+- Formatting of nested blocks, aligned property values, comments and script sections. `#define` values are aligned and expressions like
+  `#ADD( A 25 )` are spaced consistently, see [Formatting Comments](#formatting-comments)
+- Indentation on `Enter`, folding of blocks and commenting lines with `;`
+- Lua highlighting and inspections inside `BeginScript` blocks, provided by any installed Lua plugin that registers the `Lua` language
+
+### Completion
+
+- Block, module and property names, based on models of all known blocks, modules and their properties
+- Module and block types named in their header, e.g. `Behavior = AutoHealBehavior` or `MeleeBehavior = Swarm`
+- Enum and boolean values, references to declarations such as objects, weapons, FX lists or sounds, and macros
+- `#include` paths relative to the current file
+- Game settings in `Options.ini`, the `MissionObjectiveList` of a `map.ini` and the `MapCache` of a `mapcache.ini`
+
+### Navigation
+
+- "Goto Declaration" for references to declarations, macros and `#include` files, matched case-insensitively like in the game
+- "Find Usages" and highlighting of usages of declarations across the project and the additional directories
+
+### Inspections
+
+Inspections report what the engine would reject, ignore or treat differently than expected. Many of them come with quick fixes, e.g.
+changing a misspelled name to a similar one that exists, rounding durations, swapping inverted ranges or removing values the engine ignores.
+
+- **Structure:** unknown blocks, modules and properties, properties outside of a block, properties without value, missing or forbidden
+  `=` in properties, ignored `=` in block headers and empty value lists (disabled by default)
+- **Values:** invalid and ignored values, repeated properties and flags, inverted ranges like `BurstDelay = 20 15` and durations the
+  engine rounds up to whole logic frames, e.g. `PreAttackDelay = 585`
+- **References:** unresolved references, macros and `#include` files, references with a different casing than their declaration,
+  `#include` cycles, duplicate and unused declarations and a `ChildObject` or `ObjectReskin` whose parent is declared further down
+- **Assets and strings:** models and sound files that neither the project nor the additional directories contain, including the files of
+  their `.big` archives, and string labels missing from the `.str` and `.csf` string tables
+- **Engine specifics:** repeated or unknown module tags of `RemoveModule` and `ReplaceModule`, condition states and weapon or armor sets
+  with the same conditions as an earlier one, unknown states in draw scripts, armor values that a later line overrides, command buttons
+  that lack what their command needs and special characters in declaration names
+
+Every inspection can be configured under `Settings > Editor > Inspections > Sage Engine INI`.
+
+### Additional Directories
+
+Mods usually only contain the files they change. To resolve references, `#include` files, assets and string labels of the base game, add
+its files, e.g. the extracted INI files and the game folders with their `.big` archives, under
+`Settings > Languages & Frameworks > Sage Engine INI`. Declarations of the project always win over those of the additional directories,
+and earlier directories win over later ones.
 
 ## Formatting Comments
 
